@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<main title="Stela of Iy at the McManus" graphics="Iy.jpg">
+
+<page id="intro" title="Introduction">
+
+<h2>The stela of Iy</h2>
+<p>
+This stela, a carved and painted
+composition on limestone, commemorates an official with the name <b>Iy</b>.
+It was probably once part of a wall in his tomb.
+</p>
+<p>
+A funerary stela such as this was intended to make the name of the
+deceased live forever and symbolically provide him with offerings for
+eternity. It would have been seen by anyone visiting his tomb,
+but very few would have been able to understand the text. 
+Only about one out of a hundred people in Ancient Egyptian could read hieroglyphs!
+</p>
+
+<h2>Acknowledgements</h2>
+<p>
+The stela is kept at <a href="http://www.mcmanus.co.uk/" target="_blank">the McManus</a>
+art gallery and museum in Dundee, Scotland.
+The photograph was provided by curator Christina Donald.
+Analysis of the text is by Angela McDonald and Mark-Jan Nederhof, prepared
+using the Textual Artifact Annotator (to be published).
+</p>
+</page>
+
+<page id="context" title="Context">
+
+<div class="content-columns">
+<div>
+<h2>Provenance</h2>
+<p>
+<img src="nagaeddeir.jpg" width="100%"/>
+</p>
+<p>
+The stela is from the Mesheikh region in Naga ed-Deir, 
+a necropolis on the east bank of the Nile, 
+approximately 30 km downriver from Abydos, in the eighth nome of Upper Egypt.
+</p>
+</div>
+<div>
+<h2>Period</h2>
+<p>
+<img src="timeline.jpg" width="100%"/>
+</p>
+<p>
+Iy lived in the first intermediate period, when Upper and Lower Egypt were
+divided. In that period, the artworks in Upper Egypt generally lacked the refinement of the
+Old Kingdom, yet possessed an original style with bright colors, as in the case
+of this stela.
+</p>
+</div>
+</div>
+
+<h2>Pointers</h2>
+<p>
+The stela was described on pp. 639-640 of:
+</p>
+<ul>
+<li>Brovarski, Edward. <em>The Inscribed Material of the FIP from Naga
+ed-Deir</em>.
+5 vols. Unpublished Ph.D. dissertation, The University of Chicago, 1989.</li>
+</ul>
+<p>
+Also from Naga ed-Deir is
+<a
+href="https://www.britishmuseum.org/collection/object/Y_EA1783"
+target="_blank">the stela of Inheretnakht</a> in the British Museum.
+</p>
+</page>
+
+<page id="people" title="People">
+
+<div id="Iy" class="focusable">
+<h2>Iy</h2>
+<p>
+The name <b>Iy</b> is written in hieroglyphs twice.
+He wears a pleated
+wig, a broad collar and bracelets, and a pointed linen kilt tied at
+his waist. He holds a staff in his left hand, and in his right
+a sceptre symbolising his authority.
+</p>
+</div>
+
+<h2>Family</h2>
+
+<div id="Meniu" class="focusable">
+<p>
+His son, whose name <b>Meniu</b> is written above his head, 
+looks like a smaller version of his father, <b>Iy</b>,
+but instead of a sceptre,
+<b>Meniu</b> holds the wings of a little bird:
+he’s still a child.
+</p>
+<p>
+In most stelas from Naga ed-Deir, the deceased appears with
+his wife. This stela is unusual in that the main figure is represented
+with his son.
+</p>
+</div>
+<div id="family" class="focusable">
+<p>
+Also mentioned are his father, his mother, and his siblings.
+His mother, named <b>Ibi</b>, was part of the royal household; 
+her honorary title <span class="transliteration">ẖqrt-nswt</span> literally means 
+"king's ornament" and is freely translated as lady-of-the-court.
+</p>
+</div>
+
+<div id="servant" class="focusable">
+<h2>Servant</h2>
+<p>
+A servant is offering food to <b>Iy</b>.
+</p>
+</div>
+</page>
+
+<page id="text" title="Text">
+<resource type="sections" file="phrases.xml" />
+</page>
+
+<page id="details" title="Details">
+<div id="correction" class="focusable">
+<p>
+Still visible are traces of
+<span class="transliteration">jrj-pꜥt</span> ("nobleman"), which was corrected to 
+<span class="transliteration">jmꜣḫ</span> ("the revered one").
+</p>
+</div>
+<div id="filled" class="focusable">
+<p>
+Damage to the surface was filled up. 
+Signs on that patch are not carved as they are elsewhere,
+but merely painted.
+</p>
+</div>
+<div id="bier" class="focusable">
+<p>
+Whereas most carved signs were painted in, the deceased on the bier
+is not.
+</p>
+</div>
+<div id="holes" class="focusable">
+<p>
+The sign for <span class="transliteration">jmꜣḫ</span> was partially painted inside the cavity,
+which shows the damage arose before the inscription was created.
+It is tempting to read the two visible reeds as the ending of 
+<span class="transliteration">jmꜣḫy</span>, 
+but the text makes better sense if we assume there was a third reed,
+lost through damage in modern times, to read a second occurrence of the name
+<b>Iy</b>.
+</p>
+</div>
+<div id="Ibi" class="focusable">
+<p>
+In the name of the mother, the middle sign is difficult to make out, 
+which may be the result of a correction or other prior damage 
+to the surface. 
+We read <span class="transliteration">b</span> for this sign, to form the name <b>Ibi</b>.
+</p>
+</div>
+</page>
+
+<page id="vocabulary" title="Vocabulary">
+<resource type="vocabulary" file="words.xml" />
+</page>
+
+</main>

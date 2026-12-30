@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<title>Artifact Previewer</title>
+	<link rel="stylesheet" href="static/viewstyles.css">
+	<script type="importmap">
+	{
+		"imports": {
+			"three": "https://cdn.jsdelivr.net/npm/three@0.186.1/build/three.module.js",
+			"three/addons/": "https://cdn.jsdelivr.net/npm/three@0.186.1/examples/jsm/"
+		}
+	}
+	</script>
+	<script type="module" src="static/view3d.js"></script>
+</head>
+<body>
+
+<div id="app">
+
+	<div class="canvas-panel">
+		<canvas id="three-canvas"></canvas>
+		<canvas id="annotation-canvas"></canvas>
+		<div id="instance-indicator" hidden></div>
+		<div id="tilt-control" hidden>
+			<label>Tilt</label>
+			<input id="tilt" type="range" min="0" max="180" value="0">
+			<span id="tilt-value">0°</span>
+		</div>
+		<div id="model-loading" hidden>
+			<span>Loading 3D model… <span id="model-percentage">0%</span></span>
+			<progress id="model-progress" value="0" max="100"></progress>
+		</div>
+	</div>
+
+	<div id="divider"></div>
+ 
+	<div id="text-panel">
+
+		<div id="tabs">
+			<div id="tab-buttons"></div>
+			<div id="tab-content"></div>
+		</div>
+ 
+	</div>
+
+</div>
+
+</body>
+</html>

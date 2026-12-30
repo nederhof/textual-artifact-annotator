@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<title>Artifact Editor</title>
+	<link rel="stylesheet" href="static/editstyles.css">
+	<script type="importmap">
+	{
+		"imports": {
+			"three": "https://cdn.jsdelivr.net/npm/three@0.186.1/build/three.module.js",
+			"three/addons/": "https://cdn.jsdelivr.net/npm/three@0.186.1/examples/jsm/"
+		}
+	}
+	</script>
+	<script type="module" src="static/edit3d.js"></script>
+</head>
+<body>
+
+<div class="app">
+
+	<div class="sidebar">
+		<div class="topbar">
+			<button id="quit">✕ Quit</button> 
+			<button id="undo">↶ Undo</button> 
+			<button id="redo">↷ Redo</button>
+		</div>
+
+		<div id="view-panel" class="tool" data-tool="view">
+			<div class="tool-header"> 
+				<span class="tool-icon">🖼</span> 
+				<span class="tool-label">View</span> 
+			</div>
+		</div>
+		<div id="pointer-panel" class="tool" data-tool="pointer">
+			<div class="tool-header"> 
+				<span class="tool-icon">➤</span> 
+				<span class="tool-label">Pointer</span> 
+			</div>
+		</div>
+		<div id="rectangle-panel" class="tool" data-tool="rectangle">
+			<div class="tool-header"> 
+				<span class="tool-icon">▭</span> 
+				<span class="tool-label">Rectangle</span> 
+			</div>
+		</div>
+		<div id="polygon-panel" class="tool" data-tool="polygon">
+			<div class="tool-header"> 
+				<span class="tool-icon">⬠</span> 
+				<span class="tool-label">Polygon</span> 
+			</div>
+		</div>
+		<div class="tool-row">
+			<div id="corner-panel" class="tool" data-tool="corner">
+				<div class="tool-header"> 
+					<span class="tool-icon">△</span> 
+					<span class="tool-label">Corner</span> 
+				</div>
+			</div>
+			<div id="smooth-panel" class="tool" data-tool="smooth">
+				<div class="tool-header"> 
+					<span class="tool-icon">◯</span> 
+					<span class="tool-label">Smooth</span> 
+				</div>
+			</div>
+		</div>
+		<div id="color-panel" class="tool" data-tool="color">
+			<div class="tool-header"> 
+				<span class="tool-icon">◐</span> 
+				<span class="tool-label">Color</span> 
+			</div>
+		</div>
+
+		<div id="style-options" class="option-group">
+			<div class="option-row">
+				<label>
+					<input id="outline-enabled" type="checkbox" checked>Outline
+				</label>
+				<input id="outline-color" type="color" value="#ff0000">
+			</div>
+			<div class="option-row">
+				<label>
+					<input id="fill-enabled" type="checkbox">Fill
+				</label>
+				<input id="fill-color" type="color" value="#ffff00">
+			</div>
+			<div class="option-row-alpha">
+				<input id="alpha" type="range" min="0" max="100" value="50">
+				<span id="alpha-value">50%</span>
+			</div>
+		</div>
+
+		<div id="style-options" class="option-group">
+			<div class="option-row">
+				<label>Background</label>
+				<input id="background-color" type="color" value="#ff0000">
+			</div>
+			<div class="option-row">
+				<label>Tilt</label>
+				<input id="tilt" type="range" min="0" max="360" value="0">
+				<span id="tilt-value">0°</span>
+			</div>
+		</div>
+
+		<div id="tool-hints">
+		</div>
+
+	</div>
+
+	<div id="main">
+
+		<div id="item-bar"> </div>
+		<div class="canvas-container view-mode">
+			<canvas id="three-canvas"></canvas>
+			<canvas id="annotation-canvas"></canvas>
+		</div>
+	</div>
+
+</div>
+
+</body>
+</html>

@@ -50,7 +50,7 @@ We assume here there is a directory containing:
 
 The IDs in these source files should be unique for this artifact. An example is provided in `2d/Iy`. 
 
-Instead of one file `phrases.xml` with phrases of the text, one may in fact have several such files. Further, these files may have footnotes, possibly including hieroglyphic transcriptions, transliterations, and hyperlinks.  Next to the image of the artifact, there may be further images, stored in the same directory, and linked to by `main.xml`.
+Instead of one file `phrases.xml` with phrases of the text, one may in fact have several such files. Further, these files may have footnotes, possibly including hieroglyphic transcriptions, transliterations, and hyperlinks. Next to the image of the artifact, there may be further images, stored in the same directory, and linked to by `main.xml`.
 
 For new artifacts, edit `src/main.py` to add a (short) name of the artifact and the directory that contains the source files. Assume from here that the name of the text is `Iy`, as in the provided example.
 
@@ -107,7 +107,7 @@ Use `Ctrl+C` to terminate the server.
 To create a self-contained subdirectory `compiled` containing the text and its annotation ready for viewing:
 
 ```bash
-python main.py compile Iy                                                                         
+python main.py compile Iy
 ```
 
 Viewing is then typically done with:
@@ -121,6 +121,8 @@ in the `compiled` directory and then opening `http://localhost:8000/` in a brows
 ## Annotating, viewing, and compiling a 3D model
 
 Exactly as above, except that there is a model in glTF format, with filename extension `.glb'.
+
+The best results are obtained if the orientation of the model is normalized. An object such as a coffin would be oriented with the head in the negative Z direction, and the face looking in the positive Y direction. This is arguably counter-intuitive, but fortunately this is the orientation that results by default when axes are swapped in conversion from Blender, if in Blender the head is in in the positive Y direction and the face is looking in the positive Z direction, which seems the most natural orientation for an anthropomorphic object lying on its back being viewed from above.
 
 ## Parameters
 

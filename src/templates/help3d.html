@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<title>Textual artifact Editor help</title>
+<link rel="stylesheet" type="text/css" href="static/help.css" />
+</head>
+<body>
+
+<h1>Textual artifact Editor (3D)</h1>
+
+The main panel shows a model of an artifact.
+Zooming is by the mouse wheel, rotation is by <b>Space+drag</b> with left mouse button, and panning is by 
+<b>Space+drag</b> with right mouse button.
+Also the square brackets <b>[</b> and <b>]</b> can be used to zoom.
+<p>
+The horizontal bar at the top lists items, which can represent words, phrases or topics.
+At any given time, exactly one of these items acts as the current item.
+<p>
+The purpose of the tool is to create shapes that will be superimposed on the image.
+A set of zero or more shapes can be tied to each item.
+<p>
+There are seven tools arranged vertically at the left side of the screen.
+A tool is activated by clicking on it.
+Exactly one of the tools is active at any given time.
+<p>
+Below the tools, there is a panel for choosing colors of shapes, and a panel for choosing the color of the
+background and the tilt.
+<p>
+Below that, the most pertinent keyboard and mouse actions are listed. Press <b>h</b> to bring up the current Help page.
+
+<h2>Saving</h2>
+
+There is auto-saving, and modifications are flushed before <b>Quit</b> shuts down the application.
+
+<h2>Undo / Redo</h2>
+
+Buttons are found at the top-left of the screen to undo/redo recent edits.
+
+<h2>Tools</h2>
+
+<h3>View</h3>
+
+This displays annotations without auxiliary graphical markers. 
+
+By holding the <b>Shift</b> key down, all annotations for any item are displayed. The same holds for
+all tools below, except for the Color tool.
+
+<h3>Pointer</h3>
+
+Click on a node to select it. This will display the color of the shape in the Color panel.
+By pressing <b>Delete</b>, a selected node is removed. If a polygon or Bezier shape
+is left with fewer than three nodes, the shape as a whole is removed. 
+<p>
+
+If a node from
+a polygon is selected, the shape turns into a Bezier shape by activating either of the Bezier tools (Corner or Smooth).
+If a node from a Bezier shape is selected and the Polygon tool is activated, then the
+shape turns into a polygon, straightening the edges between nodes.
+<p>
+By dragging a node, its location changes. By holding the <b>q</b> key down, the
+control points of Bezier curves are shown, which can be dragged in the same way as the
+nodes themselves.
+<p>
+Alternatively, drag the mouse, starting from a point not on any shape, 
+to draw a rectangle, and all shapes that have at
+least one node within that rectangle are selected. This includes shapes
+tied to other items.
+To remove all selected shapes in bulk, press <b>Delete</b>.
+
+<h3>Rectangle</h3>
+
+Drag the mouse to draw a rectangle-shaped polygon, which is added to the set of shapes
+tied to the current item. After creation of such a polygon, it behaves like a polygon created
+with the Polygon tool (see below), and it may not keep its rectangular shape if corner nodes are dragged.
+
+<h3>Polygon</h3>
+
+Clicking on the image creates a new node of a polygon. The new node is connected to
+the previous node, or a new shape is created. By clicking on the first drawn node again, the polygon is closed.
+<p>
+A new node can be added to an existing, closed polygon, by clicking near one of its edges.
+The same holds for the Corner and Smooth tools discussed below.
+<p>
+If one wishes two adjacent shapes to have nodes on the same points, hold the
+<b>Shift</b> key down, which displays existing nodes. One can then click on those nodes to
+obtain the exact same points. The same holds for the Corner and Smooth tools discussed below.
+
+<h3>Corner / Smooth</h3>
+
+These tools together create closed Bezier shapes, consisting of a combination of
+corner nodes and smooth nodes.
+Clicking on the image creates a new corner node
+or smooth node, depending on the selected tool. The new node is connected to 
+the previous node, or a new shape is created. A shape is completed (closed) by 
+clicking on the first node again, and it is then added to the set of shapes tied to
+the current item.
+<p>
+To turn an existing smooth node into a corner node, or vice versa, select
+the node using the Pointer tool, and then activate the Corner or Smooth tool,
+respectively.
+
+<h3>Color</h3>
+
+Activate this tool to change the color of a shape. First change the default color in the
+Color panel as needed, then click on one of the nodes of a shape.
+<p>
+Alternatively, drag the mouse to draw a rectangle, and all shapes that have at
+least one node within that rectangle are given the new color. This includes shapes
+tied to other items.
+<p>
+One may also first select one of the nodes of a shape using the Pointer tool, 
+and then activate the Color tool to change its color.
+
+<p>
+One may also first select one of the nodes of a shape using the Pointer tool, 
+and then activate the Color tool to change its color.
+<h2>Color panel</h2>
+
+Shapes can have an outline or can be filled, or both. The fill color is also associated with 
+an opacity value. The opacity does not affect the outline color, only the fill color.
+<p>
+If a node of a shape is selected, the Color panel displays the color of that shape.
+Otherwise it displays the default color for new shapes to be created.
+
+<h2>Background and tilt panel</h2>
+
+The color of the background can be changed.
+<p>
+The model can be tilted with a slider, to facilitate annotating text with varying orientations. 
+
+<h2>Keyboard and mouse</h2>
+
+<h3>Linux/Windows</h3>
+
+<p>
+<table>
+	<thead>
+		<tr>
+			<th>Keyboard/mouse</th>
+			<th>Action</th>
+		</tr>
+	</thead>
+	<tbody>
+		<tr>
+			<td><kbd>␣</kbd> + drag</td>
+			<td>Rotate/pan</td>
+		</tr>
+		<tr>
+			<td>mouse wheel</td>
+			<td>Zoom</td>
+		</tr>
+		<tr>
+			<td><kbd>[</kbd> / <kbd>]</kbd></td>
+			<td>Zoom out / in</td>
+		</tr>
+		<tr>
+			<td><kbd>=</kbd></td>
+			<td>Reset view</td>
+		</tr>
+		<tr>
+			<td><kbd>n</kbd> / <kbd>p</kbd></td>
+			<td>Go to next / previous item</td>
+		</tr>
+		<tr>
+			<td><kbd>h</kbd></td>
+			<td>Help page</td>
+		</tr>
+		<tr>
+			<td><kbd>v</kbd></td>
+			<td>View tool</td>
+		</tr>
+		<tr>
+			<td><kbd>.</kbd></td>
+			<td>Pointer tool</td>
+		</tr>
+		<tr>
+			<td><kbd>r</kbd></td>
+			<td>Rectangle tool</td>
+		</tr>
+		<tr>
+			<td><kbd>y</kbd></td>
+			<td>Polygon tool</td>
+		</tr>
+		<tr>
+			<td><kbd>c</kbd></td>
+			<td>Corner tool</td>
+		</tr>
+		<tr>
+			<td><kbd>s</kbd></td>
+			<td>Smooth tool</td>
+		</tr>
+		<tr>
+			<td><kbd>o</kbd></td>
+			<td>Color tool</td>
+		</tr>
+		<tr>
+			<td><kbd>q</kbd></td>
+			<td>Show handles of smooth Bezier nodes</td>
+		</tr>
+		<tr>
+			<td><kbd>⇧</kbd></td>
+			<td>Show guidance points</td>
+		</tr>
+		<tr>
+			<td><kbd>Ctrl</kbd> + <kbd>z</kbd></td>
+			<td>Undo</td>
+		</tr>
+		<tr>
+			<td><kbd>Ctrl</kbd> + <kbd>y</kbd></td>
+			<td>Redo</td>
+		</tr>
+		<tr>
+			<td><kbd>Delete</kbd></td>
+			<td>Delete</td>
+		</tr>
+		<tr>
+			<td><kbd>Esc</kbd></td>
+			<td>Cancel new shapes</td>
+		</tr>
+	</tbody>
+</table>
+
+<h3>macOS</h3>
+
+Different from the above:
+<p>
+<table>
+	<thead>
+		<tr>
+			<th>Keyboard</th>
+			<th>Action</th>
+		</tr>
+	</thead>
+	<tbody>
+		<tr>
+			<td><kbd>⌘</kbd> + <kbd>z</kbd></td>
+			<td>Undo</td>
+		</tr>
+		<tr>
+			<td><kbd>⌘</kbd> + <kbd>⇧</kbd> + <kbd>z</kbd></td>
+			<td>Redo</td>
+		</tr>
+		<tr>
+			<td><kbd>⌫</kbd></td>
+			<td>Delete</td>
+		</tr>
+	</tbody>
+</table>
+
+</body>
+</html>

@@ -1,0 +1,241 @@
+@font-face { font-family: 'HieroFont'; src: url('/fonts/hierofont.ttf') format('opentype'); }
+
+html, body {
+	margin: 0;
+	font-family: sans-serif;
+}
+
+body {
+	display: flex;
+	flex-direction: column;
+}
+
+.app {
+	display: flex;
+	height: 100vh;
+	overflow: hidden;
+}
+
+.sidebar {
+	width: 225px;
+	border-right: 1px solid #ccc;
+	background: #f5f5f5;
+	display: flex;
+	flex-direction: column;
+}
+
+.topbar {
+	padding: 8px;
+	border-bottom: 1px solid #ccc;
+	display: flex;
+	gap: 8px;
+}
+
+#undo {
+	margin-left: auto;
+}
+
+button:disabled {
+	opacity: 0.4;
+	cursor: default;
+}
+
+.tool {
+	border-top: 1px solid #ccc;
+	border-left: 1px solid #ccc;
+}
+
+.tool-row {
+	display: flex;
+}
+
+.tool-row .tool {
+	flex: 1;
+	border-top: 1px solid #ccc;
+}
+ 
+.tool-header {
+	padding: 8px;
+	cursor: pointer;
+	user-select: none;
+	font-weight: bold;
+	display: flex;
+	align-items: center;
+}
+
+.tool-icon {
+	display: inline-block;
+	width: 30px;
+	height: 1.5em;
+	text-align: center;
+}
+
+.tool-label {
+	font-size: 14px;
+}
+
+.tool.active .tool-header {
+	background: #d0e0ff;
+}
+
+.tool-content {
+	display: none;
+	padding: 12px;
+}
+
+.tool.active .tool-content {
+	display: block;
+}
+
+.option-group {
+	padding: 5px 10px;
+	border-top: 2px solid #ccc;
+	background: #f5f5f5;
+}
+
+.option-row {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	margin-top: 8px;
+	margin-bottom: 8px;
+}
+
+.option-row-alpha {
+	display: flex;
+	align-items: center;
+	margin-top: 8px;
+	margin-bottom: 8px;
+}
+
+#alpha {
+	flex: 1;
+}
+
+.disabled {
+	opacity: 0.5;
+}
+
+label {
+	font-size: 14px;
+}
+
+input[type="color"]:disabled {
+	opacity: 0.4;
+	filter: grayscale(100%);
+}
+
+#alpha-value {
+	font-size: 14px;
+}
+
+#tool-hints {
+	display: flex;
+	flex-direction: column;
+	gap: 6px;
+	padding: 12px 0 0 12px;
+	border-top: 2px solid #ccc;
+}
+
+.shortcut {
+	white-space: normal;
+	font-size: 12px;
+}
+
+.shortcut-key {
+	font-weight: bold;
+	display: inline-block;
+	min-width: 2.5em;
+	padding: 1px 6px;
+	margin-right: 4px;
+	background: #fff;
+	border: 1px solid #ccc;
+	border-radius: 3px;
+	font-family: monospace;
+	text-align: center;
+}
+
+#main {
+	display: flex;
+	flex-direction: column;
+	flex: 1;
+	min-width: 0;
+}
+
+#item-bar {
+	display: flex;
+	align-items: flex-start;
+	gap: 6px;
+	overflow-x: auto;
+	white-space: nowrap;
+	padding: 8px;
+	border-bottom: 1px solid #ccc;
+	background: #fafafa;
+}
+
+.label {
+	border: none;
+	background: transparent;
+	font-weight: bold;
+	cursor: default;
+	padding-top: 8px;
+}
+
+.item {
+	flex-shrink: 0;
+	padding: 4px 8px;
+	border: 1px solid #ccc;
+	border-radius: 4px;
+	background: white;
+	cursor: pointer;
+}
+
+.item.selected {
+	background: #0078d4;
+	color: white;
+	border-color: #0078d4;
+}
+
+.hieroglyphic {
+	font-feature-settings: 'liga';
+	font-size: 150%;
+	font-family: 'HieroFont';
+	word-break: break-all;
+}
+
+.canvas-container {
+	flex: 1;
+	position: relative;
+	overflow: hidden;
+}
+
+canvas {
+	width: 100%;
+	height: 100%;
+	display: block;
+}
+
+#three-canvas, #annotation-canvas {
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 100%;
+	display: block;
+}
+ 
+#three-canvas {
+	z-index: 0;
+}
+ 
+#annotation-canvas {
+	z-index: 1;
+}
+
+#annotation-canvas.navigation-mode {
+	pointer-events: none;
+}
+ 
+#annotation-canvas.annotation-mode {
+	pointer-events: auto;
+}
