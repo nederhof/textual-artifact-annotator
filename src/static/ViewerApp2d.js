@@ -8,6 +8,7 @@ export class ViewerApp2d {
 		this.viewer = null;
 
 		this.panActive = false;
+		this.dragged = false;
 		this.panLastX = 0;
 		this.panLastY = 0;
 		this.dividerDrag = false;

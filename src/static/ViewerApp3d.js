@@ -8,6 +8,10 @@ export class ViewerApp3d {
 	constructor() {
 		this.viewer = null;
 
+		this.panActive = false;
+		this.dragged = false;
+		this.panLastX = 0;
+		this.panLastY = 0;
 		this.dividerDrag = false;
 	}
 
@@ -43,11 +47,28 @@ export class ViewerApp3d {
 	}
 
 	wireCanvas() {
+		this.viewer.threeCanvas.addEventListener('pointerdown', event => {
+			this.panActive = true;
+			this.dragged = false;
+			this.panLastX = event.clientX;
+			this.panLastY = event.clientY;
+		});
 		this.viewer.threeCanvas.addEventListener('pointermove', event => {
-			this.viewer.hoverModel(event);
+			if (this.panActive) {
+				const dx = event.clientX - this.panLastX;
+				const dy = event.clientY - this.panLastY;
+				this.panLastX = event.clientX;
+				this.panLastY = event.clientY;
+				if (dx || dy)
+					this.dragged = true;
+			} else {
+				this.viewer.hoverModel(event);
+			}
 		});
 		this.viewer.threeCanvas.addEventListener('pointerup', event => {
-			this.viewer.clickModel(event);
+			if (!this.dragged)
+				this.viewer.clickModel(event);
+			this.panActive = false;
 		});
 		this.viewer.tiltPanel = new TiltPanel(this.viewer);
 		const observer = new ResizeObserver(() => {

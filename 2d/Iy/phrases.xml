@@ -17,103 +17,103 @@
     <body>
       <div xml:id="d01">
 	    <head type="editorial">Prayer for offerings</head>
-        <ab xml:id="p01" style="direction:rtl">
-          <seg type="hieroglyphic">𓇓𓏏𓐰𓊵𓏙𓪎</seg>
+        <ab xml:id="p01">
+          <seg type="hieroglyphic" style="writing-mode: hrl">𓇓𓏏𓐰𓊵𓏙𓪎</seg>
           <seg type="transliteration">ḥtp-ḏj-nswt Jnpw</seg>
           <seg type="translation">An offering that the king gives to Anubis,</seg>
         </ab>
-        <ab xml:id="p02" style="direction:rtl">
-          <seg type="hieroglyphic">𓁶𓈋𓐰𓏤𓐰𓆑𓏶𓅱𓐴𓏏𓐎</seg>
+        <ab xml:id="p02">
+          <seg type="hieroglyphic" style="writing-mode: hrl">𓁶𓈋𓐰𓏤𓐰𓆑𓏶𓅱𓐴𓏏𓐎</seg>
           <seg type="transliteration">tp(j) ḏw=f jmj-wt</seg>
           <seg type="translation">on his mountain, the one of embalming,</seg>
         </ab>
-        <ab xml:id="p03" style="direction:rtl">
-          <seg type="hieroglyphic">𓎟𓐰𓻻𓂦𓑋𓂋𓑕𓐰𓈉𓑓</seg>
+        <ab xml:id="p03">
+          <seg type="hieroglyphic" style="writing-mode: hrl">𓎟𓐰𓻻𓂦𓑋𓂋𓑕𓐰𓈉𓑓</seg>
           <seg type="transliteration">nb tꜣ[-ḏsr]</seg>
           <seg type="translation">lord of the necropolis,</seg>
         </ab>
-        <ab xml:id="p04" style="direction:rtl">
-          <seg type="hieroglyphic">𓄪𓐻𓐍</seg>
+        <ab xml:id="p04">
+          <seg type="hieroglyphic" style="writing-mode: hrl">𓄪𓐻𓐍</seg>
           <seg type="transliteration">jmꜣḫ</seg>
           <seg type="translation">(for) the revered one,</seg>
         </ab>
       </div>
       <div xml:id="d02">
 	    <head type="editorial">Titles</head>
-        <ab xml:id="p05" style="direction:rtl">
-          <seg type="hieroglyphic">𓄂𓐰𓂝𓆤𓏏𓐰𓋨𓋴𓐱𓍋𓌡𓐰𓏏𓐱𓏭𓑕</seg>
+        <ab xml:id="p05">
+          <seg type="hieroglyphic" style="writing-mode: hrl">𓄂𓐰𓂝𓆤𓏏𓐰𓋨𓋴𓐱𓍋𓌡𓐰𓏏𓐱𓏭𓑕</seg>
           <seg type="transliteration">ḥꜣtj-ꜥ ḫtmw-bjtj smr wꜥtj</seg>
           <seg type="translation">governor, royal seal-keeper, sole companion,</seg>
         </ab>
-        <ab xml:id="p06" style="direction:rtl">
-          <seg type="hieroglyphic">𓎛𓐱𓌨𓐱𓃀𓄪𓐻𓐍𓅱𓐍𓐰𓂋𓊹𓐱𓉻︀𓑋</seg>
+        <ab xml:id="p06">
+          <seg type="hieroglyphic" style="writing-mode: hrl">𓎛𓐱𓌨𓐱𓃀𓄪𓐻𓐍𓅱𓐍𓐰𓂋𓊹𓐱𓉻︀𓑋</seg>
           <seg type="transliteration">ẖrj-ḥbt jmꜣḫw ḫr nṯr ꜥꜣ</seg>
           <seg type="translation">lector priest, revered before the great god,</seg>
         </ab>
-        <ab xml:id="p07" style="direction:rtl">
-          <seg type="hieroglyphic">𓎟𓐰𓊪𓐱𓏏𓐰𓇯𓇋𓐱𓇋𓐱𓇋𓀻𓆓𓐻𓂧</seg>
+        <ab xml:id="p07">
+          <seg type="hieroglyphic" style="writing-mode: hrl">𓎟𓐰𓊪𓐱𓏏𓐰𓇯𓇋𓐱𓇋𓐱𓇋𓀻𓆓𓐻𓂧</seg>
           <seg type="transliteration">nb pt Jy ḏd</seg>
           <seg type="translation">lord of the sky, Iy, says:</seg>
         </ab>
       </div>
       <div xml:id="d03">
 	    <head type="editorial">Introduction</head>
-        <ab xml:id="p08" style="direction:rtl">
-          <seg type="hieroglyphic">𓏌𓐰𓎡𓌸𓇋𓐱𓇋𓈖𓐰𓇋𓐱𓐷𓏏𓐰𓆑𓐸𓀻𓎿𓐱𓇋𓐱𓇋𓈖𓐰𓅐𓐳𓏏𓁐𓐰𓆑</seg>
+        <ab xml:id="p08">
+          <seg type="hieroglyphic" style="writing-mode: hrl">𓏌𓐰𓎡𓌸𓇋𓐱𓇋𓈖𓐰𓇋𓐱𓐷𓏏𓐰𓆑𓐸𓀻𓎿𓐱𓇋𓐱𓇋𓈖𓐰𓅐𓐳𓏏𓁐𓐰𓆑</seg>
           <seg type="transliteration">jnk mry n jt=f ḥsy n mwt=f</seg>
           <seg type="translation">'I was one beloved of his father, praised by his mother,</seg>
         </ab>
-        <ab xml:id="p09" style="direction:rtl">
-          <seg type="hieroglyphic">𓌻𓐰𓂋𓐰𓂋𓅱𓐱𓌢𓈖𓐰𓈖𓐰𓏏𓀀𓐱𓁐𓐱𓏪𓐰𓆑</seg>
+        <ab xml:id="p09">
+          <seg type="hieroglyphic" style="writing-mode: hrl">𓌻𓐰𓂋𓐰𓂋𓅱𓐱𓌢𓈖𓐰𓈖𓐰𓏏𓀀𓐱𓁐𓐱𓏪𓐰𓆑</seg>
           <seg type="transliteration">mrrw sn{n}wt=f</seg>
           <seg type="translation">and beloved of his siblings.</seg>
         </ab>
       </div>
       <div xml:id="d04">
 	    <head type="editorial">Appeal</head>
-        <ab xml:id="p10" style="direction:rtl">
-          <seg type="hieroglyphic">𓇋𓐱𓀞𓋹𓀀𓐱𓏪𓁶𓐰𓊪𓅱𓐴𓻻</seg>
+        <ab xml:id="p10">
+          <seg type="hieroglyphic" style="writing-mode: hrl">𓇋𓐱𓀞𓋹𓀀𓐱𓏪𓁶𓐰𓊪𓅱𓐴𓻻</seg>
           <seg type="transliteration">j ꜥnḫw tp(j)w tꜣ</seg>
           <seg type="translation">O living ones who are on earth,</seg>
         </ab>
-        <ab xml:id="p11" style="direction:rtl">
-          <seg type="hieroglyphic">𓌻𓐰𓂋𓐰𓂋𓅱𓋹𓄟𓆓𓐰𓆓𓅱𓐴𓐍𓊪𓐱𓏏𓐰𓁀</seg>
+        <ab xml:id="p11">
+          <seg type="hieroglyphic" style="writing-mode: hrl">𓌻𓐰𓂋𓐰𓂋𓅱𓋹𓄟𓆓𓐰𓆓𓅱𓐴𓐍𓊪𓐱𓏏𓐰𓁀</seg>
           <seg type="transliteration">mrrw ꜥnḫ msḏḏw ḫpt</seg>
           <seg type="translation">who love life and who hate death,</seg>
         </ab>
-        <ab xml:id="p12" style="direction:rtl">
-          <seg type="hieroglyphic">𓋴𓐱𓐷𓍯𓐰𓏏𓐱𓄿𓐸𓈐𓐰𓋴𓈖𓐰𓁷𓇩𓐱𓐷𓊃𓐰𓉐𓐸𓊪𓐰𓈖𓇋𓐱𓅱𓍿𓐰𓈖𓂋𓆓𓐻𓂧</seg>
+        <ab xml:id="p12">
+          <seg type="hieroglyphic"><seg style="writing-mode: hrl">𓋴𓐱𓐷𓍯𓐰𓏏𓐱𓄿𓐸𓈐𓐰𓋴𓈖𓐰𓁷𓇩𓐱𓐷𓊃𓐰𓉐𓐸𓊪𓐰𓈖𓇋𓐱𓅱𓍿𓐰𓈖</seg><seg style="writing-mode: vrl">𓂋𓆓𓐻𓂧</seg></seg>
           <seg type="transliteration">swꜣ.tj=sn ḥr js pn jw=ṯn r ḏd</seg>
           <seg type="translation">who will pass by this tomb, you will say:</seg>
         </ab>
       </div>
       <div xml:id="d05">
 	    <head type="editorial">Offerings</head>
-        <ab xml:id="p13" style="direction:rtl">
-          <seg type="hieroglyphic">𓆼𓐱𓅓𓐷𓏏𓐰𓏑𓐸𓐱𓏊𓆼𓐱𓃾𓆼𓐱𓅿</seg>
+        <ab xml:id="p13">
+          <seg type="hieroglyphic" style="writing-mode: vrl">𓆼𓐱𓅓𓐷𓏏𓐰𓏑𓐸𓐱𓏊𓆼𓐱𓃾𓆼𓐱𓅿</seg>
           <seg type="transliteration">1000 m t ḥnqt 1000 kꜣ 1000 ꜣpd</seg>
           <seg type="translation">A thousand of bread and beer, a thousand of ox and a thousand of fowl,</seg>
         </ab>
-        <ab xml:id="p14" style="direction:rtl">
-          <seg type="hieroglyphic">𓆼𓐱𔆳𓆼𓐱𓅓𓐍𓐱𓏏𓐰𓎟𓄤</seg>
+        <ab xml:id="p14">
+          <seg type="hieroglyphic" style="writing-mode: vrl">𓆼𓐱𔆳𓆼𓐱𓅓𓐍𓐱𓏏𓐰𓎟𓄤</seg>
           <seg type="transliteration">1000 mnḫt 1000 m ḫt nb nfr</seg>
           <seg type="translation">a thousand of linen and a thousand of all good things,</seg>
         </ab>
-        <ab xml:id="p15" style="direction:rtl">
-          <seg type="hieroglyphic">𓈖𓐰𓄂𓐰𓂝𓄪𓐰𓐍𓇋𓑕𓐱𓇋𓐱𓇋</seg>
+        <ab xml:id="p15">
+          <seg type="hieroglyphic" style="writing-mode: vrl">𓈖𓐰𓄂𓐰𓂝𓄪𓐰𓐍𓇋𓑕𓐱𓇋𓐱𓇋</seg>
           <seg type="transliteration">n ḥꜣtj-ꜥ jmꜣḫ Jy</seg>
           <seg type="translation">for the governor, the revered one, Iy,</seg>
         </ab>
-        <ab xml:id="p16" style="direction:rtl">
-          <seg type="hieroglyphic">𓄟𓐰𓈖𓇓𓐱𓐷𓏏𓐰𓐬𓐸𓇋𓐱𓃀𓐱𓇋𓜀</seg>
+        <ab xml:id="p16">
+          <seg type="hieroglyphic" style="writing-mode: vrl">𓄟𓐰𓈖𓇓𓐱𓐷𓏏𓐰𓐬𓐸𓇋𓐱𓃀𓐱𓇋𓜀</seg>
           <seg type="transliteration">ms.n ẖkrt-nswt Jbj</seg>
-          <seg type="translation">born of lady-of-the-court Ibi." '<note>We read <seg type="hieroglyphic-ltr">𓇋𓐱𓃀𓐱𓇋</seg>, but the middle sign is difficult to make out, so we cannot be certain of the name <hi>Ibi</hi> of the mother.</note></seg>
+          <seg type="translation">born of lady-of-the-court Ibi." '<note type="footnote">We read <seg type="hieroglyphic" style="writing-mode: hlr">𓇋𓐱𓃀𓐱𓇋</seg>, but the middle sign is difficult to make out, so we cannot be certain of the name <hi>Ibi</hi> of the mother.</note></seg>
         </ab>
       </div>
       <div xml:id="d06">
 	    <head type="editorial">His son</head>
-        <ab xml:id="p17" style="direction:rtl">
-          <seg type="hieroglyphic">𓅭𓐰𓆑𓌸𓐱𓇋𓐱𓇋𓐰𓆑𓈖𓐰𓊨𓐱𓐷𓏏𓐰𓄣𓐱𓏤𓐸𓐰𓆑𓀸𓅱</seg>
+        <ab xml:id="p17">
+          <seg type="hieroglyphic" style="writing-mode: hrl">𓅭𓐰𓆑𓌸𓐱𓇋𓐱𓇋𓐰𓆑𓈖𓐰𓊨𓐱𓐷𓏏𓐰𓄣𓐱𓏤𓐸𓐰𓆑𓀸𓅱</seg>
           <seg type="transliteration">sꜣ=f mry=f n st-jb=f Mnjw</seg>
           <seg type="translation">His beloved and favourite son Meniu.</seg>
         </ab>

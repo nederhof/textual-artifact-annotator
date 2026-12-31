@@ -533,18 +533,18 @@ export class ViewerRenderer3d {
 		const cap = new THREE.Mesh(geometry, material);
 		switch (direction) {
 			case '+x':
-			case '-x': // right side of object
+			case '-x': // right side of lying anthropomorphic object
 				cap.scale.set(size.z, size.y, 1);
 				cap.position.set(direction === '+x' ? box.max.x : box.min.x, center.y, center.z);
 				cap.rotation.y = direction === '+x' ? Math.PI / 2 : -Math.PI / 2;
 				break;
 			case '+y':
-			case '-y': // bottom of lying object
+			case '-y': // back side of lying anthropomorphic object
 				cap.scale.set(size.x, size.z, 1);
 				cap.position.set(center.x, direction === '+y' ? box.max.y : box.min.y, center.z);
 				cap.rotation.x = direction === '+y' ? -Math.PI / 2 : Math.PI / 2;
 				break;
-			case '+z': // below feet of lying object
+			case '+z': // below feet of lying anthropomorphic object
 			case '-z':
 				cap.scale.set(size.x, size.y, 1);
 				cap.position.set(center.x, center.y, direction === '+z' ? box.max.z : box.min.z);

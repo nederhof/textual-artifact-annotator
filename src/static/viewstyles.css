@@ -1,5 +1,5 @@
-@font-face { font-family: 'HieroFontLTR'; src: url('/fonts/hierofont-ltr.ttf') format('opentype'); }
-@font-face { font-family: 'HieroFontRTL'; src: url('/fonts/hierofont-rtl.ttf') format('opentype'); }
+@font-face { font-family: 'HieroFontHLR'; src: url('/fonts/hierofont-hlr.ttf') format('opentype'); }
+@font-face { font-family: 'HieroFontHRL'; src: url('/fonts/hierofont-hrl.ttf') format('opentype'); }
 
 html, body {
 	margin: 0;
@@ -144,6 +144,11 @@ h2 {
 	margin-block-end: 0.4em;
 }
 
+h3 {
+	margin-block-start: 0.4em;
+	margin-block-end: 0.4em;
+}
+
 .phrase {
 	margin-block-start: 0.3em;
 	margin-block-end: 0.3em;
@@ -161,22 +166,21 @@ h2 {
 }
 
 .transliteration {
-	font-family: "Gentium Plus", "Gentium Book Plus", "Charis SIL", "Noto Serif", serif;
+	font-family: "Noto Serif", serif;
 	font-style: italic;
-	font-size: 1.12em;
 }
 
-.hieroglyphic-ltr {
+.hieroglyphic-hlr {
 	font-feature-settings: 'liga';
 	font-size: 180%;
-	font-family: 'HieroFontLTR';
+	font-family: 'HieroFontHLR';
 	word-break: break-all;
 }
 
-.hieroglyphic-rtl {
+.hieroglyphic-hrl {
 	font-feature-settings: 'liga';
 	font-size: 180%;
-	font-family: 'HieroFontRTL';
+	font-family: 'HieroFontHRL';
 	word-break: break-all;
 	direction: rtl;
 	unicode-bidi: bidi-override;
@@ -185,6 +189,12 @@ h2 {
 
 .hieroglyphic-inline {
 	font-size: 120%;
+}
+
+.commentary {
+	font-style: italic;
+	margin-block-start: 0.6em;
+	margin-block-end: 0.6em;
 }
 
 .lexical {
@@ -249,12 +259,35 @@ li.focusable:hover {
 	opacity: 1;
 }
 
-h3.noteheader {
+h3.note-header {
+	margin-block-start: 1em;
 	margin-block-end: 0;
 }
 
 ol.notes {
 	padding-left: 20px;
+	font-size: 0.85em;
+}
+
+.footnote-marker {
+	color: blue;
+}
+
+ol.custom-notes {
+	list-style: none;
+	padding-left: 3em;
+}
+ol.custom-notes > li {
+	position: relative;
+}
+ol.custom-notes > li::before {
+	content: attr(data-label) ".";
+	position: absolute;
+	right: 100%;
+	margin-right: 0.5em;
+}
+
+.footnote-text {
 	font-size: 0.85em;
 }
 
@@ -283,23 +316,30 @@ ol.notes {
 }
 
 #model-loading {
-    position: absolute;
-    inset: 0;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    gap: 12px;
-    background: rgba(255, 255, 255, 0.85);
-    z-index: 50;
+	position: absolute;
+	inset: 0;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	gap: 12px;
+	background: rgba(255, 255, 255, 0.85);
+	z-index: 50;
 }
  
 #model-loading[hidden] {
-    display: none;
+	display: none;
 }
  
 #model-progress {
-    width: 250px;
+	width: 250px;
+}
+
+.direction-marker {
+	font-size: 20px;
+	color: blue;
+	position: relative;
+	top: 0.15em;
 }
 
 kbd {

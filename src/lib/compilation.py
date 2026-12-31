@@ -3,7 +3,7 @@ import shutil
 from lxml import etree
 from hieropy import UniFontBuilder, UniParser
 
-from lib.extraction import convert_to_sections, convert_to_phrases, extract_hieroglyphic, Footnotes
+from lib.extraction import convert_text_to_html, extract_hieroglyphic, Footnotes
 from lib.lexicon import convert_to_html_lexicon, convert_to_tei_lexicon
 from lib.graphics import annotation_file, main_annotations, extract_annotations, extract_vocabulary_annotations
 
@@ -49,22 +49,19 @@ def compile_inscription(inscription_path, main_tree, graphics, typ):
 		shutil.copy(inscription_path / image, images_dir / image)
 	fonts_dir = compiled_dir / 'fonts'
 	fonts_dir.mkdir(exist_ok=True)
-	for font in ['hierofont.ttf', 'hierofont-ltr.ttf', 'hierofont-rtl.ttf']:
+	for font in ['hierofont.ttf', 'hierofont-hlr.ttf', 'hierofont-hrl.ttf']:
 		font_path = inscription_path / font
 		if font_path.is_file():
 			shutil.copy(font_path, fonts_dir / font)
 
-def expand_resource(inscription_path, resource, annotations, footnote_records, force_ltr=False):
+def expand_resource(inscription_path, resource, annotations, footnote_records, markers=False):
 	resource_type = resource.get('type')
 	resource_file = resource.get('file')
 	resource_path = inscription_path / resource_file
 	annotation_path = annotation_file(inscription_path, resource_file, resource_type)
 	match resource_type:
-		case 'sections': 
-			expanded = convert_to_sections(resource_path, footnote_records, force_ltr=force_ltr)
-			resource_annotations = extract_annotations(annotation_path)
-		case 'phrases': 
-			expanded = convert_to_phrases(resource_path, footnote_records, force_ltr=force_ltr)
+		case 'sections' | 'phrases':
+			expanded = convert_text_to_html(resource_path, footnote_records, resource_type, markers=markers)
 			resource_annotations = extract_annotations(annotation_path)
 		case 'vocabulary': 
 			expanded, lemma_to_occurrences = convert_to_html_lexicon([resource_path])
@@ -79,7 +76,8 @@ def expand_main(inscription_path, main_tree, graphics, typ):
 	title = main_tree.getroot().get('title')
 	params_elem = next(main_tree.iter("params"), None)
 	params = dict(params_elem.attrib) if params_elem is not None else {}
-	force_ltr = params.get('forceltr', False)
+	markers = params.get('markers', 'false') == 'true'
+	notesection = params.get('notesection', 'false') == 'true'
 	has_vocab = False
 	images = []
 	for img in main_tree.xpath('//img[@src]'):
@@ -97,20 +95,22 @@ def expand_main(inscription_path, main_tree, graphics, typ):
 			focusable_id = focusable.get('id')
 			if focusable_id in main_id_to_annotation:
 				page_to_annotations[page_id][focusable_id] = main_id_to_annotation[focusable_id]
-		footnote_records = Footnotes(page_id)
+		footnote_records = Footnotes(page_id, notesection)
 		for resource in page.xpath('./resource[@type][@file]'):
 			has_vocab = has_vocab or \
 				expand_resource(inscription_path, resource, page_to_annotations[page_id], footnote_records,
-						force_ltr=force_ltr)
-		footnote_records.flush_footnotes(page)
+						markers=markers)
+		footnote_records.make_footnote_section(page)
 		content = ''.join(etree.tostring(child, encoding='unicode') for child in page)
 		pages.append({ 'id': page_id, 'title': page_title, 'content': content })
-	ltr_fragments = [hiero.text for hiero in main_tree.xpath('//*[@class="hieroglyphic-ltr"]')]
-	rtl_fragments = [hiero.text for hiero in main_tree.xpath('//*[@class="hieroglyphic-rtl"]')]
+	hlr_hiero = '//*[contains(concat(" ", normalize-space(@class), " "), " hieroglyphic-hlr ")]'
+	hrl_hiero = '//*[contains(concat(" ", normalize-space(@class), " "), " hieroglyphic-hrl ")]'
+	hlr_fragments = [''.join(hiero.itertext()) for hiero in main_tree.xpath(hlr_hiero)]
+	hrl_fragments = [''.join(hiero.itertext()) for hiero in main_tree.xpath(hrl_hiero)]
 	pages.append(help_page(has_vocab, typ))
 	return { 'title': title, 'graphics': graphics, 'images': images, 'params': params, \
 			'pages': pages, 'annotations': page_to_annotations, \
-			'hieroglyphic-ltr': ltr_fragments, 'hieroglyphic-rtl': rtl_fragments }
+			'hieroglyphic-hlr': hlr_fragments, 'hieroglyphic-hrl': hrl_fragments }
 
 def compile_lexicon(inscription, inscription_path, main_tree, target_file):
 	vocabularies = main_tree.xpath('//resource[@type="vocabulary"][@file]')
@@ -130,16 +130,16 @@ def compile_fonts(inscription_path, main_tree, graphics, typ):
 	parser = UniParser()
 	for e in hiero_all:
 		builder_all.add(parser.parse(e))
-	for e in expanded['hieroglyphic-ltr']:
+	for e in expanded['hieroglyphic-hlr']:
 		builder_hlr.add(parser.parse(e))
-	for e in expanded['hieroglyphic-rtl']:
+	for e in expanded['hieroglyphic-hrl']:
 		builder_hrl.add(parser.parse(e))
 	all_path = inscription_path / 'hierofont.ttf'
-	ltr_path = inscription_path / 'hierofont-ltr.ttf'
-	rtl_path = inscription_path / 'hierofont-rtl.ttf'
+	hlr_path = inscription_path / 'hierofont-hlr.ttf'
+	hrl_path = inscription_path / 'hierofont-hrl.ttf'
 	builder_all.make_font(all_path)
-	builder_hlr.make_font(ltr_path)
-	builder_hrl.make_font(rtl_path)
+	builder_hlr.make_font(hlr_path)
+	builder_hrl.make_font(hrl_path)
 
 def help_page(has_vocab, typ):
 	return help_page_2d(has_vocab) if typ == '2d' else help_page_3d(has_vocab)

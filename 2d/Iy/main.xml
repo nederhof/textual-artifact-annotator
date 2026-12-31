@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <main title="Stela of Iy at the McManus" graphics="Iy.jpg">
+<params markers="true" notesection="false" />
 
 <page id="intro" title="Introduction">
 
@@ -23,7 +24,7 @@ The stela is kept at <a href="http://www.mcmanus.co.uk/" target="_blank">the McM
 art gallery and museum in Dundee, Scotland.
 The photograph was provided by curator Christina Donald.
 Analysis of the text is by Angela McDonald and Mark-Jan Nederhof, prepared
-using the Textual Artifact Annotator (to be published).
+using the Textual Artifact Annotator.
 </p>
 </page>
 

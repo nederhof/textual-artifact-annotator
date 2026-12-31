@@ -90,7 +90,7 @@ or:
 python main.py annotate Iy words.xml transliteration
 ```
 
-depending on whether, during annotation, one wants to rely on the hieroglyphs or on the words in transliteration; this does not affect the final application. In the latter case, there is no need for `words.xml` to include the hieroglyphic transcription.
+depending on whether, during annotation, one wants to rely on the hieroglyphs or on the words in transliteration; this does not affect the final outcome. In the latter case, there is no need for `words.xml` to include the hieroglyphic transcription.
 
 Annotation creates JSON files in subdirectory `annotations`. These JSON files link areas of the image with IDs from the TEI files.
 
@@ -122,14 +122,21 @@ in the `compiled` directory and then opening `http://localhost:8000/` in a brows
 
 Exactly as above, except that there is a model in glTF format, with filename extension `.glb'.
 
-The best results are obtained if the orientation of the model is normalized. An object such as a coffin would be oriented with the head in the negative Z direction, and the face looking in the positive Y direction. This is arguably counter-intuitive, but fortunately this is the orientation that results by default when axes are swapped in conversion from Blender, if in Blender the head is in in the positive Y direction and the face is looking in the positive Z direction, which seems the most natural orientation for an anthropomorphic object lying on its back being viewed from above.
+The best results are obtained if the orientation of the model is normalized. An object such as a coffin would in the glTF format be oriented with the head in the negative Z direction, and the face looking in the positive Y direction. This is arguably counter-intuitive, but fortunately this is the orientation that results by default when axes are swapped in conversion from Blender to glTF, if in Blender the head is in in the positive Y direction and the face is looking in the positive Z direction, which seems the most natural orientation for an anthropomorphic object lying on its back being viewed from above.
 
 ## Parameters
 
 In `main.xml` parameters may be set to determine:
 
-- whether the (3D) model can be tilted in the final application, 
-- whether a "cap" should be added to hide the inside of (3D0 model that is open from one of the sides,
-- whether hieroglyphic text should always be left-to-right.
+- the minimum and maximum tilt for a (3D) model in the final application (defaults to twice 0 for no tilt), 
+- whether a "cap" should be added to hide the inside of a (3D) model that is open from one of the sides,
+- whether markers indicating text direction should be added in front of hieroglyphic transcriptions,
+- whether there should be a separate section for footnotes, as opposed to footnotes appearing directly under the relevant phrases.
 
+An example is:
 
+```
+<params tiltmin="-90" tiltmax="90" caps="-y" markers="true" notesection="false" />
+```
+
+Here `caps="-y"` means that the underside of the model is closed by a virtual screen.
