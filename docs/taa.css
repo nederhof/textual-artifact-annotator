@@ -1,0 +1,74 @@
+body {
+    background: #faf8f3;
+    color: #322;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 17px;
+    line-height: 1.4;
+}
+
+main {
+    max-width: 850px;
+    margin: 1.5em auto;
+    padding: 0 2em;
+}
+
+h1 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 2.6em;
+    font-weight: normal;
+    letter-spacing: 0.025em;
+    line-height: 1.2;
+    color: #432;
+    text-align: center;
+	margin: 0 0 0.8em;
+    padding-bottom: 0.3em;
+    border-bottom: 2px solid #a58b62;
+}
+
+h1::after {
+    margin: 0.4em auto 0;
+}
+ 
+h2 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.45em;
+    font-weight: normal;
+    font-variant: small-caps;
+    letter-spacing: 0.045em;
+    color: #432;
+    margin: 1.2em 0 0.4em;
+    padding-bottom: 0.15em;
+    border-bottom: 1px solid #ddd6c9;
+}
+
+a {
+    color: #752;
+    text-decoration: none;
+    border-bottom: 1px solid transparent;
+    transition: color 0.15s, border-color 0.15s;
+}
+ 
+a:hover {
+    color: #a73;
+    border-bottom-color: currentColor;
+}
+
+.example-list {
+	margin: 0.4em 0 0.8em;
+    list-style: none;
+	padding-left: 1.5em;
+}
+ 
+.example-list li {
+	margin-bottom: 0.2em;
+	margin-bottom: 0.45em;
+}
+ 
+.example-list a {
+    color: #652;
+    text-decoration: none;
+}
+ 
+.example-list a:hover {
+    text-decoration: underline;
+}

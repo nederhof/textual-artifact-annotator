@@ -1,4 +1,4 @@
 __pycache__/
-*.json
+annotations/
 .venv/
 3d/Psamtik
