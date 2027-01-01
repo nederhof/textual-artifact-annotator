@@ -20,27 +20,27 @@
         <seg type="hieroglyphic">𓇓𓏏𓐰𓊵𓏙</seg>
         <seg type="transliteration">ḥtp-ḏj-nswt</seg>
         <fs type="lemma">
-          <f name="transliteration"> <string>ḥtp-ḏj-nswt</string> </f>
-          <f name="translation"> <string>offering that the king gives</string> </f>
-          <f name="pos"> <string>n</string> </f>
+          <f name="transliteration"><string>ḥtp-ḏj-nswt</string></f>
+          <f name="translation"><string>offering that the king gives</string></f>
+          <f name="pos"><string>n</string></f>
         </fs>
       </w>
       <w type="gods" xml:id="w02">
         <seg type="hieroglyphic">𓪎</seg>
         <seg type="transliteration">Jnpw</seg>
         <fs type="lemma">
-          <f name="transliteration"> <string>Jnpw</string> </f>
-          <f name="translation"> <string>Anubis</string> </f>
-          <f name="pos"> <string>proper noun</string> </f>
+          <f name="transliteration"><string>Jnpw</string></f>
+          <f name="translation"><string>Anubis</string></f>
+          <f name="pos"><string>proper noun</string></f>
         </fs>
       </w>
       <w type="basic" xml:id="w03">
         <seg type="hieroglyphic">𓁶</seg>
         <seg type="transliteration">tp(j)</seg>
         <fs type="lemma">
-          <f name="transliteration"> <string>tp</string> </f>
-          <f name="translation"> <string>on</string> </f>
-          <f name="pos"> <string>adj</string> </f>
+          <f name="transliteration"><string>tp</string></f>
+          <f name="translation"><string>on</string></f>
+          <f name="pos"><string>adj</string></f>
         </fs>
       </w>
       <w type="basic" xml:id="w04">
@@ -48,9 +48,9 @@
         <seg type="transliteration">ḏw=f</seg>
         <gloss>his mountain</gloss>
         <fs type="lemma">
-          <f name="transliteration"> <string>ḏw</string> </f>
-          <f name="translation"> <string>mountain</string> </f>
-          <f name="pos"> <string>n</string> </f>
+          <f name="transliteration"><string>ḏw</string></f>
+          <f name="translation"><string>mountain</string></f>
+          <f name="pos"><string>n</string></f>
         </fs>
       </w>
       <w type="basic" xml:id="w05">
@@ -58,27 +58,27 @@
         <seg type="transliteration">jmj-wt</seg>
         <gloss>the one of embalming</gloss>
         <fs type="lemma">
-          <f name="transliteration"> <string>jmj-wt</string> </f>
-          <f name="translation"> <string>the one of embalming (epithet of Anubis)</string> </f>
-          <f name="pos"> <string>n</string> </f>
+          <f name="transliteration"><string>jmj-wt</string></f>
+          <f name="translation"><string>the one of embalming (epithet of Anubis)</string></f>
+          <f name="pos"><string>n</string></f>
         </fs>
       </w>
       <w type="basic" xml:id="w06">
         <seg type="hieroglyphic">𓎟</seg>
         <seg type="transliteration">nb</seg>
         <fs type="lemma">
-          <f name="transliteration"> <string>nb</string> </f>
-          <f name="translation"> <string>lord</string> </f>
-          <f name="pos"> <string>n</string> </f>
+          <f name="transliteration"><string>nb</string></f>
+          <f name="translation"><string>lord</string></f>
+          <f name="pos"><string>n</string></f>
         </fs>
       </w>
       <w type="basic" xml:id="w07">
         <seg type="hieroglyphic">𓻻𓂦𓑋𓂋𓑕𓐰𓈉𓑓</seg>
         <seg type="transliteration">tꜣ-ḏsr</seg>
         <fs type="lemma">
-          <f name="transliteration"> <string>tꜣ-ḏsr</string> </f>
-          <f name="translation"> <string>necropolis</string> </f>
-          <f name="pos"> <string>n</string> </f>
+          <f name="transliteration"><string>tꜣ-ḏsr</string></f>
+          <f name="translation"><string>necropolis</string></f>
+          <f name="pos"><string>n</string></f>
         </fs>
       </w>
       <w type="basic" xml:id="w11">
@@ -86,9 +86,9 @@
         <seg type="transliteration">jmꜣḫ</seg>
         <gloss>revered one</gloss>
         <fs type="lemma">
-          <f name="transliteration"> <string>jmꜣḫw</string> </f>
-          <f name="translation"> <string>revered one</string> </f>
-          <f name="pos"> <string>n</string> </f>
+          <f name="transliteration"><string>jmꜣḫw</string></f>
+          <f name="translation"><string>revered one</string></f>
+          <f name="pos"><string>n</string></f>
         </fs>
       </w>
       <label type="editorial">Titles</label>
@@ -96,18 +96,18 @@
         <seg type="hieroglyphic">𓄂𓐰𓂝</seg>
         <seg type="transliteration">ḥꜣtj-ꜥ</seg>
         <fs type="lemma">
-          <f name="transliteration"> <string>ḥꜣtj-ꜥ</string> </f>
-          <f name="translation"> <string>governor</string> </f>
-          <f name="pos"> <string>n</string> </f>
+          <f name="transliteration"><string>ḥꜣtj-ꜥ</string></f>
+          <f name="translation"><string>governor</string></f>
+          <f name="pos"><string>n</string></f>
         </fs>
       </w>
       <w type="basic" xml:id="w13">
         <seg type="hieroglyphic">𓆤𓏏𓐰𓋨</seg>
         <seg type="transliteration">ḫtmw-bjtj</seg>
         <fs type="lemma">
-          <f name="transliteration"> <string>ḫtmw-bjtj</string> </f>
-          <f name="translation"> <string>royal seal-keeper</string> </f>
-          <f name="pos"> <string>n</string> </f>
+          <f name="transliteration"><string>ḫtmw-bjtj</string></f>
+          <f name="translation"><string>royal seal-keeper</string></f>
+          <f name="pos"><string>n</string></f>
         </fs>
       </w>
       <w type="basic" xml:id="w14">
@@ -115,22 +115,22 @@
         <seg type="transliteration">smr wꜥtj</seg>
         <gloss>sole companion</gloss>
         <fs type="lemma">
-          <f name="transliteration"> <string>smr</string> </f>
-          <f name="translation"> <string>friend</string> </f>
-          <f name="pos"> <string>n</string> </f>
+          <f name="transliteration"><string>smr</string></f>
+          <f name="translation"><string>friend</string></f>
+          <f name="pos"><string>n</string></f>
         </fs>
         <fs type="sense">
-          <f name="transliteration"> <string>smr wꜥtj</string> </f>
-          <f name="translation"> <string>sole companion (fourth-highest rank at the royal court)</string> </f>
+          <f name="transliteration"><string>smr wꜥtj</string></f>
+          <f name="translation"><string>sole companion (fourth-highest rank at the royal court)</string></f>
         </fs>
       </w>
       <w type="basic" xml:id="w15">
         <seg type="hieroglyphic">𓎛𓐱𓌨𓐱𓃀</seg>
         <seg type="transliteration">ẖrj-ḥbt</seg>
         <fs type="lemma">
-          <f name="transliteration"> <string>ẖrj-ḥbt</string> </f>
-          <f name="translation"> <string>lector priest</string> </f>
-          <f name="pos"> <string>n</string> </f>
+          <f name="transliteration"><string>ẖrj-ḥbt</string></f>
+          <f name="translation"><string>lector priest</string></f>
+          <f name="pos"><string>n</string></f>
         </fs>
       </w>
       <w type="basic" xml:id="w16">
@@ -138,54 +138,54 @@
         <seg type="transliteration">jmꜣḫw</seg>
         <gloss>revered one</gloss>
         <fs type="lemma">
-          <f name="transliteration"> <string>jmꜣḫw</string> </f>
-          <f name="translation"> <string>revered one</string> </f>
-          <f name="pos"> <string>n</string> </f>
+          <f name="transliteration"><string>jmꜣḫw</string></f>
+          <f name="translation"><string>revered one</string></f>
+          <f name="pos"><string>n</string></f>
         </fs>
       </w>
       <w type="basic" xml:id="w17">
         <seg type="hieroglyphic">𓐍𓐰𓂋</seg>
         <seg type="transliteration">ḫr</seg>
         <fs type="lemma">
-          <f name="transliteration"> <string>ḫr</string> </f>
-          <f name="translation"> <string>before</string> </f>
-          <f name="pos"> <string>prep</string> </f>
+          <f name="transliteration"><string>ḫr</string></f>
+          <f name="translation"><string>before</string></f>
+          <f name="pos"><string>prep</string></f>
         </fs>
       </w>
       <w type="basic" xml:id="w18">
         <seg type="hieroglyphic">𓊹𓐱𓉻︀𓑋</seg>
         <seg type="transliteration">nṯr ꜥꜣ</seg>
         <fs type="lemma">
-          <f name="transliteration"> <string>nṯr ꜥꜣ</string> </f>
-          <f name="translation"> <string>great god</string> </f>
-          <f name="pos"> <string>n</string> </f>
+          <f name="transliteration"><string>nṯr ꜥꜣ</string></f>
+          <f name="translation"><string>great god</string></f>
+          <f name="pos"><string>n</string></f>
         </fs>
       </w>
       <w type="basic" xml:id="w19">
         <seg type="hieroglyphic">𓎟</seg>
         <seg type="transliteration">nb</seg>
         <fs type="lemma">
-          <f name="transliteration"> <string>nb</string> </f>
-          <f name="translation"> <string>lord</string> </f>
-          <f name="pos"> <string>n</string> </f>
+          <f name="transliteration"><string>nb</string></f>
+          <f name="translation"><string>lord</string></f>
+          <f name="pos"><string>n</string></f>
         </fs>
       </w>
       <w type="basic" xml:id="w20">
         <seg type="hieroglyphic">𓊪𓐱𓏏𓐰𓇯</seg>
         <seg type="transliteration">pt</seg>
         <fs type="lemma">
-          <f name="transliteration"> <string>pt</string> </f>
-          <f name="translation"> <string>sky</string> </f>
-          <f name="pos"> <string>n (f)</string> </f>
+          <f name="transliteration"><string>pt</string></f>
+          <f name="translation"><string>sky</string></f>
+          <f name="pos"><string>n (f)</string></f>
         </fs>
       </w>
       <w type="names" xml:id="w21">
         <seg type="hieroglyphic">𓇋𓐱𓇋𓐱𓇋𓀻</seg>
         <seg type="transliteration">Jy</seg>
         <fs type="lemma">
-          <f name="transliteration"> <string>Jy</string> </f>
-          <f name="translation"> <string>Iy</string> </f>
-          <f name="pos"> <string>proper noun</string> </f>
+          <f name="transliteration"><string>Jy</string></f>
+          <f name="translation"><string>Iy</string></f>
+          <f name="pos"><string>proper noun</string></f>
         </fs>
       </w>
       <w type="basic" xml:id="w22">
@@ -193,9 +193,9 @@
         <seg type="transliteration">ḏd</seg>
         <gloss>says</gloss>
         <fs type="lemma">
-          <f name="transliteration"> <string>ḏd</string> </f>
-          <f name="translation"> <string>say</string> </f>
-          <f name="pos"> <string>v</string> </f>
+          <f name="transliteration"><string>ḏd</string></f>
+          <f name="translation"><string>say</string></f>
+          <f name="pos"><string>v</string></f>
         </fs>
       </w>
       <label type="editorial">Introduction</label>
@@ -203,9 +203,9 @@
         <seg type="hieroglyphic">𓏌𓐰𓎡</seg>
         <seg type="transliteration">jnk</seg>
         <fs type="lemma">
-          <f name="transliteration"> <string>jnk</string> </f>
-          <f name="translation"> <string>I</string> </f>
-          <f name="pos"> <string>pron</string> </f>
+          <f name="transliteration"><string>jnk</string></f>
+          <f name="translation"><string>I</string></f>
+          <f name="pos"><string>pron</string></f>
         </fs>
       </w>
       <w type="basic" xml:id="w24">
@@ -213,18 +213,18 @@
         <seg type="transliteration">mry</seg>
         <gloss>beloved</gloss>
         <fs type="lemma">
-          <f name="transliteration"> <string>mrj</string> </f>
-          <f name="translation"> <string>love</string> </f>
-          <f name="pos"> <string>v</string> </f>
+          <f name="transliteration"><string>mrj</string></f>
+          <f name="translation"><string>love</string></f>
+          <f name="pos"><string>v</string></f>
         </fs>
       </w>
       <w type="basic" xml:id="w25">
         <seg type="hieroglyphic">𓈖</seg>
         <seg type="transliteration">n</seg>
         <fs type="lemma">
-          <f name="transliteration"> <string>n</string> </f>
-          <f name="translation"> <string>of</string> </f>
-          <f name="pos"> <string>adj</string> </f>
+          <f name="transliteration"><string>n</string></f>
+          <f name="translation"><string>of</string></f>
+          <f name="pos"><string>adj</string></f>
         </fs>
       </w>
       <w type="basic" xml:id="w26">
@@ -232,9 +232,9 @@
         <seg type="transliteration">jt=f</seg>
         <gloss>his father</gloss>
         <fs type="lemma">
-          <f name="transliteration"> <string>jt</string> </f>
-          <f name="translation"> <string>father</string> </f>
-          <f name="pos"> <string>n</string> </f>
+          <f name="transliteration"><string>jt</string></f>
+          <f name="translation"><string>father</string></f>
+          <f name="pos"><string>n</string></f>
         </fs>
       </w>
       <w type="basic" xml:id="w27">
@@ -242,18 +242,18 @@
         <seg type="transliteration">ḥsy</seg>
         <gloss>praised</gloss>
         <fs type="lemma">
-          <f name="transliteration"> <string>ḥsj</string> </f>
-          <f name="translation"> <string>praise</string> </f>
-          <f name="pos"> <string>v</string> </f>
+          <f name="transliteration"><string>ḥsj</string></f>
+          <f name="translation"><string>praise</string></f>
+          <f name="pos"><string>v</string></f>
         </fs>
       </w>
       <w type="basic" xml:id="w28">
         <seg type="hieroglyphic">𓈖</seg>
         <seg type="transliteration">n</seg>
         <fs type="lemma">
-          <f name="transliteration"> <string>n</string> </f>
-          <f name="translation"> <string>of</string> </f>
-          <f name="pos"> <string>adj</string> </f>
+          <f name="transliteration"><string>n</string></f>
+          <f name="translation"><string>of</string></f>
+          <f name="pos"><string>adj</string></f>
         </fs>
       </w>
       <w type="basic" xml:id="w29">
@@ -261,9 +261,9 @@
         <seg type="transliteration">mwt=f</seg>
         <gloss>his mother</gloss>
         <fs type="lemma">
-          <f name="transliteration"> <string>mwt</string> </f>
-          <f name="translation"> <string>mother</string> </f>
-          <f name="pos"> <string>n (f)</string> </f>
+          <f name="transliteration"><string>mwt</string></f>
+          <f name="translation"><string>mother</string></f>
+          <f name="pos"><string>n (f)</string></f>
         </fs>
       </w>
       <w type="basic" xml:id="w30">
@@ -271,9 +271,9 @@
         <seg type="transliteration">mrrw</seg>
         <gloss>beloved</gloss>
         <fs type="lemma">
-          <f name="transliteration"> <string>mrj</string> </f>
-          <f name="translation"> <string>love</string> </f>
-          <f name="pos"> <string>v</string> </f>
+          <f name="transliteration"><string>mrj</string></f>
+          <f name="translation"><string>love</string></f>
+          <f name="pos"><string>v</string></f>
         </fs>
       </w>
       <w type="basic" xml:id="w31">
@@ -281,9 +281,9 @@
         <seg type="transliteration">sn{n}wt=f</seg>
         <gloss>his siblings</gloss>
         <fs type="lemma">
-          <f name="transliteration"> <string>snwt</string> </f>
-          <f name="translation"> <string>siblings</string> </f>
-          <f name="pos"> <string>n (f)</string> </f>
+          <f name="transliteration"><string>snwt</string></f>
+          <f name="translation"><string>siblings</string></f>
+          <f name="pos"><string>n (f)</string></f>
         </fs>
       </w>
       <label type="editorial">Appeal</label>
@@ -291,9 +291,9 @@
         <seg type="hieroglyphic">𓇋𓐱𓀞</seg>
         <seg type="transliteration">j</seg>
         <fs type="lemma">
-          <f name="transliteration"> <string>j</string> </f>
-          <f name="translation"> <string>o</string> </f>
-          <f name="pos"> <string>interjection</string> </f>
+          <f name="transliteration"><string>j</string></f>
+          <f name="translation"><string>o</string></f>
+          <f name="pos"><string>interjection</string></f>
         </fs>
       </w>
       <w type="basic" xml:id="w33">
@@ -301,9 +301,9 @@
         <seg type="transliteration">ꜥnḫw</seg>
         <gloss>living ones</gloss>
         <fs type="lemma">
-          <f name="transliteration"> <string>ꜥnḫ</string> </f>
-          <f name="translation"> <string>living one</string> </f>
-          <f name="pos"> <string>n</string> </f>
+          <f name="transliteration"><string>ꜥnḫ</string></f>
+          <f name="translation"><string>living one</string></f>
+          <f name="pos"><string>n</string></f>
         </fs>
       </w>
       <w type="basic" xml:id="w34">
@@ -311,18 +311,18 @@
         <seg type="transliteration">tp(j)w</seg>
         <gloss>those who are on</gloss>
         <fs type="lemma">
-          <f name="transliteration"> <string>tp</string> </f>
-          <f name="translation"> <string>on</string> </f>
-          <f name="pos"> <string>adj</string> </f>
+          <f name="transliteration"><string>tp</string></f>
+          <f name="translation"><string>on</string></f>
+          <f name="pos"><string>adj</string></f>
         </fs>
       </w>
       <w type="basic" xml:id="w35">
         <seg type="hieroglyphic">𓻻</seg>
         <seg type="transliteration">tꜣ</seg>
         <fs type="lemma">
-          <f name="transliteration"> <string>tꜣ</string> </f>
-          <f name="translation"> <string>earth</string> </f>
-          <f name="pos"> <string>n</string> </f>
+          <f name="transliteration"><string>tꜣ</string></f>
+          <f name="translation"><string>earth</string></f>
+          <f name="pos"><string>n</string></f>
         </fs>
       </w>
       <w type="basic" xml:id="w36">
@@ -330,18 +330,18 @@
         <seg type="transliteration">mrrw</seg>
         <gloss>those who love</gloss>
         <fs type="lemma">
-          <f name="transliteration"> <string>mrj</string> </f>
-          <f name="translation"> <string>love</string> </f>
-          <f name="pos"> <string>v</string> </f>
+          <f name="transliteration"><string>mrj</string></f>
+          <f name="translation"><string>love</string></f>
+          <f name="pos"><string>v</string></f>
         </fs>
       </w>
       <w type="basic" xml:id="w37">
         <seg type="hieroglyphic">𓋹</seg>
         <seg type="transliteration">ꜥnḫ</seg>
         <fs type="lemma">
-          <f name="transliteration"> <string>ꜥnḫ</string> </f>
-          <f name="translation"> <string>life</string> </f>
-          <f name="pos"> <string>n</string> </f>
+          <f name="transliteration"><string>ꜥnḫ</string></f>
+          <f name="translation"><string>life</string></f>
+          <f name="pos"><string>n</string></f>
         </fs>
       </w>
       <w type="basic" xml:id="w38">
@@ -349,18 +349,18 @@
         <seg type="transliteration">msḏḏw</seg>
         <gloss>those who hate</gloss>
         <fs type="lemma">
-          <f name="transliteration"> <string>msḏj</string> </f>
-          <f name="translation"> <string>hate</string> </f>
-          <f name="pos"> <string>v</string> </f>
+          <f name="transliteration"><string>msḏj</string></f>
+          <f name="translation"><string>hate</string></f>
+          <f name="pos"><string>v</string></f>
         </fs>
       </w>
       <w type="basic" xml:id="w39">
         <seg type="hieroglyphic">𓐍𓊪𓐱𓏏𓐰𓁀</seg>
         <seg type="transliteration">ḫpt</seg>
         <fs type="lemma">
-          <f name="transliteration"> <string>ḫpyt</string> </f>
-          <f name="translation"> <string>death</string> </f>
-          <f name="pos"> <string>n (f)</string> </f>
+          <f name="transliteration"><string>ḫpyt</string></f>
+          <f name="translation"><string>death</string></f>
+          <f name="pos"><string>n (f)</string></f>
         </fs>
       </w>
       <w type="basic" xml:id="w40">
@@ -368,13 +368,13 @@
         <seg type="transliteration">swꜣ.tj=sn ḥr</seg>
         <gloss>those who will pass by</gloss>
         <fs type="lemma">
-          <f name="transliteration"> <string>swꜣj</string> </f>
-          <f name="translation"> <string>pass</string> </f>
-          <f name="pos"> <string>v</string> </f>
+          <f name="transliteration"><string>swꜣj</string></f>
+          <f name="translation"><string>pass</string></f>
+          <f name="pos"><string>v</string></f>
         </fs>
         <fs type="sense">
-          <f name="transliteration"> <string>ḥr</string> </f>
-          <f name="translation"> <string>by (a place)</string> </f>
+          <f name="transliteration"><string>ḥr</string></f>
+          <f name="translation"><string>by (a place)</string></f>
         </fs>
       </w>
       <w type="basic" xml:id="w41">
@@ -382,18 +382,18 @@
         <seg type="transliteration">js</seg>
         <gloss>tomb</gloss>
         <fs type="lemma">
-          <f name="transliteration"> <string>js</string> </f>
-          <f name="translation"> <string>tomb</string> </f>
-          <f name="pos"> <string>n</string> </f>
+          <f name="transliteration"><string>js</string></f>
+          <f name="translation"><string>tomb</string></f>
+          <f name="pos"><string>n</string></f>
         </fs>
       </w>
       <w type="basic" xml:id="w42">
         <seg type="hieroglyphic">𓊪𓐰𓈖</seg>
         <seg type="transliteration">pn</seg>
         <fs type="lemma">
-          <f name="transliteration"> <string>pn</string> </f>
-          <f name="translation"> <string>this</string> </f>
-          <f name="pos"> <string>pron</string> </f>
+          <f name="transliteration"><string>pn</string></f>
+          <f name="translation"><string>this</string></f>
+          <f name="pos"><string>pron</string></f>
         </fs>
       </w>
       <w type="basic" xml:id="w43">
@@ -401,29 +401,29 @@
         <seg type="transliteration">jw=ṯn</seg>
         <gloss>you (plural)</gloss>
         <fs type="lemma">
-          <f name="transliteration"> <string>jw</string> </f>
-          <f name="pos"> <string>particle</string> </f>
+          <f name="transliteration"><string>jw</string></f>
+          <f name="pos"><string>particle</string></f>
         </fs>
       </w>
       <w type="basic" xml:id="w44">
         <seg type="hieroglyphic">𓂋</seg>
         <seg type="transliteration">r</seg>
         <fs type="lemma">
-          <f name="transliteration"> <string>r</string> </f>
-          <f name="translation"> <string>to</string> </f>
-          <f name="pos"> <string>prep</string> </f>
+          <f name="transliteration"><string>r</string></f>
+          <f name="translation"><string>to</string></f>
+          <f name="pos"><string>prep</string></f>
         </fs>
         <fs type="sense">
-          <f name="translation"> <string>(with infinitive: future)</string> </f>
+          <f name="translation"><string>(with infinitive: future)</string></f>
         </fs>
       </w>
       <w type="basic" xml:id="w45">
         <seg type="hieroglyphic">𓆓𓐻𓂧</seg>
         <seg type="transliteration">ḏd</seg>
         <fs type="lemma">
-          <f name="transliteration"> <string>ḏd</string> </f>
-          <f name="translation"> <string>say</string> </f>
-          <f name="pos"> <string>v</string> </f>
+          <f name="transliteration"><string>ḏd</string></f>
+          <f name="translation"><string>say</string></f>
+          <f name="pos"><string>v</string></f>
         </fs>
       </w>
       <label type="editorial">Offerings</label>
@@ -431,123 +431,123 @@
         <seg type="hieroglyphic">𓆼</seg>
         <seg type="transliteration">1000</seg>
         <fs type="lemma">
-          <f name="transliteration"> <string>ḫꜣ</string> </f>
-          <f name="translation"> <string>1000</string> </f>
-          <f name="pos"> <string>num</string> </f>
+          <f name="transliteration"><string>ḫꜣ</string></f>
+          <f name="translation"><string>1000</string></f>
+          <f name="pos"><string>num</string></f>
         </fs>
       </w>
       <w type="basic" xml:id="w47">
         <seg type="hieroglyphic">𓅓</seg>
         <seg type="transliteration">m</seg>
         <fs type="lemma">
-          <f name="transliteration"> <string>m</string> </f>
-          <f name="translation"> <string>in</string> </f>
-          <f name="pos"> <string>prep</string> </f>
+          <f name="transliteration"><string>m</string></f>
+          <f name="translation"><string>in</string></f>
+          <f name="pos"><string>prep</string></f>
         </fs>
         <fs type="sense">
-          <f name="translation"> <string>of (partitive)</string> </f>
+          <f name="translation"><string>of (partitive)</string></f>
         </fs>
       </w>
       <w type="basic" xml:id="w48">
         <seg type="hieroglyphic">𓏏𓐰𓏑</seg>
         <seg type="transliteration">t</seg>
         <fs type="lemma">
-          <f name="transliteration"> <string>t</string> </f>
-          <f name="translation"> <string>bread</string> </f>
-          <f name="pos"> <string>n</string> </f>
+          <f name="transliteration"><string>t</string></f>
+          <f name="translation"><string>bread</string></f>
+          <f name="pos"><string>n</string></f>
         </fs>
       </w>
       <w type="basic" xml:id="w49">
         <seg type="hieroglyphic">𓏊</seg>
         <seg type="transliteration">ḥnqt</seg>
         <fs type="lemma">
-          <f name="transliteration"> <string>ḥnqt</string> </f>
-          <f name="translation"> <string>beer</string> </f>
-          <f name="pos"> <string>n (f)</string> </f>
+          <f name="transliteration"><string>ḥnqt</string></f>
+          <f name="translation"><string>beer</string></f>
+          <f name="pos"><string>n (f)</string></f>
         </fs>
       </w>
       <w type="basic" xml:id="w50">
         <seg type="hieroglyphic">𓆼</seg>
         <seg type="transliteration">1000</seg>
         <fs type="lemma">
-          <f name="transliteration"> <string>ḫꜣ</string> </f>
-          <f name="translation"> <string>1000</string> </f>
-          <f name="pos"> <string>num</string> </f>
+          <f name="transliteration"><string>ḫꜣ</string></f>
+          <f name="translation"><string>1000</string></f>
+          <f name="pos"><string>num</string></f>
         </fs>
       </w>
       <w type="basic" xml:id="w51">
         <seg type="hieroglyphic">𓃾</seg>
         <seg type="transliteration">kꜣ</seg>
         <fs type="lemma">
-          <f name="transliteration"> <string>kꜣ</string> </f>
-          <f name="translation"> <string>ox</string> </f>
-          <f name="pos"> <string>n</string> </f>
+          <f name="transliteration"><string>kꜣ</string></f>
+          <f name="translation"><string>ox</string></f>
+          <f name="pos"><string>n</string></f>
         </fs>
       </w>
       <w type="basic" xml:id="w52">
         <seg type="hieroglyphic">𓆼</seg>
         <seg type="transliteration">1000</seg>
         <fs type="lemma">
-          <f name="transliteration"> <string>ḫꜣ</string> </f>
-          <f name="translation"> <string>1000</string> </f>
-          <f name="pos"> <string>num</string> </f>
+          <f name="transliteration"><string>ḫꜣ</string></f>
+          <f name="translation"><string>1000</string></f>
+          <f name="pos"><string>num</string></f>
         </fs>
       </w>
       <w type="basic" xml:id="w53">
         <seg type="hieroglyphic">𓅿</seg>
         <seg type="transliteration">ꜣpd</seg>
         <fs type="lemma">
-          <f name="transliteration"> <string>ꜣpd</string> </f>
-          <f name="translation"> <string>bird</string> </f>
-          <f name="pos"> <string>n</string> </f>
+          <f name="transliteration"><string>ꜣpd</string></f>
+          <f name="translation"><string>bird</string></f>
+          <f name="pos"><string>n</string></f>
         </fs>
       </w>
       <w type="basic" xml:id="w54">
         <seg type="hieroglyphic">𓆼</seg>
         <seg type="transliteration">1000</seg>
         <fs type="lemma">
-          <f name="transliteration"> <string>ḫꜣ</string> </f>
-          <f name="translation"> <string>1000</string> </f>
-          <f name="pos"> <string>num</string> </f>
+          <f name="transliteration"><string>ḫꜣ</string></f>
+          <f name="translation"><string>1000</string></f>
+          <f name="pos"><string>num</string></f>
         </fs>
       </w>
       <w type="basic" xml:id="w55">
         <seg type="hieroglyphic">𔆳</seg>
         <seg type="transliteration">mnḫt</seg>
         <fs type="lemma">
-          <f name="transliteration"> <string>mnḫt</string> </f>
-          <f name="translation"> <string>linen</string> </f>
-          <f name="pos"> <string>n (f)</string> </f>
+          <f name="transliteration"><string>mnḫt</string></f>
+          <f name="translation"><string>linen</string></f>
+          <f name="pos"><string>n (f)</string></f>
         </fs>
       </w>
       <w type="basic" xml:id="w56">
         <seg type="hieroglyphic">𓆼</seg>
         <seg type="transliteration">1000</seg>
         <fs type="lemma">
-          <f name="transliteration"> <string>ḫꜣ</string> </f>
-          <f name="translation"> <string>1000</string> </f>
-          <f name="pos"> <string>num</string> </f>
+          <f name="transliteration"><string>ḫꜣ</string></f>
+          <f name="translation"><string>1000</string></f>
+          <f name="pos"><string>num</string></f>
         </fs>
       </w>
       <w type="basic" xml:id="w57">
         <seg type="hieroglyphic">𓅓</seg>
         <seg type="transliteration">m</seg>
         <fs type="lemma">
-          <f name="transliteration"> <string>m</string> </f>
-          <f name="translation"> <string>in</string> </f>
-          <f name="pos"> <string>prep</string> </f>
+          <f name="transliteration"><string>m</string></f>
+          <f name="translation"><string>in</string></f>
+          <f name="pos"><string>prep</string></f>
         </fs>
         <fs type="sense">
-          <f name="translation"> <string>of (partitive)</string> </f>
+          <f name="translation"><string>of (partitive)</string></f>
         </fs>
       </w>
       <w type="basic" xml:id="w58">
         <seg type="hieroglyphic">𓐍𓐱𓏏</seg>
         <seg type="transliteration">ḫt</seg>
         <fs type="lemma">
-          <f name="transliteration"> <string>ḫt</string> </f>
-          <f name="translation"> <string>thing</string> </f>
-          <f name="pos"> <string>n (f/m)</string> </f>
+          <f name="transliteration"><string>ḫt</string></f>
+          <f name="translation"><string>thing</string></f>
+          <f name="pos"><string>n (f/m)</string></f>
         </fs>
       </w>
       <w type="basic" xml:id="w59">
@@ -555,36 +555,36 @@
         <seg type="transliteration">nb</seg>
         <gloss>each</gloss>
         <fs type="lemma">
-          <f name="transliteration"> <string>nb</string> </f>
-          <f name="translation"> <string>all</string> </f>
-          <f name="pos"> <string>adj</string> </f>
+          <f name="transliteration"><string>nb</string></f>
+          <f name="translation"><string>all</string></f>
+          <f name="pos"><string>adj</string></f>
         </fs>
       </w>
       <w type="basic" xml:id="w60">
         <seg type="hieroglyphic">𓄤</seg>
         <seg type="transliteration">nfr</seg>
         <fs type="lemma">
-          <f name="transliteration"> <string>nfr</string> </f>
-          <f name="translation"> <string>good</string> </f>
-          <f name="pos"> <string>adj-verb</string> </f>
+          <f name="transliteration"><string>nfr</string></f>
+          <f name="translation"><string>good</string></f>
+          <f name="pos"><string>adj-verb</string></f>
         </fs>
       </w>
       <w type="basic" xml:id="w61">
         <seg type="hieroglyphic">𓈖</seg>
         <seg type="transliteration">n</seg>
         <fs type="lemma">
-          <f name="transliteration"> <string>n</string> </f>
-          <f name="translation"> <string>for</string> </f>
-          <f name="pos"> <string>prep</string> </f>
+          <f name="transliteration"><string>n</string></f>
+          <f name="translation"><string>for</string></f>
+          <f name="pos"><string>prep</string></f>
         </fs>
       </w>
       <w type="basic" xml:id="w62">
         <seg type="hieroglyphic">𓄂𓐰𓂝</seg>
         <seg type="transliteration">ḥꜣtj-ꜥ</seg>
         <fs type="lemma">
-          <f name="transliteration"> <string>ḥꜣtj-ꜥ</string> </f>
-          <f name="translation"> <string>governor</string> </f>
-          <f name="pos"> <string>n</string> </f>
+          <f name="transliteration"><string>ḥꜣtj-ꜥ</string></f>
+          <f name="translation"><string>governor</string></f>
+          <f name="pos"><string>n</string></f>
         </fs>
       </w>
       <w type="basic" xml:id="w63">
@@ -592,18 +592,18 @@
         <seg type="transliteration">jmꜣḫ</seg>
         <gloss>revered one</gloss>
         <fs type="lemma">
-          <f name="transliteration"> <string>jmꜣḫw</string> </f>
-          <f name="translation"> <string>revered one</string> </f>
-          <f name="pos"> <string>n</string> </f>
+          <f name="transliteration"><string>jmꜣḫw</string></f>
+          <f name="translation"><string>revered one</string></f>
+          <f name="pos"><string>n</string></f>
         </fs>
       </w>
       <w type="names" xml:id="w0">
         <seg type="hieroglyphic">𓇋𓑕𓐱𓇋𓐱𓇋</seg>
         <seg type="transliteration">Jy</seg>
         <fs type="lemma">
-          <f name="transliteration"> <string>Jy</string> </f>
-          <f name="translation"> <string>Iy</string> </f>
-          <f name="pos"> <string>proper noun</string> </f>
+          <f name="transliteration"><string>Jy</string></f>
+          <f name="translation"><string>Iy</string></f>
+          <f name="pos"><string>proper noun</string></f>
         </fs>
       </w>
       <w type="basic" xml:id="w64">
@@ -611,31 +611,31 @@
         <seg type="transliteration">ms.n</seg>
         <gloss>born</gloss>
         <fs type="lemma">
-          <f name="transliteration"> <string>msj</string> </f>
-          <f name="translation"> <string>give birth</string> </f>
-          <f name="pos"> <string>v</string> </f>
+          <f name="transliteration"><string>msj</string></f>
+          <f name="translation"><string>give birth</string></f>
+          <f name="pos"><string>v</string></f>
         </fs>
       </w>
       <w type="basic" xml:id="w65">
         <seg type="hieroglyphic">𓇓𓐱𓐷𓏏𓐰𓐬𓐸</seg>
         <seg type="transliteration">ẖkrt-nswt</seg>
         <fs type="lemma">
-          <f name="transliteration"> <string>ẖkrt</string> </f>
-          <f name="translation"> <string>ornament</string> </f>
-          <f name="pos"> <string>n (f)</string> </f>
+          <f name="transliteration"><string>ẖkrt</string></f>
+          <f name="translation"><string>ornament</string></f>
+          <f name="pos"><string>n (f)</string></f>
         </fs>
         <fs type="sense">
-          <f name="transliteration"> <string>ẖkrt-nswt</string> </f>
-          <f name="translation"> <string>lady-of-the-court</string> </f>
+          <f name="transliteration"><string>ẖkrt-nswt</string></f>
+          <f name="translation"><string>lady-of-the-court</string></f>
         </fs>
       </w>
       <w type="names" xml:id="w66">
         <seg type="hieroglyphic">𓇋𓐱𓃀𓐱𓇋𓜀</seg>
         <seg type="transliteration">Jbj</seg>
         <fs type="lemma">
-          <f name="transliteration"> <string>Jbj</string> </f>
-          <f name="translation"> <string>Ibi</string> </f>
-          <f name="pos"> <string>proper noun</string> </f>
+          <f name="transliteration"><string>Jbj</string></f>
+          <f name="translation"><string>Ibi</string></f>
+          <f name="pos"><string>proper noun</string></f>
         </fs>
       </w>
       <label type="editorial">His son</label>
@@ -644,9 +644,9 @@
         <seg type="transliteration">sꜣ=f</seg>
         <gloss>his son</gloss>
         <fs type="lemma">
-          <f name="transliteration"> <string>sꜣ</string> </f>
-          <f name="translation"> <string>son</string> </f>
-          <f name="pos"> <string>n</string> </f>
+          <f name="transliteration"><string>sꜣ</string></f>
+          <f name="translation"><string>son</string></f>
+          <f name="pos"><string>n</string></f>
         </fs>
       </w>
       <w type="basic" xml:id="w68">
@@ -654,9 +654,9 @@
         <seg type="transliteration">mry=f</seg>
         <gloss>his beloved</gloss>
         <fs type="lemma">
-          <f name="transliteration"> <string>mrj</string> </f>
-          <f name="translation"> <string>love</string> </f>
-          <f name="pos"> <string>v</string> </f>
+          <f name="transliteration"><string>mrj</string></f>
+          <f name="translation"><string>love</string></f>
+          <f name="pos"><string>v</string></f>
         </fs>
       </w>
       <w type="basic" xml:id="w69">
@@ -664,22 +664,22 @@
         <seg type="transliteration">n st-jb=f</seg>
         <gloss>his favourite</gloss>
         <fs type="lemma">
-          <f name="transliteration"> <string>st-jb</string> </f>
-          <f name="translation"> <string>affection</string> </f>
-          <f name="pos"> <string>n</string> </f>
+          <f name="transliteration"><string>st-jb</string></f>
+          <f name="translation"><string>affection</string></f>
+          <f name="pos"><string>n</string></f>
         </fs>
         <fs type="sense">
-          <f name="transliteration"> <string>n ~=f</string> </f>
-          <f name="translation"> <string>his favourite</string> </f>
+          <f name="transliteration"><string>n ~=f</string></f>
+          <f name="translation"><string>his favourite</string></f>
         </fs>
       </w>
       <w type="names" xml:id="w70">
         <seg type="hieroglyphic">𓀸𓅱</seg>
         <seg type="transliteration">Mnjw</seg>
         <fs type="lemma">
-          <f name="transliteration"> <string>Mnjw</string> </f>
-          <f name="translation"> <string>Meniu</string> </f>
-          <f name="pos"> <string>proper noun</string> </f>
+          <f name="transliteration"><string>Mnjw</string></f>
+          <f name="translation"><string>Meniu</string></f>
+          <f name="pos"><string>proper noun</string></f>
         </fs>
       </w>
     </body>

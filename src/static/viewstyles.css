@@ -191,6 +191,18 @@ h3 {
 	font-size: 120%;
 }
 
+table.glosses {
+	border-collapse: collapse;
+}
+
+table.glosses td:nth-child(-n+2) {
+    white-space: nowrap;
+}
+
+table.glosses td {
+	padding-right: 1em;
+}
+
 .commentary {
 	font-style: italic;
 	margin-block-start: 0.6em;

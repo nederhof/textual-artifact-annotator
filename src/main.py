@@ -10,8 +10,8 @@ from lib.extraction import extract_graphics, extract_resources, \
 		extract_commentary, extract_sections, extract_phrases, extract_words
 from lib.compilation import compile_inscription, expand_main, compile_lexicon, compile_fonts
 
-# DEBUG = True
-DEBUG = False
+DEBUG = True
+# DEBUG = False
 
 MAIN = 'main.xml'
 

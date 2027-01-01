@@ -4,7 +4,7 @@ from lxml import etree
 from hieropy import UniFontBuilder, UniParser
 
 from lib.extraction import convert_text_to_html, extract_hieroglyphic, Footnotes
-from lib.lexicon import convert_to_html_lexicon, convert_to_tei_lexicon
+from lib.lexicon import convert_to_html_lexicon, convert_to_html_glosses, convert_to_tei_lexicon
 from lib.graphics import annotation_file, main_annotations, extract_annotations, extract_vocabulary_annotations
 
 COMPILED_DIR = 'compiled'
@@ -66,6 +66,9 @@ def expand_resource(inscription_path, resource, annotations, footnote_records, m
 		case 'vocabulary': 
 			expanded, lemma_to_occurrences = convert_to_html_lexicon([resource_path])
 			resource_annotations = extract_vocabulary_annotations(annotation_path, lemma_to_occurrences)
+		case 'glosses':
+			expanded = convert_to_html_glosses(resource_path)
+			resource_annotations = extract_annotations(annotation_path)
 	annotations.update(resource_annotations)
 	for elem in expanded:
 		resource.addprevious(elem)
@@ -97,9 +100,9 @@ def expand_main(inscription_path, main_tree, graphics, typ):
 				page_to_annotations[page_id][focusable_id] = main_id_to_annotation[focusable_id]
 		footnote_records = Footnotes(page_id, notesection)
 		for resource in page.xpath('./resource[@type][@file]'):
-			has_vocab = has_vocab or \
-				expand_resource(inscription_path, resource, page_to_annotations[page_id], footnote_records,
+			is_vocab = expand_resource(inscription_path, resource, page_to_annotations[page_id], footnote_records,
 						markers=markers)
+			has_vocab = has_vocab or is_vocab
 		footnote_records.make_footnote_section(page)
 		content = ''.join(etree.tostring(child, encoding='unicode') for child in page)
 		pages.append({ 'id': page_id, 'title': page_title, 'content': content })

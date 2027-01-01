@@ -3,6 +3,8 @@ from lxml import etree
 import json
 import unicodedata
 
+from lib.extraction import convert_to_children
+
 TEI = 'http://www.tei-c.org/ns/1.0'
 NS_TEI = { 'tei': TEI }
 NS_XML = 'http://www.w3.org/XML/1998/namespace'
@@ -106,6 +108,65 @@ def convert_to_html_lexicon(paths):
 			elements.extend(elems)
 			lemma_to_occurrences.update(lem_to_oc)
 	return elements, lemma_to_occurrences
+
+def convert_to_html_gloss(elem):
+	hieroglyphic = ''
+	transliteration = ''
+	translation = ''
+	lemma_translation = ''
+	for child in elem:
+		if child.tag == TEI_name('seg'):
+			typ = child.get('type')
+			match typ:
+				case 'hieroglyphic':
+					hieroglyphic = child.text
+				case 'transliteration':
+					transliteration = child.text
+		elif child.tag == TEI_name('gloss'):
+			translation = child.text
+		elif child.tag == TEI_name('fs'):
+			for f in child:
+				if f.tag == TEI_name('f') and f.get('name') == 'translation':
+					lemma_translation = ''.join(f.itertext()).strip()
+	translation = translation or lemma_translation
+	return (hieroglyphic, transliteration, translation) \
+			if hieroglyphic or transliteration or translation else None
+
+def convert_to_html_glosses(path, markers=False):
+	tree = etree.parse(path)
+	body = tree.find('.//tei:body', namespaces=NS_TEI)
+	glosses = []
+	table = None
+	for elem in body:
+		if elem.tag == TEI_name('cb'):
+			name = elem.get('n')
+			h3_html = etree.Element('h3')
+			h3_html.text = name
+			glosses.append(h3_html)
+			table = None
+		elif elem.tag == TEI_name('label'):
+			h2_html = etree.Element('h2')
+			convert_to_children(elem, h2_html, None)
+			glosses.append(h2_html)
+			table = None
+		elif elem.tag == TEI_name('w'):
+			word_id = elem.get(XML_ID)
+			gloss = convert_to_html_gloss(elem)
+			if gloss: 
+				row = etree.Element('tr', { 'class': 'focusable', 'id': word_id })
+				cells = [etree.SubElement(row, 'td') for _ in range(3)]
+				if table is None:
+					table = etree.Element('table', { 'class': 'glosses' })
+					glosses.append(table)
+				hieroglyphic, transliteration, translation = gloss
+				for cell, text, cls in zip(\
+						cells,\
+						(hieroglyphic, transliteration, translation),\
+						('hieroglyphic-hlr', 'transliteration', 'translation')):
+					span = etree.SubElement(cell, 'span', { 'class': cls })
+					span.text = text
+				table.append(row)
+	return glosses
 
 #######################################################
 

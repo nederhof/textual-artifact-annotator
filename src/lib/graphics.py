@@ -6,7 +6,7 @@ ANNOTATIONS = 'annotations'
 def annotation_file(inscription_path, resource, unit):
 	d = inscription_path / ANNOTATIONS
 	d.mkdir(exist_ok=True)
-	if unit in ['commentary', 'hieroglyphic', 'transliteration', 'vocabulary']:
+	if unit in ['commentary', 'hieroglyphic', 'transliteration', 'vocabulary', 'glosses']:
 		file = f'{Path(resource).with_suffix("")}.json'
 	else:
 		file = f'{Path(resource).with_suffix("")}_{unit}.json'

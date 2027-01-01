@@ -169,4 +169,8 @@ We read <span class="transliteration">b</span> for this sign, to form the name <
 <resource type="vocabulary" file="words.xml" />
 </page>
 
+<page id="glosses" title="Glosses">
+<resource type="glosses" file="words.xml" />
+</page>
+
 </main>

@@ -108,17 +108,6 @@ def add_direction_elem(style, parent):
 	marker = etree.SubElement(parent, 'span', { 'class': 'direction-marker' })
 	marker.text = marker_text
 
-# TODO not currently needed
-def convert_ab_to_html(ab, footnote_records, focus_unit):
-	if focus_unit == 'phrases':
-		ab_id = ab.get(XML_ID)
-		phrase_html = etree.Element('div', { 'id': ab_id, 'class': 'phrase focusable' })
-	else:
-		phrase_html = etree.Element('div', { 'class': 'phrase' })
-	for seg in ab.xpath('./tei:seg', namespaces=NS_TEI):
-		phrase_html.append(convert_seg_to_seg(seg, rtl, footnote_records))
-	return [phrase_html]
-
 def convert_text_to_html(file, footnote_records, focus_unit, markers=False):
 	tree = etree.parse(file)
 	body = tree.find('.//tei:body', namespaces=NS_TEI)
@@ -168,12 +157,6 @@ def convert_elem_to_html(elem, footnote_records, focus_unit, markers=False):
 		return [p]
 	else:
 		return []
-
-# TODO not implemented
-def convert_to_lexicon(file):
-	tree = etree.parse(file)
-	body = tree.find('.//tei:body', namespaces=NS_TEI)
-	return [convert_ab_to_div(div) for ab in body.findall('tei:ab', namespaces=NS_TEI)]
 
 def convert_to_children(src, dst, footnote_records, inline=False):
 	append_text(dst, src.text)
