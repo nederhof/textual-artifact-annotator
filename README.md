@@ -2,6 +2,8 @@
 
 Links areas on an artifact (image or 3D model) to parts of a text represented using TEI.
 
+For demos, see [GitHub Pages](https://nederhof.github.io/textual-artifact-annotator/).
+
 ## Requirements
  
 - Python 3.10 or later
