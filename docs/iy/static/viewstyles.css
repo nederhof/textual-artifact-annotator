@@ -1,5 +1,5 @@
-@font-face { font-family: 'HieroFontHLR'; src: url('/fonts/hierofont-hlr.ttf') format('opentype'); }
-@font-face { font-family: 'HieroFontHRL'; src: url('/fonts/hierofont-hrl.ttf') format('opentype'); }
+@font-face { font-family: 'HieroFontHLR'; src: url('./fonts/hierofont-hlr.ttf') format('opentype'); }
+@font-face { font-family: 'HieroFontHRL'; src: url('./fonts/hierofont-hrl.ttf') format('opentype'); }
 
 html, body {
 	margin: 0;
