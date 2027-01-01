@@ -49,7 +49,7 @@ def compile_inscription(inscription_path, main_tree, graphics, typ):
 		shutil.copy(inscription_path / image, images_dir / image)
 	fonts_dir = compiled_dir / 'fonts'
 	fonts_dir.mkdir(exist_ok=True)
-	for font in ['hierofont.ttf', 'hierofont-hlr.ttf', 'hierofont-hrl.ttf']:
+	for font in ['hierofont-hlr.ttf', 'hierofont-hrl.ttf']:
 		font_path = inscription_path / font
 		if font_path.is_file():
 			shutil.copy(font_path, fonts_dir / font)
