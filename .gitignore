@@ -1,3 +1,5 @@
 __pycache__/
-annotations/
+compiled/
+2d/**/*.ttf
+3d/**/*.ttf
 .venv/

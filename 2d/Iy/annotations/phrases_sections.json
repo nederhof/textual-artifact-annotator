@@ -1,0 +1,478 @@
+{
+  "outlineColor": "#1b3098",
+  "fillColor": null,
+  "alpha": 0.5,
+  "idAndShapes": [
+    {
+      "id": "d01",
+      "shapes": [
+        {
+          "type": "bezierPath",
+          "nodes": [
+            {
+              "x": 3785,
+              "y": 1203,
+              "type": "corner",
+              "inHandleX": 3789,
+              "inHandleY": 1327,
+              "outHandleX": 3175,
+              "outHandleY": 1262
+            },
+            {
+              "x": 1973,
+              "y": 1361,
+              "type": "corner",
+              "inHandleX": 2584,
+              "inHandleY": 1307,
+              "outHandleX": 1602,
+              "outHandleY": 1399
+            },
+            {
+              "x": 1003,
+              "y": 1558,
+              "type": "corner",
+              "inHandleX": 1335,
+              "inHandleY": 1490,
+              "outHandleX": 988,
+              "outHandleY": 1650
+            },
+            {
+              "x": 966,
+              "y": 1817,
+              "type": "corner",
+              "inHandleX": 977,
+              "inHandleY": 1719,
+              "outHandleX": 1386,
+              "outHandleY": 1771
+            },
+            {
+              "x": 2209,
+              "y": 1690,
+              "type": "corner",
+              "inHandleX": 1792,
+              "inHandleY": 1735,
+              "outHandleX": 2741,
+              "outHandleY": 1650
+            },
+            {
+              "x": 3480,
+              "y": 1589,
+              "type": "corner",
+              "inHandleX": 3018,
+              "inHandleY": 1629,
+              "outHandleX": 3492,
+              "outHandleY": 1740
+            },
+            {
+              "x": 3513,
+              "y": 1981,
+              "type": "corner",
+              "inHandleX": 3513,
+              "inHandleY": 1878,
+              "outHandleX": 3592,
+              "outHandleY": 1972
+            },
+            {
+              "x": 3822,
+              "y": 1962,
+              "type": "corner",
+              "inHandleX": 3748,
+              "inHandleY": 1965,
+              "outHandleX": 3807,
+              "outHandleY": 1650
+            }
+          ],
+          "outlineColor": "#1b3098",
+          "fillColor": null,
+          "alpha": 0.5
+        }
+      ]
+    },
+    {
+      "id": "d02",
+      "shapes": [
+        {
+          "type": "bezierPath",
+          "nodes": [
+            {
+              "x": 3480,
+              "y": 1589,
+              "type": "corner",
+              "inHandleX": 3491,
+              "inHandleY": 1720,
+              "outHandleX": 3056,
+              "outHandleY": 1623
+            },
+            {
+              "x": 2209,
+              "y": 1690,
+              "type": "corner",
+              "inHandleX": 2632,
+              "inHandleY": 1656,
+              "outHandleX": 1794,
+              "outHandleY": 1732
+            },
+            {
+              "x": 966,
+              "y": 1817,
+              "type": "corner",
+              "inHandleX": 1380,
+              "inHandleY": 1774,
+              "outHandleX": 964,
+              "outHandleY": 1926
+            },
+            {
+              "x": 960,
+              "y": 2146,
+              "type": "corner",
+              "inHandleX": 962,
+              "inHandleY": 2036,
+              "outHandleX": 1593,
+              "outHandleY": 2104
+            },
+            {
+              "x": 2859,
+              "y": 2020,
+              "type": "corner",
+              "inHandleX": 2235,
+              "inHandleY": 2060,
+              "outHandleX": 2870,
+              "outHandleY": 2146
+            },
+            {
+              "x": 2869,
+              "y": 2416,
+              "type": "corner",
+              "inHandleX": 2858,
+              "inHandleY": 2289,
+              "outHandleX": 3197,
+              "outHandleY": 2404
+            },
+            {
+              "x": 3849,
+              "y": 2367,
+              "type": "corner",
+              "inHandleX": 3521,
+              "inHandleY": 2379,
+              "outHandleX": 3840,
+              "outHandleY": 2232
+            },
+            {
+              "x": 3822,
+              "y": 1962,
+              "type": "corner",
+              "inHandleX": 3831,
+              "inHandleY": 2097,
+              "outHandleX": 3719,
+              "outHandleY": 1968
+            },
+            {
+              "x": 3513,
+              "y": 1981,
+              "type": "corner",
+              "inHandleX": 3616,
+              "inHandleY": 1974,
+              "outHandleX": 3502,
+              "outHandleY": 1850
+            }
+          ],
+          "outlineColor": "#1b3098",
+          "fillColor": null,
+          "alpha": 0.5
+        }
+      ]
+    },
+    {
+      "id": "d03",
+      "shapes": [
+        {
+          "type": "bezierPath",
+          "nodes": [
+            {
+              "x": 2859,
+              "y": 2020,
+              "type": "corner",
+              "inHandleX": 2862,
+              "inHandleY": 2152,
+              "outHandleX": 2226,
+              "outHandleY": 2062
+            },
+            {
+              "x": 960,
+              "y": 2146,
+              "type": "corner",
+              "inHandleX": 1593,
+              "inHandleY": 2104,
+              "outHandleX": 933,
+              "outHandleY": 2272
+            },
+            {
+              "x": 910,
+              "y": 2536,
+              "type": "corner",
+              "inHandleX": 914,
+              "inHandleY": 2424,
+              "outHandleX": 1431,
+              "outHandleY": 2512
+            },
+            {
+              "x": 2483,
+              "y": 2446,
+              "type": "corner",
+              "inHandleX": 1961,
+              "inHandleY": 2470,
+              "outHandleX": 2493,
+              "outHandleY": 2570
+            },
+            {
+              "x": 2509,
+              "y": 2816,
+              "type": "corner",
+              "inHandleX": 2498,
+              "inHandleY": 2691,
+              "outHandleX": 2964,
+              "outHandleY": 2790
+            },
+            {
+              "x": 3873,
+              "y": 2744,
+              "type": "corner",
+              "inHandleX": 3418,
+              "inHandleY": 2769,
+              "outHandleX": 3865,
+              "outHandleY": 2618
+            },
+            {
+              "x": 3849,
+              "y": 2367,
+              "type": "corner",
+              "inHandleX": 3857,
+              "inHandleY": 2492,
+              "outHandleX": 3522,
+              "outHandleY": 2383
+            },
+            {
+              "x": 2869,
+              "y": 2416,
+              "type": "corner",
+              "inHandleX": 3195,
+              "inHandleY": 2399,
+              "outHandleX": 2865,
+              "outHandleY": 2284
+            }
+          ],
+          "outlineColor": "#1b3098",
+          "fillColor": null,
+          "alpha": 0.5
+        }
+      ]
+    },
+    {
+      "id": "d04",
+      "shapes": [
+        {
+          "type": "bezierPath",
+          "nodes": [
+            {
+              "x": 2509,
+              "y": 2816,
+              "type": "corner",
+              "inHandleX": 2963,
+              "inHandleY": 2792,
+              "outHandleX": 2500,
+              "outHandleY": 2692
+            },
+            {
+              "x": 2483,
+              "y": 2446,
+              "type": "corner",
+              "inHandleX": 2491,
+              "inHandleY": 2569,
+              "outHandleX": 1958,
+              "outHandleY": 2476
+            },
+            {
+              "x": 910,
+              "y": 2536,
+              "type": "corner",
+              "inHandleX": 1434,
+              "inHandleY": 2506,
+              "outHandleX": 911,
+              "outHandleY": 2650
+            },
+            {
+              "x": 931,
+              "y": 3234,
+              "type": "corner",
+              "inHandleX": 925,
+              "inHandleY": 3115,
+              "outHandleX": 1830,
+              "outHandleY": 3203
+            },
+            {
+              "x": 3665,
+              "y": 3127,
+              "type": "corner",
+              "inHandleX": 2766,
+              "inHandleY": 3157,
+              "outHandleX": 3673,
+              "outHandleY": 3231
+            },
+            {
+              "x": 3672,
+              "y": 3421,
+              "type": "corner",
+              "inHandleX": 3672,
+              "inHandleY": 3280,
+              "outHandleX": 3752,
+              "outHandleY": 3415
+            },
+            {
+              "x": 3909,
+              "y": 3392,
+              "type": "corner",
+              "inHandleX": 3828,
+              "inHandleY": 3398,
+              "outHandleX": 3892,
+              "outHandleY": 3160
+            },
+            {
+              "x": 3873,
+              "y": 2744,
+              "type": "corner",
+              "inHandleX": 3889,
+              "inHandleY": 2976,
+              "outHandleX": 3418,
+              "outHandleY": 2768
+            }
+          ],
+          "outlineColor": "#1b3098",
+          "fillColor": null,
+          "alpha": 0.5
+        }
+      ]
+    },
+    {
+      "id": "d05",
+      "shapes": [
+        {
+          "type": "polygon",
+          "nodes": [
+            {
+              "x": 3909,
+              "y": 3392
+            },
+            {
+              "x": 3972,
+              "y": 4474
+            },
+            {
+              "x": 4125,
+              "y": 6308
+            },
+            {
+              "x": 3856,
+              "y": 6308
+            },
+            {
+              "x": 3727,
+              "y": 4463
+            },
+            {
+              "x": 3674,
+              "y": 3420
+            }
+          ],
+          "outlineColor": "#1b3098",
+          "fillColor": null,
+          "alpha": 0.5
+        }
+      ]
+    },
+    {
+      "id": "d06",
+      "shapes": [
+        {
+          "type": "bezierPath",
+          "nodes": [
+            {
+              "x": 932,
+              "y": 3234,
+              "type": "corner",
+              "inHandleX": 933,
+              "inHandleY": 3403,
+              "outHandleX": 1249,
+              "outHandleY": 3219
+            },
+            {
+              "x": 1903,
+              "y": 3197,
+              "type": "corner",
+              "inHandleX": 1586,
+              "inHandleY": 3211,
+              "outHandleX": 1903,
+              "outHandleY": 3326
+            },
+            {
+              "x": 1917,
+              "y": 3608,
+              "type": "corner",
+              "inHandleX": 1917,
+              "inHandleY": 3478,
+              "outHandleX": 1844,
+              "outHandleY": 3614
+            },
+            {
+              "x": 1711,
+              "y": 3624,
+              "type": "corner",
+              "inHandleX": 1789,
+              "inHandleY": 3618,
+              "outHandleX": 1715,
+              "outHandleY": 3749
+            },
+            {
+              "x": 1709,
+              "y": 4061,
+              "type": "corner",
+              "inHandleX": 1715,
+              "inHandleY": 3913,
+              "outHandleX": 1627,
+              "outHandleY": 4068
+            },
+            {
+              "x": 1463,
+              "y": 4084,
+              "type": "corner",
+              "inHandleX": 1545,
+              "inHandleY": 4076,
+              "outHandleX": 1440,
+              "outHandleY": 3954
+            },
+            {
+              "x": 1390,
+              "y": 3704,
+              "type": "corner",
+              "inHandleX": 1413,
+              "inHandleY": 3833,
+              "outHandleX": 1247,
+              "outHandleY": 3719
+            },
+            {
+              "x": 942,
+              "y": 3730,
+              "type": "corner",
+              "inHandleX": 1084,
+              "inHandleY": 3714,
+              "outHandleX": 940,
+              "outHandleY": 3561
+            }
+          ],
+          "outlineColor": "#1b3098",
+          "fillColor": null,
+          "alpha": 0.5
+        }
+      ]
+    }
+  ]
+}
