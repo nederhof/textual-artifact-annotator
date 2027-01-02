@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<main title="Coffin of Psamtik" graphics="psamtik.glb">
+<params tiltmin="-90" tiltmax="90" caps="-y" markers="true" />
+
+<page id="intro" title="Introduction">
+
+<h2>PAHMA 5-522</h2>
+<p>
+Psamtik was an overseer of an enclave of Libyan mercenaries (the Temehu), as
+well as chief physician. He had the wealth and proximity to the king to build
+himself a magnificent tomb in the form of a room-sized underground
+sarcophagus, with this basalt sarcophagus lid of about 2.46 meters
+long, weighing approximately 3 ton.
+Strangely, he was never buried in his tomb, and the
+lid was left propped above its basin, waiting for his body
+to be deposited inside.
+</p>
+<p>
+The lid is anthropoid in form but with squarish broad face, large ears
+and a smooth unarticulated body and slightly protruding feet.
+Much of the inscription consists of (fragments of) spells from the Pyramid Texts,
+the Coffin Texts and the Book of the Dead. In addition, there are speeches of
+gods in favor of the deceased.
+</p>
+<p>
+An almost identical text is found on the stone anthropoid coffin of Tiannahebu,
+published by Pernigotti (1977).
+</p>
+
+<h2>Bibliography</h2>
+<ul>
+<li>M.A. Barsanti. <em>Fouilles autour de la pyramide d'Ounas: Les
+tombeaux de Psamm&#233;tique et de Setariban</em>. Annales du Service des Antiquit&#233;s de
+l'&#201;gypte 1, 161-188, 1900.</li>
+<li>L. Gestermann. <em>Grab und Stele von Psametich, Oberarzt und Vorsteher der <span class="transliteration">Ṯmḥ.w</span></em>.
+Revue d'&#201;gyptologie 52, 127-149, 2001.</li>
+<li>S. Pernigotti. <em>La tomba di Ciennehebu, capo della flotta del Re</em>.
+Pisa: Giardini, 1977.</li>
+</ul>
+
+<h2>Acknowledgements</h2>
+<p>
+The coffin belongs to the
+<a href="https://hearstmuseum.berkeley.edu/"
+target="_blank">Phoebe A. Hearst Museum of Anthropology</a>.
+These pages were prepared by Rita Lucarelli,
+Kea Johnston and Mark-Jan Nederhof, for the
+<a href="http://3dcoffins.berkeley.edu/"
+target="_blank">Book of the Dead in 3D</a>, using the Textual Artifact Annotator.
+</p>
+</page>
+
+<page id="context" title="Context">
+
+<p>
+This sarcophagus lid was found by Alessandro Barsanti and Gaston Maspero in
+1900. It was bought by W.H. Hearst, on a trip to Egypt, and arrived in Berkeley
+by ship in 1903. It was presented to the museum as a gift.
+</p>
+
+<div class="content-columns">
+<div>
+<h2>Provenance</h2>
+<p>
+<img src="map.jpg" alt="map" width="100%"/>
+</p>
+<p>
+The tomb of Psamtik is located in Saqqara.
+A stela belonging to the same individual was found in the Serapeum.
+</p>
+</div>
+<div>
+<h2>Period</h2>
+<p>
+The stela can be dated to the 26th year of the reign of Amasis
+(570-526 BCE). The sarcophagus therefore probably dates towards the end of the 26th
+dynasty. This is consistent with stylistic features of the sarcophagus and the tomb.
+</p>
+<p>
+<img src="timeline.jpg" alt="timeline" width="100%"/>
+</p>
+</div>
+</div>
+
+</page>
+
+<page id="persons" title="Persons">
+
+<h2>Family</h2>
+<div id="psamtik" class="focusable">
+<p>
+Psamtik is mentioned with the titles of 'chief physician' and of 'overseer of the Temehu'.
+The deceased is also referred to as 'the Osiris'.
+</p>
+</div>
+<div id="tagemiraset" class="focusable">
+<p>
+From the coffin as well as from the stela, we know that
+the name of Psamtik's mother was <span class="transliteration">Tꜣ-gm-jr-Ꜣst</span>, but
+only his stela mentions the name of his father, <span class="transliteration">Ḥr-sꜣ-Ꜣst</span>.
+</p>
+</div>
+<h2>Gods</h2>
+<p>
+Several gods are depicted.
+</p>
+<div id="nut" class="focusable">
+<p>
+Below the collar is Nut, holding <span class="hieroglyphic-hlr hieroglyphic-inline">𓆄</span> in each hand, and spreading her
+wings over the deceased to ward off evil influences.
+</p>
+</div>
+<div id="shining" class="focusable">
+<p>
+On the right and left sides are eight speeches of gods, followed their by
+depictions. Four of these are
+the sons of Horus, namely Imset, Duamutef, Hapi, and Qebehsenuef, depicted
+top-most. Three more are Maitef, Horkhentyirty, and Kherybaqef,
+who together with the sons of Horus are the
+Seven Shining Ones, the protectors of the body of Osiris.
+The eighth god is Anubis, the god associated with mummification, whose speech
+is left implicit.
+</p>
+</div>
+<div id="isisnephthys" class="focusable">
+<p>
+At the bottom are speeches by Isis and Nephthys.
+</p>
+</div>
+</page>
+
+<page id="text" title="Text">
+<resource type="sections" file="phrases.xml" />
+</page>
+
+<page id="vocabulary" title="Vocabulary">
+<resource type="vocabulary" file="words.xml" />
+</page>
+
+<page id="glosses" title="Glosses">
+<resource type="glosses" file="words.xml" />
+</page>
+
+</main>

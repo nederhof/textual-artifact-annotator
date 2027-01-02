@@ -1,0 +1,1793 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Coffin of Psamtik: words</title>
+      </titleStmt>
+      <publicationStmt>
+        <p>https://3dcoffins.berkeley.edu/</p>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Prepared by Rita Lucarelli, Kea Johnston and Mark-Jan Nederhof, for the Book of the Dead in 3D.</p>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div>
+        <head type="editorial">Front</head>
+        <w type="basic" xml:id="w001">
+          <seg type="hieroglyphic">𓆓𓐳𓌃</seg>
+          <seg type="transliteration">ḏd-mdw</seg>
+          <fs type="lemma">
+            <f name="transliteration"><string>ḏd-mdw</string></f>
+            <f name="translation"><string>words to be said</string></f>
+            <f name="pos"><string>literary</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w002">
+          <seg type="hieroglyphic">𓉔𓄿</seg>
+          <seg type="transliteration">hꜣ</seg>
+          <fs type="lemma">
+            <f name="transliteration"><string>hꜣ</string></f>
+            <f name="translation"><string>O</string></f>
+            <f name="pos"><string>interjection</string></f>
+          </fs>
+        </w>
+        <w type="gods" xml:id="w003">
+          <seg type="hieroglyphic">𓊨𓐰𓁹</seg>
+          <seg type="transliteration">Wsjr</seg>
+          <fs type="lemma">
+            <f name="transliteration"><string>Wsjr</string></f>
+            <f name="translation"><string>Osiris</string></f>
+            <f name="pos"><string>proper noun</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w004">
+          <seg type="hieroglyphic">𓅨𓐰𓌕𓑀𓏌</seg>
+          <seg type="transliteration">wr-swnw</seg>
+          <fs type="lemma">
+            <f name="transliteration"><string>wr-swnw</string></f>
+            <f name="translation"><string>chief physician</string></f>
+            <f name="pos"><string>n</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w005">
+          <seg type="hieroglyphic">𓅓𓐰𓂋</seg>
+          <seg type="transliteration">jmj-rꜣ</seg>
+          <fs type="lemma">
+            <f name="transliteration"><string>jmj-rꜣ</string></f>
+            <f name="translation"><string>overseer</string></f>
+            <f name="pos"><string>n</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w006">
+          <seg type="hieroglyphic">𓍘𓐱𓅓𓎛𓐱𓅱</seg>
+          <seg type="transliteration">ṯmḥw</seg>
+          <fs type="lemma">
+            <f name="transliteration"><string>ṯmḥw</string></f>
+            <f name="translation"><string>Temehu</string></f>
+            <f name="pos"><string>n (pl)</string></f>
+          </fs>
+        </w>
+        <w type="names" xml:id="w007">
+          <seg type="hieroglyphic">𓊪𓐱𓋴𓐰𓅓𓍿𓐰𓎡</seg>
+          <seg type="transliteration">Psmṯk</seg>
+          <fs type="lemma">
+            <f name="transliteration"><string>Psmṯk</string></f>
+            <f name="translation"><string>Psamtik</string></f>
+            <f name="pos"><string>proper noun</string></f>
+          </fs>
+        </w>
+        <w type="gods" xml:id="w008">
+          <seg type="hieroglyphic">𓅃</seg>
+          <seg type="transliteration">Ḥr</seg>
+          <fs type="lemma">
+            <f name="transliteration"><string>Ḥr</string></f>
+            <f name="translation"><string>Horus</string></f>
+            <f name="pos"><string>proper noun</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w009">
+          <seg type="hieroglyphic">𓄟𓐱𓅱𓐰𓆑</seg>
+          <seg type="transliteration">msw=f</seg>
+          <gloss>his children</gloss>
+          <fs type="lemma">
+            <f name="transliteration"><string>ms</string></f>
+            <f name="translation"><string>child</string></f>
+            <f name="pos"><string>n</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w010">
+          <seg type="hieroglyphic">𓋴𓐱𓅭𓐴𓂻𓋴𓐱𓈖</seg>
+          <seg type="transliteration">sꜣ=sn</seg>
+          <gloss>they stay</gloss>
+          <fs type="lemma">
+            <f name="transliteration"><string>sꜣj</string></f>
+            <f name="translation"><string>linger</string></f>
+            <f name="pos"><string>v (3inf)</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w011">
+          <seg type="hieroglyphic">𓐍𓐰𓂋𓎡</seg>
+          <seg type="transliteration">ḫr=k</seg>
+          <gloss>with you</gloss>
+          <fs type="lemma">
+            <f name="transliteration"><string>ḫr</string></f>
+            <f name="translation"><string>with</string></f>
+            <f name="pos"><string>prep</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w012">
+          <seg type="hieroglyphic">𓂜</seg>
+          <seg type="transliteration">n</seg>
+          <fs type="lemma">
+            <f name="transliteration"><string>n</string></f>
+            <f name="translation"><string>not</string></f>
+            <f name="pos"><string>neg</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w013">
+          <seg type="hieroglyphic">𓈟𓐱𓅓𓐴𓂻</seg>
+          <seg type="transliteration">ḥm</seg>
+          <fs type="lemma">
+            <f name="transliteration"><string>ḥm</string></f>
+            <f name="translation"><string>retreat</string></f>
+            <f name="pos"><string>v</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w014">
+          <seg type="hieroglyphic">𓇋𓐱𓅓𓐱𓋴𓐰𓈖</seg>
+          <seg type="transliteration">jm=sn</seg>
+          <gloss>of them</gloss>
+          <fs type="lemma">
+            <f name="transliteration"><string>m</string></f>
+            <f name="translation"><string>in</string></f>
+            <f name="pos"><string>prep</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w015">
+          <seg type="hieroglyphic">𓐷𓆑𓐰𓀋𓐸𓐱𓋴𓈖</seg>
+          <seg type="transliteration">fꜣ=sn</seg>
+          <gloss>they carry</gloss>
+          <fs type="lemma">
+            <f name="transliteration"><string>fꜣj</string></f>
+            <f name="translation"><string>raise</string></f>
+            <f name="pos"><string>v (3inf)</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w016">
+          <seg type="hieroglyphic">𓍿𓐱𓅱</seg>
+          <seg type="transliteration">ṯw</seg>
+          <fs type="lemma">
+            <f name="transliteration"><string>ṯw</string></f>
+            <f name="translation"><string>you</string></f>
+            <f name="pos"><string>pron</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w017">
+          <seg type="hieroglyphic">𓊪𓐱𓋴𓐰𓈙</seg>
+          <seg type="transliteration">pšš</seg>
+          <fs type="lemma">
+            <f name="transliteration"><string>pšš</string></f>
+            <f name="translation"><string>spread</string></f>
+            <f name="pos"><string>v (3lit)</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w018">
+          <seg type="hieroglyphic">𓋴</seg>
+          <seg type="transliteration">sj</seg>
+          <gloss>herself</gloss>
+          <fs type="lemma">
+            <f name="transliteration"><string>sj</string></f>
+            <f name="translation"><string>her</string></f>
+            <f name="pos"><string>pron</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w019">
+          <seg type="hieroglyphic">𓅐𓏏𓐰𓎡</seg>
+          <seg type="transliteration">mwt=k</seg>
+          <gloss>your mother</gloss>
+          <fs type="lemma">
+            <f name="transliteration"><string>mwt</string></f>
+            <f name="translation"><string>mother</string></f>
+            <f name="pos"><string>n (f)</string></f>
+          </fs>
+        </w>
+        <w type="gods" xml:id="w020">
+          <seg type="hieroglyphic">𓏌𓐱𓏏𓐰𓇯</seg>
+          <seg type="transliteration">Nwt</seg>
+          <fs type="lemma">
+            <f name="transliteration"><string>Nwt</string></f>
+            <f name="translation"><string>Nut</string></f>
+            <f name="pos"><string>proper noun</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w021">
+          <seg type="hieroglyphic">𓁷𓐰𓂋𓎡</seg>
+          <seg type="transliteration">ḥr=k</seg>
+          <gloss>over you</gloss>
+          <fs type="lemma">
+            <f name="transliteration"><string>ḥr</string></f>
+            <f name="translation"><string>on</string></f>
+            <f name="pos"><string>prep</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w022">
+          <seg type="hieroglyphic">𓅓</seg>
+          <seg type="transliteration">m</seg>
+          <gloss>in</gloss>
+          <fs type="lemma">
+            <f name="transliteration"><string>m</string></f>
+            <f name="translation"><string>in</string></f>
+            <f name="pos"><string>prep</string></f>
+          </fs>
+          <fs type="sense">
+            <f name="translation"><string>in (general)</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w023">
+          <seg type="hieroglyphic">𓐷𓂋𓐰𓈖𓐸𓐱𓋴</seg>
+          <seg type="transliteration">rn=s</seg>
+          <gloss>her name</gloss>
+          <fs type="lemma">
+            <f name="transliteration"><string>rn</string></f>
+            <f name="translation"><string>name</string></f>
+            <f name="pos"><string>n</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w024">
+          <seg type="hieroglyphic">𓈖</seg>
+          <seg type="transliteration">n</seg>
+          <fs type="lemma">
+            <f name="transliteration"><string>n</string></f>
+            <f name="translation"><string>of</string></f>
+            <f name="pos"><string>adj</string></f>
+          </fs>
+        </w>
+        <w type="places" xml:id="w025">
+          <seg type="hieroglyphic">𓈙𓐰𓏏𓊪𓐱𓏏𓐰𓇯</seg>
+          <seg type="transliteration">Štpt</seg>
+          <fs type="lemma">
+            <f name="transliteration"><string>Štpt</string></f>
+            <f name="translation"><string>Wadi Natrun</string></f>
+            <f name="pos"><string>proper noun</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w026">
+          <seg type="hieroglyphic">𓂋𓐰𓏙𓐱𓏏𓈖𓐰𓋴</seg>
+          <seg type="transliteration">rḏj{t}.n=s</seg>
+          <gloss>she has made</gloss>
+          <fs type="lemma">
+            <f name="transliteration"><string>rḏj</string></f>
+            <f name="translation"><string>give</string></f>
+            <f name="pos"><string>v (3inf)</string></f>
+          </fs>
+          <fs type="sense">
+            <f name="translation"><string>let</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w027">
+          <seg type="hieroglyphic">𓃹𓈖𓐰𓎡</seg>
+          <seg type="transliteration">wn=k</seg>
+          <gloss>you are</gloss>
+          <fs type="lemma">
+            <f name="transliteration"><string>wn</string></f>
+            <f name="translation"><string>to be</string></f>
+            <f name="pos"><string>v (2gem)</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w028">
+          <seg type="hieroglyphic">𓅓</seg>
+          <seg type="transliteration">m</seg>
+          <gloss>in</gloss>
+          <fs type="lemma">
+            <f name="transliteration"><string>m</string></f>
+            <f name="translation"><string>in</string></f>
+            <f name="pos"><string>prep</string></f>
+          </fs>
+          <fs type="sense">
+            <f name="translation"><string>(predication)</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w029">
+          <seg type="hieroglyphic">𓊹</seg>
+          <seg type="transliteration">nṯr</seg>
+          <fs type="lemma">
+            <f name="transliteration"><string>nṯr</string></f>
+            <f name="translation"><string>god</string></f>
+            <f name="pos"><string>n</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w030">
+          <seg type="hieroglyphic">𓂜</seg>
+          <seg type="transliteration">n</seg>
+          <fs type="lemma">
+            <f name="transliteration"><string>n</string></f>
+            <f name="translation"><string>not</string></f>
+            <f name="pos"><string>neg</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w031">
+          <seg type="hieroglyphic">𓐍𓐱𓏏𓐰𓆑𓐰𓎡</seg>
+          <seg type="transliteration">ḫftj=k</seg>
+          <gloss>your enemies</gloss>
+          <fs type="lemma">
+            <f name="transliteration"><string>ḫftj</string></f>
+            <f name="translation"><string>enemy</string></f>
+            <f name="pos"><string>n</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w032">
+          <seg type="hieroglyphic">𓅓</seg>
+          <seg type="transliteration">m</seg>
+          <gloss>in</gloss>
+          <fs type="lemma">
+            <f name="transliteration"><string>m</string></f>
+            <f name="translation"><string>in</string></f>
+            <f name="pos"><string>prep</string></f>
+          </fs>
+          <fs type="sense">
+            <f name="translation"><string>in (general)</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w033">
+          <seg type="hieroglyphic">𓂋𓐰𓈖𓐰𓎡</seg>
+          <seg type="transliteration">rn=k</seg>
+          <gloss>your name</gloss>
+          <fs type="lemma">
+            <f name="transliteration"><string>rn</string></f>
+            <f name="translation"><string>name</string></f>
+            <f name="pos"><string>n</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w034">
+          <seg type="hieroglyphic">𓈖</seg>
+          <seg type="transliteration">n</seg>
+          <fs type="lemma">
+            <f name="transliteration"><string>n</string></f>
+            <f name="translation"><string>of</string></f>
+            <f name="pos"><string>adj</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w035">
+          <seg type="hieroglyphic">𓊹𓐱𓅆</seg>
+          <seg type="transliteration">nṯr</seg>
+          <fs type="lemma">
+            <f name="transliteration"><string>nṯr</string></f>
+            <f name="translation"><string>god</string></f>
+            <f name="pos"><string>n</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w036">
+          <seg type="hieroglyphic">𓎸𓐱𓅓𓐰𓈖𓋴</seg>
+          <seg type="transliteration">ẖnm.n=s</seg>
+          <gloss>she has guarded</gloss>
+          <fs type="lemma">
+            <f name="transliteration"><string>ẖnm</string></f>
+            <f name="translation"><string>join</string></f>
+            <f name="pos"><string>v (3lit)</string></f>
+          </fs>
+          <fs type="sense">
+            <f name="translation"><string>guard</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w037">
+          <seg type="hieroglyphic">𓍿𓐰𓅱</seg>
+          <seg type="transliteration">ṯw</seg>
+          <fs type="lemma">
+            <f name="transliteration"><string>ṯw</string></f>
+            <f name="translation"><string>you</string></f>
+            <f name="pos"><string>pron</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w038">
+          <seg type="hieroglyphic">𓅖</seg>
+          <seg type="transliteration">m-ꜥ</seg>
+          <fs type="lemma">
+            <f name="transliteration"><string>m-ꜥ</string></f>
+            <f name="translation"><string>through</string></f>
+            <f name="pos"><string>prep</string></f>
+          </fs>
+          <fs type="sense">
+            <f name="translation"><string>from</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w039">
+          <seg type="hieroglyphic">𓐍𓐱𓏏</seg>
+          <seg type="transliteration">jḫt</seg>
+          <fs type="lemma">
+            <f name="transliteration"><string>jḫt</string></f>
+            <f name="translation"><string>thing</string></f>
+            <f name="pos"><string>n (f/m)</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w040">
+          <seg type="hieroglyphic">𓎟</seg>
+          <seg type="transliteration">nb</seg>
+          <fs type="lemma">
+            <f name="transliteration"><string>nb</string></f>
+            <f name="translation"><string>all</string></f>
+            <f name="pos"><string>adj</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w041">
+          <seg type="hieroglyphic">𓈋𓐱𓅱</seg>
+          <seg type="transliteration">ḏw</seg>
+          <fs type="lemma">
+            <f name="transliteration"><string>ḏw</string></f>
+            <f name="translation"><string>evil</string></f>
+            <f name="pos"><string>adj</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w042">
+          <seg type="hieroglyphic">𓅓</seg>
+          <seg type="transliteration">m</seg>
+          <gloss>in</gloss>
+          <fs type="lemma">
+            <f name="transliteration"><string>m</string></f>
+            <f name="translation"><string>in</string></f>
+            <f name="pos"><string>prep</string></f>
+          </fs>
+          <fs type="sense">
+            <f name="translation"><string>in (general)</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w043">
+          <seg type="hieroglyphic">𓂋𓐰𓈖𓐰𓊃</seg>
+          <seg type="transliteration">rn=s</seg>
+          <gloss>her name</gloss>
+          <fs type="lemma">
+            <f name="transliteration"><string>rn</string></f>
+            <f name="translation"><string>name</string></f>
+            <f name="pos"><string>n</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w044">
+          <seg type="hieroglyphic">𓈖</seg>
+          <seg type="transliteration">n</seg>
+          <fs type="lemma">
+            <f name="transliteration"><string>n</string></f>
+            <f name="translation"><string>of</string></f>
+            <f name="pos"><string>adj</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w045">
+          <seg type="hieroglyphic">𓎸𓐱𓅓𓏏</seg>
+          <seg type="transliteration">ẖnmt</seg>
+          <fs type="lemma">
+            <f name="transliteration"><string>ẖnmt</string></f>
+            <f name="translation"><string>guardian</string></f>
+            <f name="pos"><string>n (f)</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w046">
+          <seg type="hieroglyphic">𓅨𓐰𓂋</seg>
+          <seg type="transliteration">wrt</seg>
+          <fs type="lemma">
+            <f name="transliteration"><string>wr</string></f>
+            <f name="translation"><string>great</string></f>
+            <f name="pos"><string>adj-verb</string></f>
+          </fs>
+        </w>
+        <w type="gods" xml:id="w047">
+          <seg type="hieroglyphic">𓊨𓐱𓁹</seg>
+          <seg type="transliteration">Wsjr</seg>
+          <fs type="lemma">
+            <f name="transliteration"><string>Wsjr</string></f>
+            <f name="translation"><string>Osiris</string></f>
+            <f name="pos"><string>proper noun</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w048">
+          <seg type="hieroglyphic">𓅨𓐰𓌕𓑀𓏌</seg>
+          <seg type="transliteration">wr-swnw</seg>
+          <fs type="lemma">
+            <f name="transliteration"><string>wr-swnw</string></f>
+            <f name="translation"><string>chief physician</string></f>
+            <f name="pos"><string>n</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w049">
+          <seg type="hieroglyphic">𓅓𓐰𓂋</seg>
+          <seg type="transliteration">jmj-rꜣ</seg>
+          <fs type="lemma">
+            <f name="transliteration"><string>jmj-rꜣ</string></f>
+            <f name="translation"><string>overseer</string></f>
+            <f name="pos"><string>n</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w050">
+          <seg type="hieroglyphic">𓍘𓐱𓅓𓎛𓐱𓅱</seg>
+          <seg type="transliteration">ṯmḥw</seg>
+          <fs type="lemma">
+            <f name="transliteration"><string>ṯmḥw</string></f>
+            <f name="translation"><string>Temehu</string></f>
+            <f name="pos"><string>n (pl)</string></f>
+          </fs>
+        </w>
+        <w type="names" xml:id="w051">
+          <seg type="hieroglyphic">𓊪𓐱𓋴𓐰𓅓𓍿𓐰𓎡</seg>
+          <seg type="transliteration">Psmṯk</seg>
+          <fs type="lemma">
+            <f name="transliteration"><string>Psmṯk</string></f>
+            <f name="translation"><string>Psamtik</string></f>
+            <f name="pos"><string>proper noun</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w052">
+          <seg type="hieroglyphic">𓄟𓐰𓈖</seg>
+          <seg type="transliteration">ms.n</seg>
+          <gloss>born of</gloss>
+          <fs type="lemma">
+            <f name="transliteration"><string>msj</string></f>
+            <f name="translation"><string>give birth</string></f>
+            <f name="pos"><string>v (3inf)</string></f>
+          </fs>
+        </w>
+        <w type="names" xml:id="w053">
+          <seg type="hieroglyphic">𓄿𓐴𓏏𓅠𓐷𓁹𓐰𓂋𓐸𓐱𓐷𓊨𓐰𓏏𓐸</seg>
+          <seg type="transliteration">Tꜣ-gm-jr-Ꜣst</seg>
+          <fs type="lemma">
+            <f name="transliteration"><string>Tꜣ-gm-jr-Ꜣst</string></f>
+            <f name="translation"><string>Tagemiraset</string></f>
+            <f name="pos"><string>proper noun</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w054">
+          <seg type="hieroglyphic">𓅱𓐳𓏏𓐴𓏏</seg>
+          <seg type="transliteration">ṯwt</seg>
+          <fs type="lemma">
+            <f name="transliteration"><string>ṯwt</string></f>
+            <f name="translation"><string>you</string></f>
+            <f name="pos"><string>pron</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w055">
+          <seg type="hieroglyphic">𓅨</seg>
+          <seg type="transliteration">wr</seg>
+          <fs type="lemma">
+            <f name="transliteration"><string>wr</string></f>
+            <f name="translation"><string>great</string></f>
+            <f name="pos"><string>adj-verb</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w056">
+          <seg type="hieroglyphic">𓋴𓐱𓄟𓅱𓐱𓋴</seg>
+          <seg type="transliteration">msw=s</seg>
+          <gloss>her children</gloss>
+          <fs type="lemma">
+            <f name="transliteration"><string>ms</string></f>
+            <f name="translation"><string>child</string></f>
+            <f name="pos"><string>n</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w057">
+          <seg type="hieroglyphic">𓊵</seg>
+          <seg type="transliteration">ḥtp</seg>
+          <fs type="lemma">
+            <f name="transliteration"><string>ḥtp</string></f>
+            <f name="translation"><string>be satisfied</string></f>
+          </fs>
+          <fs type="sense">
+            <f name="translation"><string>gracious</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w058">
+          <seg type="hieroglyphic">𓈖𓐰𓎡</seg>
+          <seg type="transliteration">n=k</seg>
+          <gloss>to you</gloss>
+          <fs type="lemma">
+            <f name="transliteration"><string>n</string></f>
+            <f name="translation"><string>for</string></f>
+            <f name="pos"><string>prep</string></f>
+          </fs>
+        </w>
+        <w type="gods" xml:id="w059">
+          <seg type="hieroglyphic">𓅬𓐱𓃀</seg>
+          <seg type="transliteration">Gbb</seg>
+          <fs type="lemma">
+            <f name="transliteration"><string>Gbb</string></f>
+            <f name="translation"><string>Geb</string></f>
+            <f name="pos"><string>proper noun</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w060">
+          <seg type="hieroglyphic">𓌸𓐱𓐷𓂋𓐰𓈘𓐸𓈖𓐰𓆑</seg>
+          <seg type="transliteration">mr.n=f</seg>
+          <gloss>he loved</gloss>
+          <fs type="lemma">
+            <f name="transliteration"><string>mrj</string></f>
+            <f name="translation"><string>love</string></f>
+            <f name="pos"><string>v (3inf)</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w061">
+          <seg type="hieroglyphic">𓍿𓐱𓅱</seg>
+          <seg type="transliteration">ṯw</seg>
+          <fs type="lemma">
+            <f name="transliteration"><string>ṯw</string></f>
+            <f name="translation"><string>you</string></f>
+            <f name="pos"><string>pron</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w062">
+          <seg type="hieroglyphic">𓐍𓐱𓐍𓐰𓐍𓐰𓂝𓈖𓐰𓆑</seg>
+          <seg type="transliteration">ḫw.n=f</seg>
+          <gloss>he protected</gloss>
+          <fs type="lemma">
+            <f name="transliteration"><string>ḫwj</string></f>
+            <f name="translation"><string>protect</string></f>
+            <f name="pos"><string>v (3inf)</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w063">
+          <seg type="hieroglyphic">𓍿𓐱𓅱</seg>
+          <seg type="transliteration">ṯw</seg>
+          <fs type="lemma">
+            <f name="transliteration"><string>ṯw</string></f>
+            <f name="translation"><string>you</string></f>
+            <f name="pos"><string>pron</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w064">
+          <seg type="hieroglyphic">𓂋𓐰𓏙𓐱𓏏𓈖𓐰𓆑</seg>
+          <seg type="transliteration">rḏj{t}.n=f</seg>
+          <gloss>he has given</gloss>
+          <fs type="lemma">
+            <f name="transliteration"><string>rḏj</string></f>
+            <f name="translation"><string>give</string></f>
+            <f name="pos"><string>v (3inf)</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w065">
+          <seg type="hieroglyphic">𓈖𓐰𓎡</seg>
+          <seg type="transliteration">n=k</seg>
+          <gloss>to you</gloss>
+          <fs type="lemma">
+            <f name="transliteration"><string>n</string></f>
+            <f name="translation"><string>for</string></f>
+            <f name="pos"><string>prep</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w066">
+          <seg type="hieroglyphic">𓁶𓐰𓎡</seg>
+          <seg type="transliteration">tp=k</seg>
+          <gloss>your head</gloss>
+          <fs type="lemma">
+            <f name="transliteration"><string>tp</string></f>
+            <f name="translation"><string>head</string></f>
+            <f name="pos"><string>n</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w067">
+          <seg type="hieroglyphic">𓂋𓐰𓏙𓐱𓏏𓈖𓐰𓆑</seg>
+          <seg type="transliteration">rḏj{t}.n=f</seg>
+          <gloss>he let</gloss>
+          <fs type="lemma">
+            <f name="transliteration"><string>rḏj</string></f>
+            <f name="translation"><string>give</string></f>
+            <f name="pos"><string>v (3inf)</string></f>
+          </fs>
+          <fs type="sense">
+            <f name="translation"><string>let</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w068">
+          <seg type="hieroglyphic">𓐷𓂝𓐰𓎺𓐸𓐱𓃀</seg>
+          <seg type="transliteration">jꜥb</seg>
+          <fs type="lemma">
+            <f name="transliteration"><string>jꜥb</string></f>
+            <f name="translation"><string>assemble</string></f>
+            <f name="pos"><string>v</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w069">
+          <seg type="hieroglyphic">𓍿𓐱𓅱</seg>
+          <seg type="transliteration">ṯw</seg>
+          <fs type="lemma">
+            <f name="transliteration"><string>ṯw</string></f>
+            <f name="translation"><string>you</string></f>
+            <f name="pos"><string>pron</string></f>
+          </fs>
+        </w>
+        <w type="gods" xml:id="w070">
+          <seg type="hieroglyphic">𓅝</seg>
+          <seg type="transliteration">Ḏḥwtj</seg>
+          <fs type="lemma">
+            <f name="transliteration"><string>Ḏḥwtj</string></f>
+            <f name="translation"><string>Thoth</string></f>
+            <f name="pos"><string>proper noun</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w071">
+          <seg type="hieroglyphic">𓏏𓐰𓍃</seg>
+          <seg type="transliteration">tm</seg>
+          <fs type="lemma">
+            <f name="transliteration"><string>tm</string></f>
+            <f name="translation"><string>be complete</string></f>
+            <f name="pos"><string>v</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w072">
+          <seg type="hieroglyphic">𓂋𓐱𓀸𓎡</seg>
+          <seg type="transliteration">jrj=k</seg>
+          <gloss>what belongs to you</gloss>
+          <fs type="lemma">
+            <f name="transliteration"><string>jrj</string></f>
+            <f name="translation"><string>belonging to</string></f>
+            <f name="pos"><string>adj</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w073">
+          <seg type="hieroglyphic">𓅜𓅜𓅜</seg>
+          <seg type="transliteration">ꜣḫw</seg>
+          <gloss>akh spirits</gloss>
+          <fs type="lemma">
+            <f name="transliteration"><string>ꜣḫ</string></f>
+            <f name="translation"><string>akh spirit</string></f>
+            <f name="pos"><string>n</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w074">
+          <seg type="hieroglyphic">𓂋𓐰𓏙𓐱𓏏𓈖</seg>
+          <seg type="transliteration">rḏj{t}.n</seg>
+          <gloss>has granted</gloss>
+          <fs type="lemma">
+            <f name="transliteration"><string>rḏj</string></f>
+            <f name="translation"><string>give</string></f>
+            <f name="pos"><string>v (3inf)</string></f>
+          </fs>
+        </w>
+        <w type="gods" xml:id="w075">
+          <seg type="hieroglyphic">𓃣</seg>
+          <seg type="transliteration">Jnpw</seg>
+          <fs type="lemma">
+            <f name="transliteration"><string>Jnpw</string></f>
+            <f name="translation"><string>Anubis</string></f>
+            <f name="pos"><string>proper noun</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w076">
+          <seg type="hieroglyphic">𓅓</seg>
+          <seg type="transliteration">m</seg>
+          <gloss>in</gloss>
+          <fs type="lemma">
+            <f name="transliteration"><string>m</string></f>
+            <f name="translation"><string>in</string></f>
+            <f name="pos"><string>prep</string></f>
+          </fs>
+          <fs type="sense">
+            <f name="translation"><string>(predication)</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w077">
+          <seg type="hieroglyphic">𓎂</seg>
+          <seg type="transliteration">sꜣ</seg>
+          <fs type="lemma">
+            <f name="transliteration"><string>sꜣ</string></f>
+            <f name="translation"><string>protection</string></f>
+            <f name="pos"><string>n</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w078">
+          <seg type="hieroglyphic">𓈎𓐰𓂋𓌠𓐱𓋴𓐱𓐷𓊭𓐰𓏏𓐸</seg>
+          <seg type="transliteration">qrst</seg>
+          <fs type="lemma">
+            <f name="transliteration"><string>qrst</string></f>
+            <f name="translation"><string>burial</string></f>
+            <f name="pos"><string>n (f)</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w079">
+          <seg type="hieroglyphic">𓈖𓐰𓏏</seg>
+          <seg type="transliteration">nt</seg>
+          <fs type="lemma">
+            <f name="transliteration"><string>n</string></f>
+            <f name="translation"><string>of</string></f>
+            <f name="pos"><string>adj</string></f>
+          </fs>
+        </w>
+        <w type="gods" xml:id="w080">
+          <seg type="hieroglyphic">𓊨𓐱𓁹</seg>
+          <seg type="transliteration">Wsjr</seg>
+          <fs type="lemma">
+            <f name="transliteration"><string>Wsjr</string></f>
+            <f name="translation"><string>Osiris</string></f>
+            <f name="pos"><string>proper noun</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w081">
+          <seg type="hieroglyphic">𓅓</seg>
+          <seg type="transliteration">m</seg>
+          <gloss>in</gloss>
+          <fs type="lemma">
+            <f name="transliteration"><string>m</string></f>
+            <f name="translation"><string>in</string></f>
+            <f name="pos"><string>prep</string></f>
+          </fs>
+          <fs type="sense">
+            <f name="translation"><string>(predication)</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w082">
+          <seg type="hieroglyphic">𓎂</seg>
+          <seg type="transliteration">sꜣ</seg>
+          <fs type="lemma">
+            <f name="transliteration"><string>sꜣ</string></f>
+            <f name="translation"><string>protection</string></f>
+            <f name="pos"><string>n</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w083">
+          <seg type="hieroglyphic">𓈎𓐰𓂋𓋴𓐱𓏏𓐱𓌠</seg>
+          <seg type="transliteration">qrst</seg>
+          <fs type="lemma">
+            <f name="transliteration"><string>qrst</string></f>
+            <f name="translation"><string>burial</string></f>
+            <f name="pos"><string>n (f)</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w084">
+          <seg type="hieroglyphic">𓈖𓐰𓏏</seg>
+          <seg type="transliteration">nt</seg>
+          <fs type="lemma">
+            <f name="transliteration"><string>n</string></f>
+            <f name="translation"><string>of</string></f>
+            <f name="pos"><string>adj</string></f>
+          </fs>
+        </w>
+        <w type="gods" xml:id="w085">
+          <seg type="hieroglyphic">𓊨𓐱𓁹</seg>
+          <seg type="transliteration">Wsjr</seg>
+          <fs type="lemma">
+            <f name="transliteration"><string>Wsjr</string></f>
+            <f name="translation"><string>Osiris</string></f>
+            <f name="pos"><string>proper noun</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w086">
+          <seg type="hieroglyphic">𓅨𓐰𓌕𓑀𓏌</seg>
+          <seg type="transliteration">wr-swnw</seg>
+          <fs type="lemma">
+            <f name="transliteration"><string>wr-swnw</string></f>
+            <f name="translation"><string>chief physician</string></f>
+            <f name="pos"><string>n</string></f>
+          </fs>
+        </w>
+        <w type="names" xml:id="w087">
+          <seg type="hieroglyphic">𓊪𓐱𓋴𓐰𓅓𓍿𓐰𓎡</seg>
+          <seg type="transliteration">Psmṯk</seg>
+          <fs type="lemma">
+            <f name="transliteration"><string>Psmṯk</string></f>
+            <f name="translation"><string>Psamtik</string></f>
+            <f name="pos"><string>proper noun</string></f>
+          </fs>
+        </w>
+      </div>
+      <div>
+        <head type="editorial">Right side</head>
+        <w type="basic" xml:id="w088">
+          <seg type="hieroglyphic">𓆓𓐳𓌃</seg>
+          <seg type="transliteration">ḏd-mdw</seg>
+          <fs type="lemma">
+            <f name="transliteration"><string>ḏd-mdw</string></f>
+            <f name="translation"><string>words to be said</string></f>
+            <f name="pos"><string>literary</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w089">
+          <seg type="hieroglyphic">𓇋𓐰𓈖</seg>
+          <seg type="transliteration">jn</seg>
+          <fs type="lemma">
+            <f name="transliteration"><string>jn</string></f>
+            <f name="translation"><string>by</string></f>
+            <f name="pos"><string>prep</string></f>
+          </fs>
+        </w>
+        <w type="gods" xml:id="w090">
+          <seg type="hieroglyphic">𓐜𓐰𓋴𓐱𓍘</seg>
+          <seg type="transliteration">Jmstj</seg>
+          <fs type="lemma">
+            <f name="transliteration"><string>Jmstj</string></f>
+            <f name="translation"><string>Imset</string></f>
+            <f name="pos"><string>proper noun</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w091">
+          <seg type="hieroglyphic">𓃹𓐰𓈖𓐰𓈖</seg>
+          <seg type="transliteration">wnn(=j)</seg>
+          <gloss>I will be</gloss>
+          <fs type="lemma">
+            <f name="transliteration"><string>wn</string></f>
+            <f name="translation"><string>to be</string></f>
+            <f name="pos"><string>v (2gem)</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w092">
+          <seg type="hieroglyphic">𓅓</seg>
+          <seg type="transliteration">m</seg>
+          <gloss>in</gloss>
+          <fs type="lemma">
+            <f name="transliteration"><string>m</string></f>
+            <f name="translation"><string>in</string></f>
+            <f name="pos"><string>prep</string></f>
+          </fs>
+          <fs type="sense">
+            <f name="translation"><string>(predication)</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w093">
+          <seg type="hieroglyphic">𓎂𓐰𓎡</seg>
+          <seg type="transliteration">sꜣ=k</seg>
+          <gloss>your projection</gloss>
+          <fs type="lemma">
+            <f name="transliteration"><string>sꜣ</string></f>
+            <f name="translation"><string>protection</string></f>
+            <f name="pos"><string>n</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w094">
+          <seg type="hieroglyphic">𓆓𓐳𓌃</seg>
+          <seg type="transliteration">ḏd-mdw</seg>
+          <fs type="lemma">
+            <f name="transliteration"><string>ḏd-mdw</string></f>
+            <f name="translation"><string>words to be said</string></f>
+            <f name="pos"><string>literary</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w095">
+          <seg type="hieroglyphic">𓇋𓐰𓈖</seg>
+          <seg type="transliteration">jn</seg>
+          <fs type="lemma">
+            <f name="transliteration"><string>jn</string></f>
+            <f name="translation"><string>by</string></f>
+            <f name="pos"><string>prep</string></f>
+          </fs>
+        </w>
+        <w type="gods" xml:id="w096">
+          <seg type="hieroglyphic">𓇼𓐱𓅐𓏏𓐰𓆑</seg>
+          <seg type="transliteration">Dwꜣ-mwt=f</seg>
+          <fs type="lemma">
+            <f name="transliteration"><string>Dwꜣ-mwt=f</string></f>
+            <f name="translation"><string>Duamutef</string></f>
+            <f name="pos"><string>proper noun</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w097">
+          <seg type="hieroglyphic">𓃹𓐰𓈖𓐰𓈖</seg>
+          <seg type="transliteration">wnn(=j)</seg>
+          <gloss>I will be</gloss>
+          <fs type="lemma">
+            <f name="transliteration"><string>wn</string></f>
+            <f name="translation"><string>to be</string></f>
+            <f name="pos"><string>v (2gem)</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w098">
+          <seg type="hieroglyphic">𓅓</seg>
+          <seg type="transliteration">m</seg>
+          <gloss>in</gloss>
+          <fs type="lemma">
+            <f name="transliteration"><string>m</string></f>
+            <f name="translation"><string>in</string></f>
+            <f name="pos"><string>prep</string></f>
+          </fs>
+          <fs type="sense">
+            <f name="translation"><string>(predication)</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w099">
+          <seg type="hieroglyphic">𓎂𓐰𓎡</seg>
+          <seg type="transliteration">sꜣ=k</seg>
+          <gloss>your protection</gloss>
+          <fs type="lemma">
+            <f name="transliteration"><string>sꜣ</string></f>
+            <f name="translation"><string>protection</string></f>
+            <f name="pos"><string>n</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w100">
+          <seg type="hieroglyphic">𓆓𓐳𓌃</seg>
+          <seg type="transliteration">ḏd-mdw</seg>
+          <fs type="lemma">
+            <f name="transliteration"><string>ḏd-mdw</string></f>
+            <f name="translation"><string>words to be said</string></f>
+            <f name="pos"><string>literary</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w101">
+          <seg type="hieroglyphic">𓇋𓐰𓈖</seg>
+          <seg type="transliteration">jn</seg>
+          <fs type="lemma">
+            <f name="transliteration"><string>jn</string></f>
+            <f name="translation"><string>by</string></f>
+            <f name="pos"><string>prep</string></f>
+          </fs>
+        </w>
+        <w type="gods" xml:id="w102">
+          <seg type="hieroglyphic">𓌵𓏏𓐰𓆑𓐰𓆑</seg>
+          <seg type="transliteration">Mꜣꜣ-jt=f</seg>
+          <fs type="lemma">
+            <f name="transliteration"><string>Mꜣꜣ-jt=f</string></f>
+            <f name="translation"><string>Maitef</string></f>
+            <f name="pos"><string>proper noun</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w103">
+          <seg type="hieroglyphic">𓃹𓐰𓈖𓐰𓈖</seg>
+          <seg type="transliteration">wnn(=j)</seg>
+          <gloss>I will be</gloss>
+          <fs type="lemma">
+            <f name="transliteration"><string>wn</string></f>
+            <f name="translation"><string>to be</string></f>
+            <f name="pos"><string>v (2gem)</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w104">
+          <seg type="hieroglyphic">𓅓</seg>
+          <seg type="transliteration">m</seg>
+          <gloss>in</gloss>
+          <fs type="lemma">
+            <f name="transliteration"><string>m</string></f>
+            <f name="translation"><string>in</string></f>
+            <f name="pos"><string>prep</string></f>
+          </fs>
+          <fs type="sense">
+            <f name="translation"><string>(predication)</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w105">
+          <seg type="hieroglyphic">𓎂𓐰𓎡</seg>
+          <seg type="transliteration">sꜣ=k</seg>
+          <gloss>your protection</gloss>
+          <fs type="lemma">
+            <f name="transliteration"><string>sꜣ</string></f>
+            <f name="translation"><string>protection</string></f>
+            <f name="pos"><string>n</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w106">
+          <seg type="hieroglyphic">𓆓𓐳𓌃</seg>
+          <seg type="transliteration">ḏd-mdw</seg>
+          <fs type="lemma">
+            <f name="transliteration"><string>ḏd-mdw</string></f>
+            <f name="translation"><string>words to be said</string></f>
+            <f name="pos"><string>literary</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w107">
+          <seg type="hieroglyphic">𓇋𓐰𓈖</seg>
+          <seg type="transliteration">jn</seg>
+          <fs type="lemma">
+            <f name="transliteration"><string>jn</string></f>
+            <f name="translation"><string>by</string></f>
+            <f name="pos"><string>prep</string></f>
+          </fs>
+        </w>
+        <w type="gods" xml:id="w108">
+          <seg type="hieroglyphic">𓅃𓏃𓐰𓁹𓐱𓁹</seg>
+          <seg type="transliteration">Ḥr-ḫnty-jrtj</seg>
+          <fs type="lemma">
+            <f name="transliteration"><string>Ḥr-ḫnty-jrtj</string></f>
+            <f name="translation"><string>Horkhentyirty</string></f>
+            <f name="pos"><string>proper noun</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w109">
+          <seg type="hieroglyphic">𓃹𓐰𓈖𓐰𓈖</seg>
+          <seg type="transliteration">wnn(=j)</seg>
+          <gloss>I will be</gloss>
+          <fs type="lemma">
+            <f name="transliteration"><string>wn</string></f>
+            <f name="translation"><string>to be</string></f>
+            <f name="pos"><string>v (2gem)</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w110">
+          <seg type="hieroglyphic">𓅓</seg>
+          <seg type="transliteration">m</seg>
+          <gloss>in</gloss>
+          <fs type="lemma">
+            <f name="transliteration"><string>m</string></f>
+            <f name="translation"><string>in</string></f>
+            <f name="pos"><string>prep</string></f>
+          </fs>
+          <fs type="sense">
+            <f name="translation"><string>(predication)</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w111">
+          <seg type="hieroglyphic">𓎂𓐰𓎡</seg>
+          <seg type="transliteration">sꜣ=k</seg>
+          <gloss>your protection</gloss>
+          <fs type="lemma">
+            <f name="transliteration"><string>sꜣ</string></f>
+            <f name="translation"><string>protection</string></f>
+            <f name="pos"><string>n</string></f>
+          </fs>
+        </w>
+      </div>
+      <div>
+        <head type="editorial">Left side</head>
+        <w type="basic" xml:id="w112">
+          <seg type="hieroglyphic">𓆓𓐳𓌃</seg>
+          <seg type="transliteration">ḏd-mdw</seg>
+          <fs type="lemma">
+            <f name="transliteration"><string>ḏd-mdw</string></f>
+            <f name="translation"><string>words to be said</string></f>
+            <f name="pos"><string>literary</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w113">
+          <seg type="hieroglyphic">𓇋𓐰𓈖</seg>
+          <seg type="transliteration">jn</seg>
+          <fs type="lemma">
+            <f name="transliteration"><string>jn</string></f>
+            <f name="translation"><string>by</string></f>
+            <f name="pos"><string>prep</string></f>
+          </fs>
+        </w>
+        <w type="gods" xml:id="w114">
+          <seg type="hieroglyphic">𓎛𓐱𓐷𓐑︆𓐰𓊪𓐸𓅭</seg>
+          <seg type="transliteration">Ḥꜥpj</seg>
+          <fs type="lemma">
+            <f name="transliteration"><string>Ḥꜥpj</string></f>
+            <f name="translation"><string>Hapi</string></f>
+            <f name="pos"><string>proper noun</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w115">
+          <seg type="hieroglyphic">𓃹𓐰𓈖𓐰𓈖</seg>
+          <seg type="transliteration">wnn(=j)</seg>
+          <gloss>I will be</gloss>
+          <fs type="lemma">
+            <f name="transliteration"><string>wn</string></f>
+            <f name="translation"><string>to be</string></f>
+            <f name="pos"><string>v (2gem)</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w116">
+          <seg type="hieroglyphic">𓅓</seg>
+          <seg type="transliteration">m</seg>
+          <gloss>in</gloss>
+          <fs type="lemma">
+            <f name="transliteration"><string>m</string></f>
+            <f name="translation"><string>in</string></f>
+            <f name="pos"><string>prep</string></f>
+          </fs>
+          <fs type="sense">
+            <f name="translation"><string>(predication)</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w117">
+          <seg type="hieroglyphic">𓎂𓐰𓎡</seg>
+          <seg type="transliteration">sꜣ=k</seg>
+          <gloss>your protection</gloss>
+          <fs type="lemma">
+            <f name="transliteration"><string>sꜣ</string></f>
+            <f name="translation"><string>protection</string></f>
+            <f name="pos"><string>n</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w118">
+          <seg type="hieroglyphic">𓆓𓐳𓌃</seg>
+          <seg type="transliteration">ḏd-mdw</seg>
+          <fs type="lemma">
+            <f name="transliteration"><string>ḏd-mdw</string></f>
+            <f name="translation"><string>words to be said</string></f>
+            <f name="pos"><string>literary</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w119">
+          <seg type="hieroglyphic">𓇋𓐰𓈖</seg>
+          <seg type="transliteration">jn</seg>
+          <fs type="lemma">
+            <f name="transliteration"><string>jn</string></f>
+            <f name="translation"><string>by</string></f>
+            <f name="pos"><string>prep</string></f>
+          </fs>
+        </w>
+        <w type="gods" xml:id="w120">
+          <seg type="hieroglyphic">𓏁𓌢𓐱𓌢𓐱𓌢𓐰𓆑</seg>
+          <seg type="transliteration">Qbḥ-snw=f</seg>
+          <fs type="lemma">
+            <f name="transliteration"><string>Qbḥ-snw=f</string></f>
+            <f name="translation"><string>Qebehsenuef</string></f>
+            <f name="pos"><string>proper noun</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w121">
+          <seg type="hieroglyphic">𓃹𓐰𓈖𓐰𓈖</seg>
+          <seg type="transliteration">wnn(=j)</seg>
+          <gloss>I will be</gloss>
+          <fs type="lemma">
+            <f name="transliteration"><string>wn</string></f>
+            <f name="translation"><string>to be</string></f>
+            <f name="pos"><string>v (2gem)</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w122">
+          <seg type="hieroglyphic">𓅓</seg>
+          <seg type="transliteration">m</seg>
+          <gloss>in</gloss>
+          <fs type="lemma">
+            <f name="transliteration"><string>m</string></f>
+            <f name="translation"><string>in</string></f>
+            <f name="pos"><string>prep</string></f>
+          </fs>
+          <fs type="sense">
+            <f name="translation"><string>(predication)</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w123">
+          <seg type="hieroglyphic">𓎂𓐰𓎡</seg>
+          <seg type="transliteration">sꜣ=k</seg>
+          <gloss>your protection</gloss>
+          <fs type="lemma">
+            <f name="transliteration"><string>sꜣ</string></f>
+            <f name="translation"><string>protection</string></f>
+            <f name="pos"><string>n</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w124">
+          <seg type="hieroglyphic">𓆓𓐳𓌃</seg>
+          <seg type="transliteration">ḏd-mdw</seg>
+          <fs type="lemma">
+            <f name="transliteration"><string>ḏd-mdw</string></f>
+            <f name="translation"><string>words to be said</string></f>
+            <f name="pos"><string>literary</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w125">
+          <seg type="hieroglyphic">𓇋𓐰𓈖</seg>
+          <seg type="transliteration">jn</seg>
+          <fs type="lemma">
+            <f name="transliteration"><string>jn</string></f>
+            <f name="translation"><string>by</string></f>
+            <f name="pos"><string>prep</string></f>
+          </fs>
+        </w>
+        <w type="gods" xml:id="w126">
+          <seg type="hieroglyphic">𓅡𓐴𓌨𓈎𓐱𓆭𓐰𓆑</seg>
+          <seg type="transliteration">H̱rj-bꜣq=f</seg>
+          <fs type="lemma">
+            <f name="transliteration"><string>H̱rj-bꜣq=f</string></f>
+            <f name="translation"><string>Kherybaqef</string></f>
+            <f name="pos"><string>proper noun</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w127">
+          <seg type="hieroglyphic">𓃹𓐰𓈖𓐰𓈖</seg>
+          <seg type="transliteration">wnn(=j)</seg>
+          <gloss>I will be</gloss>
+          <fs type="lemma">
+            <f name="transliteration"><string>wn</string></f>
+            <f name="translation"><string>to be</string></f>
+            <f name="pos"><string>v (2gem)</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w128">
+          <seg type="hieroglyphic">𓅓</seg>
+          <seg type="transliteration">m</seg>
+          <gloss>in</gloss>
+          <fs type="lemma">
+            <f name="transliteration"><string>m</string></f>
+            <f name="translation"><string>in</string></f>
+            <f name="pos"><string>prep</string></f>
+          </fs>
+          <fs type="sense">
+            <f name="translation"><string>(predication)</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w129">
+          <seg type="hieroglyphic">𓎂𓐰𓎡</seg>
+          <seg type="transliteration">sꜣ=k</seg>
+          <gloss>your protection</gloss>
+          <fs type="lemma">
+            <f name="transliteration"><string>sꜣ</string></f>
+            <f name="translation"><string>protection</string></f>
+            <f name="pos"><string>n</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w130">
+          <seg type="hieroglyphic">𓆓𓐳𓌃</seg>
+          <seg type="transliteration">ḏd-mdw</seg>
+          <fs type="lemma">
+            <f name="transliteration"><string>ḏd-mdw</string></f>
+            <f name="translation"><string>words to be said</string></f>
+            <f name="pos"><string>literary</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w131">
+          <seg type="hieroglyphic">𓇋𓐰𓈖</seg>
+          <seg type="transliteration">jn</seg>
+          <fs type="lemma">
+            <f name="transliteration"><string>jn</string></f>
+            <f name="translation"><string>by</string></f>
+            <f name="pos"><string>prep</string></f>
+          </fs>
+        </w>
+        <w type="gods" xml:id="w132">
+          <seg type="hieroglyphic">𓃣</seg>
+          <seg type="transliteration">Jnpw</seg>
+          <fs type="lemma">
+            <f name="transliteration"><string>Jnpw</string></f>
+            <f name="translation"><string>Anubis</string></f>
+            <f name="pos"><string>proper noun</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w133">
+          <seg type="hieroglyphic">𓊹</seg>
+          <seg type="transliteration">nṯr</seg>
+          <fs type="lemma">
+            <f name="transliteration"><string>nṯr</string></f>
+            <f name="translation"><string>god</string></f>
+            <f name="pos"><string>n</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w134">
+          <seg type="hieroglyphic">𓉻</seg>
+          <seg type="transliteration">ꜥꜣ</seg>
+          <fs type="lemma">
+            <f name="transliteration"><string>ꜥꜣ</string></f>
+            <f name="translation"><string>great</string></f>
+            <f name="pos"><string>adj-verb</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w135">
+          <seg type="hieroglyphic">𓎟</seg>
+          <seg type="transliteration">nb</seg>
+          <fs type="lemma">
+            <f name="transliteration"><string>nb</string></f>
+            <f name="translation"><string>lord</string></f>
+            <f name="pos"><string>n</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w136">
+          <seg type="hieroglyphic">𓐷𓈎𓐰𓂋𓐸𓐱𓋴𓌠𓐱𓐷𓊭𓐰𓏏𓐸</seg>
+          <seg type="transliteration">qrst</seg>
+          <fs type="lemma">
+            <f name="transliteration"><string>qrst</string></f>
+            <f name="translation"><string>burial</string></f>
+            <f name="pos"><string>n (f)</string></f>
+          </fs>
+        </w>
+      </div>
+      <div>
+        <head type="editorial">Bottom right</head>
+        <w type="basic" xml:id="w137">
+          <seg type="hieroglyphic">𓆓𓐳𓌃</seg>
+          <seg type="transliteration">ḏd-mdw</seg>
+          <fs type="lemma">
+            <f name="transliteration"><string>ḏd-mdw</string></f>
+            <f name="translation"><string>words to be said</string></f>
+            <f name="pos"><string>literary</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w138">
+          <seg type="hieroglyphic">𓇋𓐰𓈖</seg>
+          <seg type="transliteration">jn</seg>
+          <fs type="lemma">
+            <f name="transliteration"><string>jn</string></f>
+            <f name="translation"><string>by</string></f>
+            <f name="pos"><string>prep</string></f>
+          </fs>
+        </w>
+        <w type="gods" xml:id="w139">
+          <seg type="hieroglyphic">𓊨𓐰𓏏</seg>
+          <seg type="transliteration">Ꜣst</seg>
+          <fs type="lemma">
+            <f name="transliteration"><string>Ꜣst</string></f>
+            <f name="translation"><string>Isis</string></f>
+            <f name="pos"><string>proper noun</string></f>
+          </fs>
+        </w>
+        <w type="gods" xml:id="w140">
+          <seg type="hieroglyphic">𓊨𓐱𓁹</seg>
+          <seg type="transliteration">Wsjr</seg>
+          <fs type="lemma">
+            <f name="transliteration"><string>Wsjr</string></f>
+            <f name="translation"><string>Osiris</string></f>
+            <f name="pos"><string>proper noun</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w141">
+          <seg type="hieroglyphic">𓅨𓐰𓌕𓑀𓏌</seg>
+          <seg type="transliteration">wr-swnw</seg>
+          <fs type="lemma">
+            <f name="transliteration"><string>wr-swnw</string></f>
+            <f name="translation"><string>chief physician</string></f>
+            <f name="pos"><string>n</string></f>
+          </fs>
+        </w>
+        <w type="names" xml:id="w142">
+          <seg type="hieroglyphic">𓊪𓐱𓋴𓐰𓅓𓍿𓐰𓎡</seg>
+          <seg type="transliteration">Psmṯk</seg>
+          <fs type="lemma">
+            <f name="transliteration"><string>Psmṯk</string></f>
+            <f name="translation"><string>Psamtik</string></f>
+            <f name="pos"><string>proper noun</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w143">
+          <seg type="hieroglyphic">𓏌𓐰𓎡</seg>
+          <seg type="transliteration">jnk</seg>
+          <fs type="lemma">
+            <f name="transliteration"><string>jnk</string></f>
+            <f name="translation"><string>I</string></f>
+            <f name="pos"><string>pron</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w144">
+          <seg type="hieroglyphic">𓌢𓐱𓐷𓏏𓐰𓎡𓐸</seg>
+          <seg type="transliteration">snt=k</seg>
+          <gloss>your sister</gloss>
+          <fs type="lemma">
+            <f name="transliteration"><string>snt</string></f>
+            <f name="translation"><string>sister</string></f>
+            <f name="pos"><string>n (f)</string></f>
+          </fs>
+        </w>
+        <w type="gods" xml:id="w145">
+          <seg type="hieroglyphic">𓊨𓐱𓐷𓏏𓐰𓏏𓐸</seg>
+          <seg type="transliteration">Ꜣst{t}</seg>
+          <fs type="lemma">
+            <f name="transliteration"><string>Ꜣst</string></f>
+            <f name="translation"><string>Isis</string></f>
+            <f name="pos"><string>proper noun</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w146">
+          <seg type="hieroglyphic">𓃹𓐰𓈖𓐰𓈖</seg>
+          <seg type="transliteration">wnn</seg>
+          <fs type="lemma">
+            <f name="transliteration"><string>wn</string></f>
+            <f name="translation"><string>to be</string></f>
+            <f name="pos"><string>v (2gem)</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w147">
+          <seg type="hieroglyphic">𓅓</seg>
+          <seg type="transliteration">m</seg>
+          <gloss>in</gloss>
+          <fs type="lemma">
+            <f name="transliteration"><string>m</string></f>
+            <f name="translation"><string>in</string></f>
+            <f name="pos"><string>prep</string></f>
+          </fs>
+          <fs type="sense">
+            <f name="translation"><string>(predication)</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w148">
+          <seg type="hieroglyphic">𓎂𓐰𓎡</seg>
+          <seg type="transliteration">sꜣ=k</seg>
+          <gloss>your protection</gloss>
+          <fs type="lemma">
+            <f name="transliteration"><string>sꜣ</string></f>
+            <f name="translation"><string>protection</string></f>
+            <f name="pos"><string>n</string></f>
+          </fs>
+        </w>
+      </div>
+      <div>
+        <head type="editorial">Bottom left</head>
+        <w type="basic" xml:id="w149">
+          <seg type="hieroglyphic">𓆓𓐳𓌃</seg>
+          <seg type="transliteration">ḏd-mdw</seg>
+          <fs type="lemma">
+            <f name="transliteration"><string>ḏd-mdw</string></f>
+            <f name="translation"><string>words to be said</string></f>
+            <f name="pos"><string>literary</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w150">
+          <seg type="hieroglyphic">𓇋𓐰𓈖</seg>
+          <seg type="transliteration">jn</seg>
+          <fs type="lemma">
+            <f name="transliteration"><string>jn</string></f>
+            <f name="translation"><string>by</string></f>
+            <f name="pos"><string>prep</string></f>
+          </fs>
+        </w>
+        <w type="gods" xml:id="w151">
+          <seg type="hieroglyphic">𓽠𓐰𓏏</seg>
+          <seg type="transliteration">Nbt-ḥwt</seg>
+          <fs type="lemma">
+            <f name="transliteration"><string>Nbt-ḥwt</string></f>
+            <f name="translation"><string>Nephthys</string></f>
+            <f name="pos"><string>proper noun</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w152">
+          <seg type="hieroglyphic">𓂋𓐰𓂋𓐰𓂻</seg>
+          <seg type="transliteration">pẖr(=j)</seg>
+          <gloss>I will go around</gloss>
+          <fs type="lemma">
+            <f name="transliteration"><string>pẖr</string></f>
+            <f name="translation"><string>turn</string></f>
+            <f name="pos"><string>v</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w153">
+          <seg type="hieroglyphic">𓇉</seg>
+          <seg type="transliteration">ḥꜣ</seg>
+          <fs type="lemma">
+            <f name="transliteration"><string>ḥꜣ</string></f>
+            <f name="translation"><string>behind</string></f>
+            <f name="pos"><string>prep</string></f>
+          </fs>
+          <fs type="sense">
+            <f name="translation"><string>around</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w154">
+          <seg type="hieroglyphic">𓌢</seg>
+          <seg type="transliteration">sn(=j)</seg>
+          <gloss>my brother</gloss>
+          <fs type="lemma">
+            <f name="transliteration"><string>sn</string></f>
+            <f name="translation"><string>brother</string></f>
+            <f name="pos"><string>n</string></f>
+          </fs>
+        </w>
+        <w type="gods" xml:id="w155">
+          <seg type="hieroglyphic">𓊨𓐱𓁹</seg>
+          <seg type="transliteration">Wsjr</seg>
+          <fs type="lemma">
+            <f name="transliteration"><string>Wsjr</string></f>
+            <f name="translation"><string>Osiris</string></f>
+            <f name="pos"><string>proper noun</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w156">
+          <seg type="hieroglyphic">𓅨𓐰𓌕𓑀𓏌</seg>
+          <seg type="transliteration">wr-swnw</seg>
+          <fs type="lemma">
+            <f name="transliteration"><string>wr-swnw</string></f>
+            <f name="translation"><string>chief physician</string></f>
+            <f name="pos"><string>n</string></f>
+          </fs>
+        </w>
+        <w type="names" xml:id="w157">
+          <seg type="hieroglyphic">𓊪𓐱𓋴𓐰𓅓𓍿𓐰𓎡</seg>
+          <seg type="transliteration">Psmṯk</seg>
+          <fs type="lemma">
+            <f name="transliteration"><string>Psmṯk</string></f>
+            <f name="translation"><string>Psamtik</string></f>
+            <f name="pos"><string>proper noun</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w158">
+          <seg type="hieroglyphic">𓂜</seg>
+          <seg type="transliteration">n</seg>
+          <fs type="lemma">
+            <f name="transliteration"><string>n</string></f>
+            <f name="translation"><string>not</string></f>
+            <f name="pos"><string>neg</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w159">
+          <seg type="hieroglyphic">𓎼𓐱𓎛</seg>
+          <seg type="transliteration">gꜣḥ</seg>
+          <fs type="lemma">
+            <f name="transliteration"><string>gꜣḥ</string></f>
+            <f name="translation"><string>be weary</string></f>
+            <f name="pos"><string>v</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w160">
+          <seg type="hieroglyphic">𓎛𓂝𓐰𓄺𓎡</seg>
+          <seg type="transliteration">ḥꜥw=k</seg>
+          <gloss>your body</gloss>
+          <fs type="lemma">
+            <f name="transliteration"><string>ḥꜥw</string></f>
+            <f name="translation"><string>body</string></f>
+            <f name="pos"><string>n (pl)</string></f>
+          </fs>
+        </w>
+      </div>
+      <div>
+        <head type="editorial">Feet</head>
+        <w type="basic" xml:id="w161">
+          <seg type="hieroglyphic">𓆓𓐳𓌃</seg>
+          <seg type="transliteration">ḏd-mdw</seg>
+          <fs type="lemma">
+            <f name="transliteration"><string>ḏd-mdw</string></f>
+            <f name="translation"><string>words to be said</string></f>
+            <f name="pos"><string>literary</string></f>
+          </fs>
+        </w>
+        <w type="gods" xml:id="w162">
+          <seg type="hieroglyphic">𓁹𓐰𓊨𓐱𓀭</seg>
+          <seg type="transliteration">Wsjr</seg>
+          <fs type="lemma">
+            <f name="transliteration"><string>Wsjr</string></f>
+            <f name="translation"><string>Osiris</string></f>
+            <f name="pos"><string>proper noun</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w163">
+          <seg type="hieroglyphic">𓅨𓐰𓌕𓑀𓏌</seg>
+          <seg type="transliteration">wr-swnw</seg>
+          <fs type="lemma">
+            <f name="transliteration"><string>wr-swnw</string></f>
+            <f name="translation"><string>chief physician</string></f>
+            <f name="pos"><string>n</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w164">
+          <seg type="hieroglyphic">𓅓𓐰𓂋</seg>
+          <seg type="transliteration">jmj-rꜣ</seg>
+          <fs type="lemma">
+            <f name="transliteration"><string>jmj-rꜣ</string></f>
+            <f name="translation"><string>overseer</string></f>
+            <f name="pos"><string>n</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w165">
+          <seg type="hieroglyphic">𓍘𓐱𓅓𓎛𓐱𓅱</seg>
+          <seg type="transliteration">ṯmḥw</seg>
+          <fs type="lemma">
+            <f name="transliteration"><string>ṯmḥw</string></f>
+            <f name="translation"><string>Temehu</string></f>
+            <f name="pos"><string>n (pl)</string></f>
+          </fs>
+        </w>
+        <w type="names" xml:id="w166">
+          <seg type="hieroglyphic">𓊪𓐱𓋴𓅓𓍿𓐰𓎡</seg>
+          <seg type="transliteration">Psmṯk</seg>
+          <fs type="lemma">
+            <f name="transliteration"><string>Psmṯk</string></f>
+            <f name="translation"><string>Psamtik</string></f>
+            <f name="pos"><string>proper noun</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w167">
+          <seg type="hieroglyphic">𓋴𓐱𓐷𓅱𓐴𓂻𓐰𓈖𓐸</seg>
+          <seg type="transliteration">jw=sn</seg>
+          <gloss>they came</gloss>
+          <fs type="lemma">
+            <f name="transliteration"><string>jj</string></f>
+            <f name="translation"><string>to come</string></f>
+            <f name="pos"><string>v</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w168">
+          <seg type="hieroglyphic">𓈖𓐰𓎡</seg>
+          <seg type="transliteration">n=k</seg>
+          <gloss>to you</gloss>
+          <fs type="lemma">
+            <f name="transliteration"><string>n</string></f>
+            <f name="translation"><string>for</string></f>
+            <f name="pos"><string>prep</string></f>
+          </fs>
+        </w>
+        <w type="gods" xml:id="w169">
+          <seg type="hieroglyphic">𓊨𓐰𓏏</seg>
+          <seg type="transliteration">Ꜣst</seg>
+          <fs type="lemma">
+            <f name="transliteration"><string>Ꜣst</string></f>
+            <f name="translation"><string>Isis</string></f>
+            <f name="pos"><string>proper noun</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w170">
+          <seg type="hieroglyphic">𓎛𓈖𓐰𓂝</seg>
+          <seg type="transliteration">ḥnꜥ</seg>
+          <fs type="lemma">
+            <f name="transliteration"><string>ḥnꜥ</string></f>
+            <f name="translation"><string>with</string></f>
+            <f name="pos"><string>prep</string></f>
+          </fs>
+        </w>
+        <w type="gods" xml:id="w171">
+          <seg type="hieroglyphic">𓽠𓐰𓏏</seg>
+          <seg type="transliteration">Nbt-ḥwt</seg>
+          <fs type="lemma">
+            <f name="transliteration"><string>Nbt-ḥwt</string></f>
+            <f name="translation"><string>Nephthys</string></f>
+            <f name="pos"><string>proper noun</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w172">
+          <seg type="hieroglyphic">𓅓</seg>
+          <seg type="transliteration">m</seg>
+          <gloss>in</gloss>
+          <fs type="lemma">
+            <f name="transliteration"><string>m</string></f>
+            <f name="translation"><string>in</string></f>
+            <f name="pos"><string>prep</string></f>
+          </fs>
+          <fs type="sense">
+            <f name="translation"><string>in (locative)</string></f>
+          </fs>
+        </w>
+        <w type="places" xml:id="w173">
+          <seg type="hieroglyphic">𓊃𓐰𓅭𓐴𓊖</seg>
+          <seg type="transliteration">Sꜣwtj</seg>
+          <fs type="lemma">
+            <f name="transliteration"><string>Sꜣwtj</string></f>
+            <f name="translation"><string>Assiut</string></f>
+            <f name="pos"><string>proper noun</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w174">
+          <seg type="hieroglyphic">𓊹𓈖𓐰𓋴</seg>
+          <seg type="transliteration">nṯr=sn</seg>
+          <gloss>their god</gloss>
+          <fs type="lemma">
+            <f name="transliteration"><string>nṯr</string></f>
+            <f name="translation"><string>god</string></f>
+            <f name="pos"><string>n</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w175">
+          <seg type="hieroglyphic">𓇋𓅓𓐱𓎡</seg>
+          <seg type="transliteration">jm=k</seg>
+          <gloss>in you</gloss>
+          <fs type="lemma">
+            <f name="transliteration"><string>m</string></f>
+            <f name="translation"><string>in</string></f>
+            <f name="pos"><string>prep</string></f>
+          </fs>
+          <fs type="sense">
+            <f name="translation"><string>in (general)</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w176">
+          <seg type="hieroglyphic">𓅓</seg>
+          <seg type="transliteration">m</seg>
+          <gloss>in</gloss>
+          <fs type="lemma">
+            <f name="transliteration"><string>m</string></f>
+            <f name="translation"><string>in</string></f>
+            <f name="pos"><string>prep</string></f>
+          </fs>
+          <fs type="sense">
+            <f name="translation"><string>in (general)</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w177">
+          <seg type="hieroglyphic">𓂋𓐰𓈖𓐰𓎡</seg>
+          <seg type="transliteration">rn=k</seg>
+          <gloss>your name</gloss>
+          <fs type="lemma">
+            <f name="transliteration"><string>rn</string></f>
+            <f name="translation"><string>name</string></f>
+            <f name="pos"><string>n</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w178">
+          <seg type="hieroglyphic">𓈖</seg>
+          <seg type="transliteration">n</seg>
+          <fs type="lemma">
+            <f name="transliteration"><string>n</string></f>
+            <f name="translation"><string>of</string></f>
+            <f name="pos"><string>adj</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w179">
+          <seg type="hieroglyphic">𓊹</seg>
+          <seg type="transliteration">nṯr</seg>
+          <fs type="lemma">
+            <f name="transliteration"><string>nṯr</string></f>
+            <f name="translation"><string>god</string></f>
+            <f name="pos"><string>n</string></f>
+          </fs>
+        </w>
+        <w type="basic" xml:id="w180">
+          <seg type="hieroglyphic">𓌡𓐰𓂝</seg>
+          <seg type="transliteration">wꜥ</seg>
+          <fs type="lemma">
+            <f name="transliteration"><string>wꜥ</string></f>
+            <f name="translation"><string>one</string></f>
+            <f name="pos"><string>adj</string></f>
+          </fs>
+        </w>
+      </div>
+    </body>
+  </text>
+</TEI>

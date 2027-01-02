@@ -1,0 +1,200 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Coffin of Psamtik: text</title>
+      </titleStmt>
+      <publicationStmt>
+        <p>https://sites.cs.st-andrews.ac.uk/people/mn31/egyptian/coffins/psamtik/</p>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Prepared by Rita Lucarelli, Kea Johnston and Mark-Jan Nederhof, for the
+			Book of the Dead in 3D</p>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div xml:id="d01">
+		<head type="editorial">Front</head>
+		<cb n="Column 1"/>
+        <ab xml:id="p01">
+		  <seg type="hieroglyphic" style="writing-mode: vrl">𓆓𓐳𓌃𓐻𓉔𓄿𓊨𓐰𓁹𓅨𓐰𓌕𓑀𓅓𓐴𓏌𓐰𓂋𓍘𓐱𓅓𓎛𓐱𓅱𓊪𓐱𓋴𓐰𓅓𓍿𓐰𓎡</seg>
+          <seg type="transliteration">ḏd-mdw hꜣ Wsjr wr-swnw jmj-rꜣ ṯmḥw Psmṯk</seg>
+          <seg type="translation">Words to be said: O Osiris, chief physician, overseer of the Temehu, Psamtik.</seg>
+        </ab>
+        <ab xml:id="p02">
+		  <seg type="hieroglyphic" style="writing-mode: vrl">𓅃𓄟𓐱𓅱𓐰𓆑𓋴𓐱𓅭𓐴𓂻𓋴𓐱𓐷𓈖𓐰𓐍𓐰𓂋𓐸𓎡</seg>
+          <seg type="transliteration">Ḥr msw=f sꜣ=sn ḫr=k</seg>
+          <seg type="translation">Horus (has given to you) his children, that they might stay with you,</seg>
+        </ab>
+        <ab xml:id="p03">
+		  <seg type="hieroglyphic" style="writing-mode: vrl">𓂜𓐰𓈟𓐱𓅓𓐴𓂻𓇋𓐱𓅓𓐱𓋴𓐰𓈖𓐷𓆑𓐰𓀋𓐸𓐱𓋴𓈖𓐰𓍿𓐱𓅱</seg>
+          <seg type="transliteration">n ḥm jm=sn fꜣ=sn ṯw</seg>
+          <seg type="translation">and none of them back away, when they carry you.<note>Cf. PT 637b-c: <seg type="transliteration">rḏj.n n=k Ḥr msw=f jw sꜣ=sn ẖr=k n ḥm jm=sn fꜣ=sn ṯw</seg>.</note></seg>
+        </ab>
+		<cb n="Column 2"/>
+        <ab xml:id="p04">
+		  <seg type="hieroglyphic" style="writing-mode: vrl">𓊪𓐱𓋴𓐰𓈙𓋴𓐱𓅐𓏏𓐰𓎡𓏌𓐱𓏏𓐰𓇯𓁷𓐰𓂋𓎡𓐰𓅓𓐷𓂋𓐰𓈖𓐸𓐱𓋴𓈖𓐰𓈙𓐰𓏏𓊪𓐱𓏏𓐰𓇯</seg>
+          <seg type="transliteration">pšš sj mwt=k Nwt ḥr=k m rn=s n Štpt</seg>
+          <seg type="translation">Your mother Nut has spread herself over you, in her name of She of Wadi Natrun.</seg>
+        </ab>
+        <ab xml:id="p05">
+		  <seg type="hieroglyphic" style="writing-mode: vrl">𓂋𓐰𓏙𓐱𓏏𓈖𓐰𓋴𓐱𓃹𓈖𓐰𓎡𓅓𓐱𓊹𓂜𓐰𓐍𓐱𓏏𓆑𓐰𓎡𓅓𓂋𓐰𓈖𓐰𓎡𓐰𓈖𓊹𓐱𓅆</seg>
+          <seg type="transliteration">rḏj{t}.n=s wn=k m nṯr n ḫftj=k m rn=k n nṯr</seg>
+          <seg type="translation">She has made you a god without enemies, in your name of God.<note>Cf. PT 638a-b: <seg type="transliteration">pšš.n sj mwt=k Nwt ḥr=k m rn=s n Štpt rḏj.n=s wn=k m nṯr n ḫftj=k m rn=k n nṯr</seg>.</note></seg>
+        </ab>
+		<cb n="Column 3"/>
+        <ab xml:id="p06">
+		  <seg type="hieroglyphic" style="writing-mode: vrl">𓎸𓐱𓅓𓐰𓈖𓋴𓐱𓐷𓍿𓐰𓅱𓐸𓅖𓐍𓐱𓏏𓐰𓎟𓈋𓐱𓅱𓅓𓂋𓐰𓈖𓐰𓊃𓐰𓈖𓎸𓐱𓅓𓅨𓐴𓏏𓐰𓂋</seg>
+          <seg type="transliteration">ẖnm.n=s ṯw m-ꜥ jḫt nb ḏw m rn=s n ẖnmt wrt</seg>
+          <seg type="translation">She has guarded you from all evil, in her name of Great Guardian.</seg>
+        </ab>
+        <ab xml:id="p07">
+		  <seg type="hieroglyphic" style="writing-mode: vrl">𓊨𓐱𓁹𓅨𓐰𓌕𓑀𓅓𓐴𓏌𓐰𓂋𓍘𓐱𓅓𓎛𓐱𓅱𓊪𓐱𓋴𓐰𓅓𓍿𓐰𓎡𓐷𓄟𓐰𓈖𓐸𓐱𓄿𓐴𓏏𓅠𓐷𓁹𓐰𓂋𓐸𓐱𓐷𓊨𓐰𓏏𓐸</seg>
+          <seg type="transliteration">Wsjr wr-swnw jmj-rꜣ ṯmḥw Psmṯk ms.n Tꜣ-gm-jr-Ꜣst</seg>
+          <seg type="translation">The Osiris, chief physician, overseer of the Temehu, Psamtik, born of Tagemiraset.<note type="footnote">Cf. PT 638c: <seg type="transliteration">ẖnm=s ṯw m-ꜥ jḫt nb ḏwt m rn=s n ẖnmt wrt</seg>.</note></seg>
+        </ab>
+		<cb n="Column 4"/>
+        <ab xml:id="p08">
+		  <seg type="hieroglyphic" style="writing-mode: vrl">𓅱𓐳𓏏𓐴𓏏𓅨𓋴𓐱𓄟𓅱𓐱𓋴</seg>
+          <seg type="transliteration">ṯwt wr msw=s</seg>
+          <seg type="translation">You are the greatest of her children.</seg>
+        </ab>
+        <ab xml:id="p09">
+		  <seg type="hieroglyphic" style="writing-mode: vrl">𓊵𓐰𓈖𓐰𓎡𓅬𓐱𓃀𓌸𓐱𓐷𓂋𓐰𓈘𓐸𓈖𓐰𓆑𓍿𓐱𓅱𓐍𓐱𓐍𓐰𓐍𓐰𓂝𓈖𓐰𓆑𓍿𓐱𓅱</seg>
+          <seg type="transliteration">ḥtp n=k Gbb mr.n=f ṯw ḫw.n=f ṯw</seg>
+          <seg type="translation">Geb has been gracious to you, as he has loved you and protected you.</seg>
+        </ab>
+        <ab xml:id="p10">
+		  <seg type="hieroglyphic" style="writing-mode: vrl">𓂋𓐰𓏙𓐱𓏏𓈖𓐰𓆑𓈖𓐰𓎡𓁶𓐰𓎡𓂋𓐰𓏙𓐱𓏏𓈖𓐰𓆑𓐷𓂝𓐰𓎺𓐸𓐱𓃀𓍿𓐱𓅱𓅝𓐷𓏏𓐰𓍃𓐰𓂋𓐸𓐱𓀸𓎡</seg>
+          <seg type="transliteration">rḏj{t}.n=f n=k tp=k rḏj{t}.n=f jꜥb ṯw Ḏḥwtj tm jrj=k</seg>
+          <seg type="translation">He has given you your head and had Thoth assemble you, so that what belongs to you is complete.<note type="footnote">Cf. PT 638d: <seg type="transliteration">ṯwt wr jm msw=s</seg>,
+		  PT 639: <seg type="transliteration">ḥtp n=k Gbb mr.n=f ṯw ḫw.n=f ṯw rḏj.n=f n=k tp=k rḏj.n=f jꜥb ṯw Ḏḥwtj tm jrt=k</seg>. The conventional translation of
+		  <seg type="transliteration">tm jrt=k</seg> is 'so that what is against you might end' (Allen 2005).
+		  The writing here with <seg type="hieroglyphic" style="writing-mode: hlr">𓀸</seg> may suggest a reinterpretation.</note></seg>
+        </ab>
+		<cb n="Column 5"/>
+        <ab xml:id="p11">
+		  <seg type="hieroglyphic" style="writing-mode: vrl">𓅜𓅜𓅜𓂋𓐰𓏙𓐱𓏏𓈖𓐰𓃣𓅓𓎂𓐰𓈎𓐰𓂋𓌠𓐱𓋴𓐱𓐷𓊭𓐰𓏏𓐸𓈖𓐰𓊨𓐱𓐷𓏏𓐰𓁹𓐸</seg>
+          <seg type="transliteration">ꜣḫw rḏj{t}.n Jnpw m sꜣ qrst nt Wsjr</seg>
+          <seg type="translation">O akh spirits: Anubis has granted as protection the burial of the Osiris,</seg>
+        </ab>
+        <ab xml:id="p12">
+		  <seg type="hieroglyphic" style="writing-mode: vrl">𓅓𓎂𓐰𓈎𓐰𓂋𓋴𓐱𓏏𓐱𓌠𓈖𓐰𓏏𓊨𓐱𓁹𓅨𓐰𓌕𓑀𓐰𓏌𓊪𓐱𓋴𓐰𓅓𓍿𓐰𓎡</seg>
+          <seg type="transliteration">m sꜣ qrst nt Wsjr wr-swnw Psmṯk</seg>
+          <seg type="translation">as protection the burial of the Osiris, chief physician, Psamtik.</seg>
+        </ab>
+        <cb n="Column 6"/>
+        <note type="commentary">Exact mirror image of Column 5.</note>
+      </div>
+      <div xml:id="d02">
+		<head type="editorial">Right side</head>
+		<cb n="Column 1"/>
+        <ab xml:id="p13">
+		  <seg type="hieroglyphic" style="writing-mode: vrl">𓆓𓐳𓌃𓇋𓐰𓈖𓐜𓐰𓋴𓐱𓍘𓃹𓐰𓈖𓐰𓈖𓅓𓐱𓐷𓎂𓐰𓎡𓐸</seg>
+          <seg type="transliteration">ḏd-mdw jn Jmstj wnn(=j) m sꜣ=k</seg>
+          <seg type="translation">Words to be said by Imset: I will be your protection.<note type="footnote">Cf. BD 151: <seg type="transliteration">jw=j m sꜣ Wsjr</seg>, 'I am the protection of the Orisis ...'.</note></seg>
+        </ab>
+		<cb n="Column 2"/>
+        <ab xml:id="p14">
+		  <seg type="hieroglyphic" style="writing-mode: vrl">𓆓𓐳𓌃𓇋𓐰𓈖𓅐𓐳𓇼𓏏𓐰𓆑𓃹𓐰𓈖𓐰𓈖𓅓𓐱𓐷𓎂𓐰𓎡𓐸</seg>
+          <seg type="transliteration">ḏd-mdw jn Dwꜣ-mwt=f wnn(=j) m sꜣ=k</seg>
+          <seg type="translation">Words to be said by Duamutef: I will be your protection.</seg>
+        </ab>
+		<cb n="Column 3"/>
+        <ab xml:id="p15">
+		  <seg type="hieroglyphic" style="writing-mode: vrl">𓆓𓐳𓌃𓇋𓐰𓈖𓌵𓏏𓐰𓆑𓐰𓆑𓃹𓐰𓈖𓐰𓈖𓅓𓐱𓐷𓎂𓐰𓎡𓐸</seg>
+          <seg type="transliteration">ḏd-mdw jn Mꜣꜣ-jt=f wnn(=j) m sꜣ=k</seg>
+          <seg type="translation">Words to be said by Maitef: I will be your protection.</seg>
+        </ab>
+		<cb n="Column 4"/>
+        <ab xml:id="p16">
+		  <seg type="hieroglyphic" style="writing-mode: vrl">𓆓𓐳𓌃𓇋𓐰𓈖𓅃𓏃𓐰𓁹𓐱𓁹𓃹𓐰𓈖𓐰𓈖𓅓𓐱𓐷𓎂𓐰𓎡𓐸</seg>
+          <seg type="transliteration">ḏd-mdw jn Ḥr-ḫnty-jrtj wnn(=j) m sꜣ=k</seg>
+          <seg type="translation">Words to be said by Horkhentyirty: I will be your protection.</seg>
+        </ab>
+      </div>
+      <div xml:id="d03">
+		<head type="editorial">Left side</head>
+		<cb n="Column 1"/>
+        <ab xml:id="p17">
+		  <seg type="hieroglyphic" style="writing-mode: vlr">𓆓𓐳𓌃𓇋𓐰𓈖𓎛𓐱𓐷𓐑︆𓐰𓊪𓐸𓅭𓃹𓐰𓈖𓐰𓈖𓅓𓐱𓐷𓎂𓐰𓎡𓐸</seg>
+          <seg type="transliteration">ḏd-mdw jn Ḥꜥpj wnn(=j) m sꜣ=k</seg>
+          <seg type="translation">Words to be said by Hapi: I will be your protection.</seg>
+        </ab>
+		<cb n="Column 2"/>
+        <ab xml:id="p18">
+		  <seg type="hieroglyphic" style="writing-mode: vlr">𓆓𓐳𓌃𓇋𓐰𓈖𓏁𓌢𓐱𓌢𓐱𓌢𓐰𓆑𓃹𓐰𓈖𓐰𓈖𓅓𓐱𓐷𓎂𓐰𓎡𓐸</seg>
+          <seg type="transliteration">ḏd-mdw jn Qbḥ-snw=f wnn(=j) m sꜣ=k</seg>
+          <seg type="translation">Words to be said by Qebehsenuef: I will be your protection.</seg>
+        </ab>
+		<cb n="Column 3"/>
+        <ab xml:id="p19">
+		  <seg type="hieroglyphic" style="writing-mode: vlr">𓆓𓐳𓌃𓇋𓐰𓈖𓅡𓐴𓌨𓈎𓐱𓆭𓐰𓆑𓃹𓐰𓈖𓐰𓈖𓅓𓐱𓐷𓎂𓐰𓎡𓐸</seg>
+          <seg type="transliteration">ḏd-mdw jn H̱rj-bꜣq=f wnn(=j) m sꜣ=k</seg>
+          <seg type="translation">Words to be said by Kherybaqef: I will be your protection.</seg>
+        </ab>
+		<cb n="Column 4"/>
+        <ab xml:id="p20">
+		  <seg type="hieroglyphic" style="writing-mode: vlr">𓆓𓐳𓌃𓇋𓐰𓈖𓃣𓊹𓐱𓐷𓉻𓐰𓎟𓐸𓐷𓈎𓐰𓂋𓐸𓐱𓋴𓌠𓐱𓐷𓊭𓐰𓏏𓐸</seg>
+          <seg type="transliteration">ḏd-mdw jn Jnpw nṯr ꜥꜣ nb qrst</seg>
+          <seg type="translation">Words to be said by Anubis, great god, lord of burial.</seg>
+        </ab>
+      </div>
+      <div xml:id="d04">
+		<head type="editorial">Bottom right</head>
+      <note type="commentary">In the reading order, the middle column comes last.</note>
+        <ab xml:id="p21">
+		  <seg type="hieroglyphic" style="writing-mode: vlr">𓆓𓐳𓌃𓇋𓐰𓈖𓊨𓐰𓏏</seg>
+          <seg type="transliteration">ḏd-mdw jn Ꜣst</seg>
+          <seg type="translation">Words to be said by Isis:</seg>
+        </ab>
+        <ab xml:id="p22">
+		  <seg type="hieroglyphic" style="writing-mode: vlr">𓊨𓐱𓁹𓅨𓐰𓌕𓑀𓐰𓏌𓊪𓐱𓋴𓐰𓅓𓍿𓐰𓎡</seg>
+          <seg type="transliteration">Wsjr wr-swnw Psmṯk</seg>
+          <seg type="translation">The Osiris, chief physician, Psamtik,</seg>
+        </ab>
+        <ab xml:id="p23">
+		  <seg type="hieroglyphic" style="writing-mode: vlr">𓏌𓐰𓎡𓌢𓐱𓐷𓏏𓐰𓎡𓐸𓊨𓐱𓐷𓏏𓐰𓏏𓐸𓃹𓐰𓈖𓐰𓈖𓅓𓐱𓐷𓎂𓐰𓎡𓐸</seg>
+          <seg type="transliteration">jnk snt=k Ꜣst{t} wnn m sꜣ=k</seg>
+          <seg type="translation">I, your sister Isis, will be your protection.</seg>
+        </ab>
+      </div>
+      <div xml:id="d05">
+		<head type="editorial">Bottom left</head>
+        <ab xml:id="p24">
+		  <seg type="hieroglyphic" style="writing-mode: vrl">𓆓𓐳𓌃𓇋𓐰𓈖𓽠𓐰𓏏</seg>
+          <seg type="transliteration">ḏd-mdw jn Nbt-ḥwt</seg>
+          <seg type="translation">Words to be said by Nephthys:</seg>
+        </ab>
+        <ab xml:id="p25">
+		  <seg type="hieroglyphic" style="writing-mode: vrl">𓂋𓐰𓂋𓐰𓂻𓇉𓐱𓌢𓊨𓐱𓁹𓅨𓐰𓌕𓑀𓐰𓏌</seg>
+          <seg type="transliteration">pẖr(=j) ḥꜣ sn(=j) Wsjr wr-swnw</seg>
+          <seg type="translation">I will go around my brother, the Osiris, chief physician,<note type="footnote">Cf. BD 151: <seg type="transliteration">ḏd-mdw jn Nbt-ḥwt pẖr.n=j ḥꜣ sn=j Wsjr</seg>.</note></seg>
+        </ab>
+        <ab xml:id="p26">
+		  <seg type="hieroglyphic" style="writing-mode: vrl">𓊪𓐱𓋴𓐰𓅓𓍿𓐰𓎡𓐰𓂜𓎼𓐱𓎛𓐱𓐷𓂝𓐰𓄺𓐸𓎡</seg>
+          <seg type="transliteration">Psmṯk n gꜣḥ ḥꜥw=k</seg>
+          <seg type="translation">Psamtik, your body will not be tired.</seg>
+        </ab>
+      </div>
+      <div xml:id="d06">
+		<head type="editorial">Feet</head>
+		<cb n="Line 1"/>
+        <ab xml:id="p27">
+		  <seg type="hieroglyphic" style="writing-mode: vrl">𓆓𓐳𓌃𓁹𓐰𓊨𓐱𓀭𓅨𓐰𓌕𓑀𓐰𓏌𓅓𓐰𓂋𓍘𓐱𓅓𓎛𓐱𓅱𓊪𓐱𓋴𓅓𓍿𓐰𓎡𓋴𓐱𓐷𓅱𓐴𓂻𓐰𓈖𓐸𓈖𓐰𓎡</seg>
+          <seg type="transliteration">ḏd-mdw Wsjr wr-swnw jmj-rꜣ ṯmḥw Psmṯk jw=sn n=k</seg>
+          <seg type="translation">Words to be said: The Osiris, chief physician, overseer of the Temehu, Psamtik, they came to you.</seg>
+        </ab>
+		<cb n="Line 2"/>
+        <ab xml:id="p28">
+		  <seg type="hieroglyphic" style="writing-mode: vrl">𓊨𓐰𓏏𓎛𓈖𓐰𓂝𓽠𓐰𓏏𓅓𓊃𓐰𓅭𓐴𓊖𓊹𓐷𓈖𓐰𓋴𓐸𓐱𓇋𓅓𓐱𓎡𓅓𓂋𓐰𓈖𓐰𓎡𓈖𓐰𓊹𓌡𓐰𓂝</seg>
+          <seg type="transliteration">Ꜣst ḥnꜥ Nbt-ḥwt m Sꜣwtj nṯr=sn jm=k m rn=k n nṯr wꜥ</seg>
+          <seg type="translation">Isis and Nephthys in Assiut, their god is in you in your name of Unique God.<note type="footnote">Cf. PT 630: <seg type="transliteration">sꜣ.n n=k Ꜣst ḥnꜥ Nbt-ḥwt m Sꜣwtj n nb=sn jm=k m rn=k n nb Sꜣwtj n nṯr=sn jm=k m rn=k n nṯr</seg>.</note></seg>
+        </ab>
+      </div>
+    </body>
+  </text>
+</TEI>
