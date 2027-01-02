@@ -14,11 +14,17 @@ DEBUG = True
 # DEBUG = False
 
 MAIN = 'main.xml'
+COMPILED_DIR = 'compiled'
 
 # Edit this to add new annotation projects:
 inscriptions = {
 	'Iy': '../2d/Iy',
 	'Psamtik': '../3d/Psamtik',
+}
+# Edit this to compile projects to custom directories:
+compiled_dirs = {
+	'Iy': '../docs/iy',
+	'Psamtik': '../docs/psamtik',
 }
 
 def annotate_inscription(inscription_path, main_tree, graphics_path, typ, resource, unit):
@@ -78,7 +84,8 @@ if __name__ == '__main__':
 			case 'preview':
 				preview_inscription(inscription_path, main_tree, graphics_file, typ)
 			case 'compile':
-				compile_inscription(inscription_path, main_tree, graphics_file, typ)
+				compiled_dir = Path(compiled_dirs.get(args.inscription, inscription_path / COMPILED_DIR))
+				compile_inscription(inscription_path, main_tree, graphics_file, typ, compiled_dir)
 	elif args.command == 'lexicon':
 		if args.resource is None:
 			parser.error(f'{args.command} requires a resource (target file)')

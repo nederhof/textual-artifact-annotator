@@ -7,10 +7,7 @@ from lib.extraction import convert_text_to_html, extract_hieroglyphic, Footnotes
 from lib.lexicon import convert_to_html_lexicon, convert_to_html_glosses, convert_to_tei_lexicon
 from lib.graphics import annotation_file, main_annotations, extract_annotations, extract_vocabulary_annotations
 
-COMPILED_DIR = 'compiled'
-
-def compile_inscription(inscription_path, main_tree, graphics, typ):
-	compiled_dir = inscription_path / COMPILED_DIR
+def compile_inscription(inscription_path, main_tree, graphics, typ, compiled_dir):
 	compiled_dir.mkdir(exist_ok=True)
 	content = expand_main(inscription_path, main_tree, graphics, typ)
 	content_to_save = { key: content[key] for key in ['title', 'graphics', 'params', 'pages', 'annotations'] }
