@@ -13,7 +13,7 @@ def compile_inscription(inscription_path, main_tree, graphics, typ):
 	compiled_dir = inscription_path / COMPILED_DIR
 	compiled_dir.mkdir(exist_ok=True)
 	content = expand_main(inscription_path, main_tree, graphics, typ)
-	content_to_save = { key: content[key] for key in ['title', 'graphics', 'pages', 'annotations'] }
+	content_to_save = { key: content[key] for key in ['title', 'graphics', 'params', 'pages', 'annotations'] }
 	with open(compiled_dir / 'content.json', 'w', encoding='utf-8') as f:
 		json.dump(content_to_save, f, indent=4, ensure_ascii=False)
 	shutil.copy(f'templates/viewing{typ}.html', compiled_dir / 'index.html')
