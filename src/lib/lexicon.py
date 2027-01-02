@@ -132,19 +132,22 @@ def convert_to_html_gloss(elem):
 	return (hieroglyphic, transliteration, translation) \
 			if hieroglyphic or transliteration or translation else None
 
-def convert_to_html_glosses(path, markers=False):
+def convert_to_html_glosses(path):
 	tree = etree.parse(path)
 	body = tree.find('.//tei:body', namespaces=NS_TEI)
+	return convert_elem_to_html_glosses(body)
+
+def convert_elem_to_html_glosses(parent):
 	glosses = []
 	table = None
-	for elem in body:
+	for elem in parent:
 		if elem.tag == TEI_name('cb'):
 			name = elem.get('n')
 			h3_html = etree.Element('h3')
 			h3_html.text = name
 			glosses.append(h3_html)
 			table = None
-		elif elem.tag == TEI_name('label'):
+		elif elem.tag == TEI_name('head'):
 			h2_html = etree.Element('h2')
 			convert_to_children(elem, h2_html, None)
 			glosses.append(h2_html)
@@ -166,6 +169,9 @@ def convert_to_html_glosses(path, markers=False):
 					span = etree.SubElement(cell, 'span', { 'class': cls })
 					span.text = text
 				table.append(row)
+		elif elem.tag == TEI_name('div'):
+			glosses.extend(convert_elem_to_html_glosses(elem))
+			table = None
 	return glosses
 
 #######################################################

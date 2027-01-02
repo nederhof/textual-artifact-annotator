@@ -22,7 +22,7 @@ export class ViewerRenderer3d {
 		this.animationFrame = null;
 		this.visibilityCache = new WeakMap();
 		this.visibilityTimer = null;
-		this.visibilityDirty = false;
+		this.visibilityGeneration = 0;
 	}
 
 	makeRenderer() {
@@ -378,7 +378,6 @@ export class ViewerRenderer3d {
 	renderShape(shape, fillColor, fillAlpha, strokeColor, strokeAlpha) {
 		if (!this.shapeToFine.has(shape)) {
 			const camera = this.makeShapeCamera(shape);
-			// const camera = this.camera;
 			const modelToScreen = p => this.modelToScreen(p, camera);
 			const screenToModel = p => this.screenToModel(p, camera);
 			const fine = shape.toFine(this.maxSegmentLength, modelToScreen, screenToModel);
@@ -450,19 +449,49 @@ export class ViewerRenderer3d {
 		this.ctx.restore();
 	}
 
-	scheduleVisibilityUpdate() {
+	scheduleVisibilityUpdate(delay=150) {
+		const generation = ++this.visibilityGeneration;
 		clearTimeout(this.visibilityTimer);
 		this.visibilityTimer = setTimeout(() => {
-			this.visibilityCache = new WeakMap();
-			this.visibilityDirty = true;
+			this.updateVisibilityGradually(generation);
 			this.render();
-		}, 150);
+		}, delay);
+	}
+
+	updateVisibilityGradually(generation) {
+		if (generation !== this.visibilityGeneration)
+			return;
+		const cache = new WeakMap();
+		const shapes = [];
+		for (const shapess of Object.values(this.viewer.idToAnnotations ?? {}))
+			for (const group of shapess)
+				for (const shape of group)
+					if (this.isShapeFacingCamera(shape) && this.isShapeOnScreen(shape))
+						shapes.push(shape);
+		let index = 0;
+		const batchPerFrame = 15;
+		const process = () => {
+			if (generation !== this.visibilityGeneration)
+				return;
+			const end = Math.min(index + batchPerFrame, shapes.length);
+			while (index < end) {
+				const shape = shapes[index++];
+				cache.set(shape, this.isShapeUnobstructed(shape));
+			}
+			if (index < shapes.length) {
+				requestAnimationFrame(process);
+			} else {
+				this.visibilityCache = cache;
+				this.render();
+			}
+		};
+		requestAnimationFrame(process);
 	}
 
 	isShapeVisible(shape) {
-		return this.isShapeFacingCamera(shape) && 
+		return this.isShapeFacingCamera(shape) &&
 				this.isShapeOnScreen(shape) &&
-				this.isShapeUnobstructedCached(shape);
+				(this.visibilityCache.get(shape) ?? true);
 	}
 
 	isShapeFacingCamera(shape) {
@@ -484,14 +513,6 @@ export class ViewerRenderer3d {
 		const yMax = Math.max(...points.map(p => p.y));
 		return xMax >= 0 && xMin <= this.annotationCanvas.width
 			&& yMax >= 0 && yMin <= this.annotationCanvas.height;
-	}
-
-	isShapeUnobstructedCached(shape) {
-		if (!this.visibilityCache.has(shape)) {
-			const isVisible = this.isShapeUnobstructed(shape);
-			this.visibilityCache.set(shape, isVisible);
-		} 
-		return this.visibilityCache.get(shape);
 	}
 
 	isShapeUnobstructed(shape) {

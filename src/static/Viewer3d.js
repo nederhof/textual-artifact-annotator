@@ -70,6 +70,13 @@ export class Viewer3d extends Viewer {
 		}
 	}
 
+	/* Annotations */
+
+	makeAnnotations(id) {
+		super.makeAnnotations(id);
+		this.renderer.scheduleVisibilityUpdate();
+	}
+
 	instancesOutsideScreen() {
 		for (const shapes of this.idToAnnotations[this.focusedId] ?? [])
 			for (const shape of shapes)

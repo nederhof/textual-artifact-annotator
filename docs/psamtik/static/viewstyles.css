@@ -1,0 +1,366 @@
+@font-face { font-family: 'HieroFontHLR'; src: url('../fonts/hierofont-hlr.ttf') format('opentype'); }
+@font-face { font-family: 'HieroFontHRL'; src: url('../fonts/hierofont-hrl.ttf') format('opentype'); }
+
+html, body {
+	margin: 0;
+	width: 100%;
+	height: 100%;
+	font-family: sans-serif;
+}
+
+#app {
+	display: flex;
+	width: 100%;
+	height: 100vh;
+	overflow: hidden;
+}
+
+.canvas-panel {
+	position: relative;
+	flex: 1;
+	min-width: 0;
+	overflow: hidden;
+}
+
+#canvas {
+	display: block;
+	width: 100%;
+	height: 100%;
+	z-index: 0;
+}
+
+#instance-indicator {
+	position: absolute;
+	bottom: 16px;
+	left: 50%;
+	transform: translateX(-50%);
+	padding: 5px 12px;
+	border-radius: 16px;
+	background: rgba(40, 40, 40, 0.7);
+	color: white;
+	font-size: 13px;
+	font-family: sans-serif;
+	pointer-events: none;
+	z-index: 10;
+}
+
+#tilt-control {
+	position: absolute;
+	top: 10px;
+	left: 10px;
+	z-index: 5;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+}
+
+#tilt-control[hidden] {
+	display: none;
+}
+
+#tilt {
+	writing-mode: vertical-lr;
+	direction: rtl;
+}
+
+#tilt-value {
+	min-width: 4ch;
+	text-align: center;
+}
+
+#divider {
+	flex: 0 0 5px;
+	background: #ccc;
+	cursor: col-resize;
+}
+
+#divider:hover {
+	background: #888;
+}
+
+#text-panel {
+	display: flex;
+	flex-direction: column;
+	flex: 0 0 50%;
+	min-width: 0;
+	overflow: hidden;
+	background: white;
+}
+
+#tabs {
+	display: flex;
+	flex-direction: column;
+	flex: 1;
+	min-height: 0;
+}
+
+#tab-buttons {
+	display: flex;
+	justify-content: flex-start;
+	gap: 0px;
+	flex-shrink: 0;
+	min-width: 0;
+	overflow-x: auto;
+	overflow-y: hidden;
+	padding: 10px 12px 0;
+	background: white;
+	border-bottom: 1px solid #ddd;
+	scrollbar-width: thin;
+}
+
+#tab-buttons button {
+	padding: 12px 10px;
+	font: inherit;
+	font-size: 16px;
+	cursor: pointer;
+	background: transparent;
+	color: #666;
+	border: none;
+	border-bottom: 3px solid transparent;
+	flex-shrink: 0;
+	white-space: nowrap;
+}
+
+#tab-buttons button:hover {
+	color: #222;
+	background: #f5f5f5;
+}
+
+#tab-buttons button.active {
+	color: #222;
+	font-weight: 600;
+	border-bottom-color: #3465a4;
+}
+
+#tab-content {
+	flex: 1;
+	min-height: 0;
+	overflow: auto;
+	padding: 10px 20px;
+}
+
+h2 {
+	margin-block-start: 0.4em;
+	margin-block-end: 0.4em;
+}
+
+h3 {
+	margin-block-start: 0.4em;
+	margin-block-end: 0.4em;
+}
+
+.phrase {
+	margin-block-start: 0.3em;
+	margin-block-end: 0.3em;
+}
+
+.content-columns {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 20px;
+}
+
+.content-columns img {
+	max-width: 100%;
+	height: auto;
+}
+
+.transliteration {
+	font-family: "Noto Serif", serif;
+	font-style: italic;
+}
+
+.hieroglyphic-hlr {
+	font-feature-settings: 'liga';
+	font-size: 180%;
+	font-family: 'HieroFontHLR';
+	word-break: break-all;
+}
+
+.hieroglyphic-hrl {
+	font-feature-settings: 'liga';
+	font-size: 180%;
+	font-family: 'HieroFontHRL';
+	word-break: break-all;
+	direction: rtl;
+	unicode-bidi: bidi-override;
+	text-align: left;
+}
+
+.hieroglyphic-inline {
+	font-size: 120%;
+}
+
+table.glosses {
+	border-collapse: collapse;
+}
+
+table.glosses td:nth-child(-n+2) {
+    white-space: nowrap;
+}
+
+table.glosses td {
+	padding-right: 1em;
+}
+
+.commentary {
+	font-style: italic;
+	margin-block-start: 0.6em;
+	margin-block-end: 0.6em;
+}
+
+.lexical {
+	margin-block-start: 0.3em;
+	margin-block-end: 0.3em;
+}
+
+.pos {
+	font-weight: bold;
+}
+
+ul {
+	margin: 0;
+	padding-left: 20px;
+}
+
+li {
+	margin: 0;
+	padding: 0;
+}
+
+.focusable {
+	position: relative;
+	cursor: pointer;
+}
+
+.focusable::before {
+	content: "◂";
+	position: absolute;
+	top: 0.10em;
+	left: -1.0em;
+	color: #888;
+	opacity: 0.4;
+}
+
+li.focusable::before {
+	left: -2.1em;
+}
+
+.focusable:hover {
+	background-color: #dee;
+	box-shadow: -0.25em 0 0 #dee;
+}
+
+li.focusable:hover {
+	background-color: #9bb;
+	box-shadow: -0.25em 0 0 #9bb;
+}
+
+.focusable:hover::before {
+	color: #27b;
+	opacity: 1;
+}
+
+.focusable.selected {
+	background-color: #ccc;
+	box-shadow: -0.25em 0 0 #ccc;
+}
+
+.focusable.selected::before {
+	color: #03a;
+	opacity: 1;
+}
+
+h3.note-header {
+	margin-block-start: 1em;
+	margin-block-end: 0;
+}
+
+ol.notes {
+	padding-left: 20px;
+	font-size: 0.85em;
+}
+
+.footnote-marker {
+	color: blue;
+}
+
+ol.custom-notes {
+	list-style: none;
+	padding-left: 3em;
+}
+ol.custom-notes > li {
+	position: relative;
+}
+ol.custom-notes > li::before {
+	content: attr(data-label) ".";
+	position: absolute;
+	right: 100%;
+	margin-right: 0.5em;
+}
+
+.footnote-text {
+	font-size: 0.85em;
+}
+
+.canvas-container {
+	flex: 1;
+	position: relative;
+	overflow: hidden;
+}
+
+#three-canvas, #annotation-canvas {																	
+	position: absolute;																				
+	top: 0;																							
+	left: 0;																						
+	width: 100%;																					
+	height: 100%;																					
+	display: block;																					
+}																									
+																									
+#three-canvas {																						
+	z-index: 0;																						
+}																									
+																									
+#annotation-canvas {																				
+	z-index: 1;																						
+	pointer-events: none;
+}
+
+#model-loading {
+	position: absolute;
+	inset: 0;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	gap: 12px;
+	background: rgba(255, 255, 255, 0.85);
+	z-index: 50;
+}
+ 
+#model-loading[hidden] {
+	display: none;
+}
+ 
+#model-progress {
+	width: 250px;
+}
+
+.direction-marker {
+	font-size: 20px;
+	color: blue;
+	position: relative;
+	top: 0.15em;
+}
+
+kbd {
+	display: inline-block;
+	padding: 0px 5px;
+	border: 1px solid #aaa;
+	border-bottom-width: 2px;
+	border-radius: 5px;
+	background: #fff;
+	font-family: inherit;
+	font-size: 0.9em;
+}
